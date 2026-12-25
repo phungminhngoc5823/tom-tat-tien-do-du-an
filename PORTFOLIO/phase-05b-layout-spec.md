@@ -1591,3 +1591,17 @@ Trang ★ = A · A · A · A · A. Đo @1440 (`?fx=0`): K1 1140 · K2 428 · K3 
 - Q-2d4 · Nhãn mới không có trong copy: tên 3 luồng (lấy từ tên scenario Make.com), "Sắp có · bản dùng thử ở giai đoạn demo", nhãn kênh dưới ảnh K1 A, tên nhóm K4 "V-Creator & video TikTok", "Bài học".
 - Q-2d5 · Chấm 🟢 ở K1: em chỉ gắn cho số 91 (15–30 phút là số đo được). 5 kênh là phạm vi, 14 TTTM · 18 ngày là kết quả triển khai — có gắn 🟢 không?
 - Q-2d6 · Proposal & deck chỉ có ảnh 900 px (⚠) → khung nhỏ 3 cột, đủ nét; phóng to sẽ mờ.
+
+### 15b. S-c v2 (25/12) — Ngọc: K1 A · K2 A (chữ đang thành cụm dày, mất cân đối) · K3 C · K4 "chưa cái nào đẹp" · K5 A
+Wireframe: `wireframe/case-vincom-2d-{v2d,v2e,v2f,v2rec}.html` (K1 A · K3 C · K5 A cố định). Ảnh `qa/buoc2d/v2*-*.jpg`.
+
+| Khối | Phương án | Mô tả | Đo @1440 |
+|---|---|---|---|
+| K2 | **A1** (khuyến nghị) | Tiêu đề cột trái, đoạn văn cột phải (cỡ lead, ≤ 62 ký tự/dòng); bên dưới đoạn: 2 hộp bằng nhau "Tôi phụ trách" (nền N4 → N5) · "Phối hợp" (nền trắng), cùng kiểu viên, cùng cỡ chữ | 550 |
+| K2 | A2 | Một cột giữa (≤ 760 px): tiêu đề căn giữa, đoạn văn, 2 hộp bằng nhau bên dưới | 630 |
+| K4 | **D** (khuyến nghị) | 4 ô bằng nhau (2 × 2), mỗi ô một mảng, nền pastel theo màu mảng; trong ô là bố cục ảnh gọn theo loại (3 bài đăng cùng cỡ · chồng 3 slide deck · 1 bìa lớn + 2 trang nhỏ · tài liệu V-Creator + 3 thumbnail TikTok); bấm ô mở cả bộ ảnh (‹ › chuyển ảnh). Ref R3 Clay (ô đều), R12 tabOS (khung ảnh) | 1032 |
+| K4 | E | Sân khấu: 1 ảnh lớn trên nền pastel + nút ‹ ›, chú thích; dải ảnh nhỏ bên dưới chia theo 4 mảng. Ref R1 Granola (khung ghim, đổi nội dung) | 934 |
+| K4 | F | Tab viên 4 mảng + lưới khung đều cỡ 4:3, ảnh đặt giữa nền pastel, không cắt ảnh. Ref R15 Sweet House (thẻ giấy) | 650 |
+
+Khuyến nghị v2: A · **A1** · C · **D** · A — K2 A1 tách đoạn văn và vai trò thành hai tầng rõ, hai hộp bằng nhau; K4 D thấy cả 4 mảng ngay, ô bằng nhau, ảnh không còn viền trắng thừa. Q-2d1…Q-2d6 vẫn mở.
+Ghi chú: K2 case 1 (đã dựng) cùng kiểu A cũ. Nếu Ngọc chọn A1 cho Vincom, có thể áp lại cho case 1 khi Ngọc yêu cầu.
