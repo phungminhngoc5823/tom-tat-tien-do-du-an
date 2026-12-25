@@ -1651,3 +1651,13 @@ Khuyến nghị v4: A · H · C · **K** · A.
 Lưu ý: ảnh trong khung đồng cỡ bị cắt bớt mép dưới (bài đăng) hoặc hai bên (ảnh vuông); bấm vào ảnh xem bản đầy đủ.
 **Conflict Q-2d11:** copy K4 ghi "nhóm theo 4 mảng của K3" (và K-7). M nhóm theo **định dạng**, chỉ giữ mảng bằng chấm màu → cần Ngọc quyết; N giữ đúng nhóm theo mảng.
 Khuyến nghị v5: A · H · C · **M** · A (hoặc N nếu giữ đúng copy).
+
+### 15f. Chốt khung case Vincom (25/12)
+**Ngọc duyệt: K1 A · K2 H · K3 C · K4 M · K5 A · K6 khung chung** (= `wireframe/case-vincom-2d-v5rec.html`). K4 M nhóm theo định dạng (Q-2d11 đóng: Ngọc chọn M, mảng thể hiện bằng chấm màu). Q-2d7, Q-2d10 đóng (không dùng). Chờ "Duyệt dựng" + trả lời các câu còn mở trước khi dựng vào `src` (S-b):
+- Q-2d1 ảnh workflow Make.com chỉ ở K3 ④ (mặc định: có).
+- Q-2d2 journey = operating flow, dùng 1 slide (mặc định: có).
+- Q-2d3 ảnh Zalo OA chưa dùng tới khi che họ tên + SĐT (mặc định: chưa dùng).
+- Q-2d4 + Q-2d9 nhãn mới không có trong copy: tên 3 luồng Make.com · "Sắp có" · nhãn kênh dưới ảnh K1 · tên mảng "V-Creator & video TikTok" · "Bài học" · tên 2 dải K4 ("Bài đăng · website · video", "Deck · tài liệu") · nhãn loại dưới ảnh K4 (Bài đăng Facebook, Website, Video TikTok, Deck · proposal, Key visual · bìa, Tài liệu vận hành, Tài liệu V-Creator).
+- Q-2d5 chấm 🟢 K1 chỉ cho 91 fanpage (mặc định: có).
+- Q-2d8 K2 H ý 2 kết thúc bằng ";" theo copy (đề xuất đổi thành ".").
+- Q-2d12 ảnh `src/img/vincom/` (26 ảnh, có tài liệu nội bộ đã ẩn số) đưa lên repo công khai hay giữ trên máy (mặc định: giữ trên máy; trang dựng vẫn chạy ở bản xuất).
