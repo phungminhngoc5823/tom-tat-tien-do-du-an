@@ -20,3 +20,7 @@ node_modules/
 .env
 .env.*
 .DS_Store
+
+# Ảnh Vincom đã chuyển WebP cho Bước 2d (gồm tài liệu nội bộ Dream Christmas, V-Creator): chờ Ngọc duyệt đưa lên repo công khai
+PORTFOLIO/src/img/vincom/*
+!PORTFOLIO/src/img/vincom/dream-christmas-cover.webp
