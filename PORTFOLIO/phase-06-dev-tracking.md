@@ -448,3 +448,4 @@ PORTFOLIO/
 - 25/12: 2d case Vincom chốt khung A · H · C · M · A (phase-05b mục 15f). Chờ Duyệt dựng + Q-2d1/2/3/4/5/8/9/12.
 - 25/12 · Bước 2d S-b: dựng case Vincom 6 section, QA 0 lỗi (mục 15g). Chờ duyệt ảnh Zalo OA + slide đối chiếu DC đã che.
 - 25/12 · Ngọc duyệt trang Vincom + ảnh Zalo OA + slide đối chiếu DC (đã che): thêm Zalo vào K4, đưa 2 ảnh lên repo.
+- 25/12 · Case 3 AI · S-a: 2 phương án mỗi khối K1–K5 + K6 chung (mục 16). Ảnh AI/ICP ở src/img/ai (chưa lên repo).

@@ -1685,3 +1685,38 @@ QA: 4 trang qa 0 lỗi, breaks 0. Có 6 kiểm tra riêng cho Vincom trong brows
 - Ảnh Zalo OA VinClub được thêm vào dải "Bài đăng · website · video" (nhãn "Zalo OA", nhóm Owned media), đặt sau ảnh Website, nên dải có 9 ảnh.
 - Slide đối chiếu Dream Christmas giữ ở dải Deck · tài liệu.
 - Cả hai ảnh đã đưa lên repo.
+
+## 16. Case 3 · AI cho Sales & Marketing · S-a (25/12)
+
+Wireframe được tạo bằng `gen/wf3.py`, ra 3 trang:
+- `wireframe/case-ai-3-a.html`: tất cả khối dùng phương án A.
+- `wireframe/case-ai-3-b.html`: tất cả khối dùng phương án B.
+- `wireframe/case-ai-3-rec.html`: bản khuyến nghị **A · B · A · A · B**.
+
+Chữ theo copy v4.1 CASE 3. Ảnh lấy từ `src/img/ai/` (AI Readiness và ICP, dữ liệu giả định, Ngọc xác nhận 24/12). Chưa có ảnh chatbot 1AI. Trình duyệt trong môi trường làm việc không tải được widget chat trên 1office.vn.
+
+| Khối | A | B | Khuyến nghị |
+|---|---|---|---|
+| K1 Mở đầu | Khung K1 đã duyệt ở case 1 và Vincom: H1 giữa, bộ 3 khung (điện thoại chat 1AI · báo cáo AI Readiness · guideline ICP), hàng thông số 5 ô, 3 thẻ tên dự án. Ref R1 + R3. | **Đổi hình thức (P-1):** "bàn demo". Chữ bên trái, bên phải 3 cửa sổ chồng nhau, tên dự án gắn lên từng cửa sổ, bỏ hàng thẻ riêng. Ref R4 Attio (nhiều cửa sổ) + R2 Cleo (điện thoại chat). | **A**: giữ cùng khung với 2 case đã dựng. |
+| K2 Bài toán & vai trò | 2 cột như Vincom K2 H: Bài toán (câu mục tiêu + 3 ý) · Tôi phụ trách (3 ý) + Phối hợp. Ref R4 hairline. | **Đổi hình thức:** ma trận 3 hàng "vấn đề → dự án → tôi phụ trách", đoạn copy giữ nguyên bên trái. Ref R4 + hình dạng nội dung "3 cặp" (phase-05a). | **B**: đúng hình dạng nội dung, nối thẳng sang 3 tab K3. |
+| K3 Cách tiếp cận | 3 thẻ tab lớn. Mỗi tab: 4 trường bên trái, sân khấu demo bên phải (giống ④ Vincom). Ref R4 + R12 viền mock. | Tab dạng viên ở góc phải tiêu đề, sân khấu demo lớn trước, 4 trường thành 4 cột bên dưới. Ref R2 Cleo + R4. | **A**: đọc bài toán trước rồi mới nhìn demo, khác pattern với ma trận K2 B. |
+| K4 Đầu ra | 2 dải ảnh cùng cỡ như Vincom K4 M: "Giao diện web · báo cáo" (5) và "Guideline · quy trình · bảng theo dõi" (7). Ref R13 + R14. | 3 cột dự án: ảnh bìa + 3 ảnh nhỏ. Ref R14 quynh.moe + R3. | **A**: ô 1AI chưa có ảnh thì chỉ là 1 ô trong dải. Ở B, cả cột 1AI sẽ trống. |
+| K5 Kết quả & bài học | Bài học bên trái, kết quả bên lề (như Vincom K5 A). Ref R1. | 3 cột theo dự án: kết quả ở trên, bài học ở dưới (thứ tự 3 bài học khớp 3 dự án). Ref R3 + R15. | **B**: kết quả gắn với từng dự án. Không trùng pattern với K4 A (dải ảnh). |
+| K6 Điều hướng | Khung chung K-10. Dự án tiếp: Lead gen B2B đa kênh. 03 "Đang xem". | | |
+
+**Hiệu ứng.** Chạy một lần, có bản tĩnh khi bật giảm chuyển động:
+- K1: vào trang như case 1.
+- K3: tab không có chuyển động.
+- K5: thẻ hiện lần lượt.
+
+Không lặp hiệu ứng giữa 2 khối liền nhau.
+
+**Demo:** sân khấu demo trong K3 đang là mock tĩnh (khung xương + nhãn `[…]`), có nhãn "Dựa trên project thật · dữ liệu mẫu" và badge "Sắp có". Demo chạy thật làm ở Bước 3.
+
+**Q-3 (chờ Ngọc):**
+1. Tag K1: copy case 3 ghi "Product Marketing · AI · B2B", còn thẻ S3 trang chủ ghi "Product Marketing · Research & Strategy · B2B". "AI" không thuộc nhóm N nào nên wireframe tạm để tag trung tính. Giữ theo copy case 3 hay đổi theo thẻ S3?
+2. K2: tách câu thứ hai thành 3 ý (A, viết hoa đầu ý, thêm dấu chấm) hoặc 3 ô "Vấn đề" (B, cắt cụm từ trong câu) có được không? Bản B vẫn giữ nguyên đoạn copy bên trái.
+3. K4: copy ghi "bảng tiêu chí ICP Scoring (đã che)", nhưng ảnh hiện có là guideline, quy trình và bảng theo dõi. Ngọc có ảnh bảng tiêu chí không, hay đổi chữ trong copy?
+4. Ảnh chatbot 1AI: Ngọc gửi 1–2 ảnh chụp giao diện chat (desktop hoặc điện thoại), nhớ che tên và số điện thoại nếu có.
+5. Bài học case 3 vẫn đang [XÁC NHẬN].
+6. Ảnh `src/img/ai/` đang để ngoài repo. Có đưa lên repo khi dựng không?
