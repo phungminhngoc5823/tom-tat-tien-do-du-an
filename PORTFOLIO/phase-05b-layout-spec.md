@@ -1569,3 +1569,25 @@ Trang `dist/case/landing-page-1office/index.html`, 7 section theo khung K1–K6:
 - Kết quả thẻ K5 ≥ 1280: 4 cột; 1024–1279: 2 cột; ≤ 639: 1 cột.
 - QA: `qa.py` 0 lỗi cả 3 trang (thêm 13 test mới: K1, K2, K3 + phóng to + Esc, ★ X1 mở/đổi/đóng, ★ vuốt 375, K4, K5 + đếm số, giảm chuyển động K3/K5); `breaks.py` 0 cả 3 trang. Ảnh: `qa/buoc2c/sb/`. Bản xuất: `export/portfolio-standalone-2512.html`.
 - Nhãn mới không có trong copy (chờ Ngọc xác nhận): "Tôi phụ trách", "Bài toán → Cách định vị", "Kết quả theo trang", "Bài học", "CHỜ".
+
+## 15. Case Vincom · Bước 2d · khung K1–K6 (S-a, 25/12/2026)
+Trang `/case/vincom-retail`, chữ theo `phase-04-copy-vi.md` v4.1 (CASE 2). Wireframe: `wireframe/case-vincom-2d-{a,b,c,rec}.html` (nút chọn A · B · C · ★ góc trái dưới). Ảnh: `qa/buoc2d/` (`{opt}-{khối}-{1440|375}.jpg`, đặt cạnh ref `so-ref-*.jpg`, ảnh ngữ cảnh `ctx-*.jpg`). Màu case: N4 hồng (Brand & CX) + N5 (Marketing Ops), theo tag. Ảnh chuẩn bị ở `src/img/vincom/` (chưa dùng trên trang thật).
+
+| Khối | A | B | C | Khuyến nghị |
+|---|---|---|---|---|
+| K1 Mở đầu | Như case 1: chữ giữa, **3 kênh owned media** (MyVincom App · Facebook · Website) trên nền N4 → N5, lưới 5 ô thông số có icon, dải 3 thẻ số (91 lớn nhất). Ref R12 tabOS (khung quanh mock). Điểm màu: thẻ 91 nền N4 → N5 | Như case Lead gen: chữ trái + meta, ảnh KV Dream Christmas trong khung + bài đăng chồng góc, dải số trong thẻ trắng. Ref R6 Tennr (bố cục ảnh). Điểm màu: thẻ 91 | — | **A**: ảnh nói đúng "owned media nhiều kênh" ngay màn đầu; giữ nhịp với case 1 |
+| K2 Bài toán & vai trò | Như case 1: đoạn trái, hộp vai trò phải (Tôi phụ trách 4 nhãn · Phối hợp 3 nhãn). Điểm màu: ô Tôi phụ trách N4 → N5 | **Đổi dạng (P-1):** đoạn + sơ đồ hai tầng "Kênh chuỗi → fanpage từng trung tâm" (dùng nguyên cụm chữ trong đoạn), vai trò xếp dưới. Ref R9 monday (node trắng viền mảnh). Điểm màu: node Kênh chuỗi | — | **A**: gọn, sơ đồ B lặp lại ý của đoạn văn |
+| K3 Cách tiếp cận | 3 thẻ mảng ①②③ (vạch N4 · N5 · N1) + **sân khấu ④ Social automation**: Bài toán · Thử ngay (khung đứt, "Sắp có") · Logic phía sau · Phần tôi làm bên trái, ảnh 3 luồng Make.com theo tab bên phải; dòng "Thêm" kẻ mảnh cuối. Ref R9 monday. Hiệu ứng: 3 thẻ hiện lần lượt | Tab dọc 4 mảng, mở sẵn ④. Ref R8 ClickUp (cột bước trái + canvas). Không hiệu ứng | Danh sách kẻ mảnh 3 dòng (số · tên · chữ), ④ mở rộng bên dưới. Ref R13 Compositor | **A**: thấy đủ 4 mảng không phải bấm; ④ là điểm nhấn của case (thẻ S3 ghi "có bản demo") nên được khung lớn |
+| K4 Đầu ra | Tab 4 mảng (vạch màu theo mảng, số ảnh) + khung trưng bày bố trí theo loại ảnh: bài đăng cùng chiều cao · deck 3 cột 16:9 · Dream Christmas 1 lớn + 4 nhỏ · V-Creator 4 tài liệu + dải 5 thumbnail TikTok; bấm ảnh phóng to. Ref R5 Jitter (card bo lớn). Điểm màu: tab đang chọn | Bốn kệ ảnh cuộn ngang, nhãn mảng bên trái, thấy hết 4 nhóm. Ref R14 quynh.moe (dải ảnh) | Bento một khung, nhãn mảng ở ô đầu mỗi nhóm (ảnh bị cắt theo ô). Ref R3 Clay | **A**: gọn nhất (801 px @1440), ảnh không bị cắt, nhóm đúng 4 mảng K3 (K-7) |
+| K5 Kết quả & bài học | 3 bài học lớn đánh số rỗng (01 N4 · 02 N5 · 03 N1) + ghi chú "Kết quả chung (không tính là cá nhân)" 🔵 bên lề, nền xám nhạt. Ref R16 Yogi Suria (bộ đếm chương). Hiệu ứng: bài học hiện lần lượt | Dải kết quả chung 🔵 trên, 3 cột bài học vạch màu (giống K5 case 1). Ref R13 | 3 thẻ trích dẫn pastel + kết quả chung ở chân. Ref R15 Sweet House | **A**: P12 — số Vincom/V-Creator để ở vai ghi chú, không thành "thành tích"; bài học là phần riêng của tôi nên được chỗ lớn |
+| K6 Điều hướng | Khung chung K-10 (dùng lại khối case 1): Dự án tiếp = Ứng dụng AI cho Sales & Marketing (tag + Bài toán card S3, ảnh AI Readiness) · dải 4 dự án, 02 "Đang xem" · Về trang chủ · Gửi email cho tôi | — | — | — |
+
+Trang ★ = A · A · A · A · A. Đo @1440 (`?fx=0`): K1 1140 · K2 428 · K3 1156 · K4 801 · K5 711 · K6 818. Không tràn ngang ở 1440 / 375, không lỗi console.
+
+**Điểm cần Ngọc xác nhận (2d):**
+- Q-2d1 · Ảnh workflow Make.com đặt ở K3 ④ (bản tĩnh của demo, LV-8) và **không** lặp ở K4 (K-5), dù copy K4 có ghi "workflow Make.com".
+- Q-2d2 · `dream-christmas-journey.jpg` và `dream-christmas-operating-flow.jpg` là **cùng một slide** (3.1 Hành trình trải nghiệm khách hàng) → chỉ dùng 1. Nếu có slide operating flow riêng thì Ngọc gửi thêm.
+- Q-2d3 · `seasonal-zalo-oa-vinclub.jpg` có họ tên + số điện thoại khách → chưa dùng; cần che rồi mới đưa vào nhóm Owned media (Zalo OA hiện chưa có ảnh). Threads cũng chưa có ảnh.
+- Q-2d4 · Nhãn mới không có trong copy: tên 3 luồng (lấy từ tên scenario Make.com), "Sắp có · bản dùng thử ở giai đoạn demo", nhãn kênh dưới ảnh K1 A, tên nhóm K4 "V-Creator & video TikTok", "Bài học".
+- Q-2d5 · Chấm 🟢 ở K1: em chỉ gắn cho số 91 (15–30 phút là số đo được). 5 kênh là phạm vi, 14 TTTM · 18 ngày là kết quả triển khai — có gắn 🟢 không?
+- Q-2d6 · Proposal & deck chỉ có ảnh 900 px (⚠) → khung nhỏ 3 cột, đủ nét; phóng to sẽ mờ.
