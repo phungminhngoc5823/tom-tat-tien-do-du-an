@@ -1,0 +1,52 @@
+/* Case Vincom · K4 Đầu ra (M). Chuyển từ wireframe 2d (25/12), chỉ giữ quy tắc section dùng tới. */
+.container { position: relative; }
+h2, h3, ul, ol, figure) { margin: 0; }
+ol) { list-style: none; padding: 0; }
+.s-vincom-dau-ra__c-h2 { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-h2); line-height: var(--lh-head); color: var(--c-ink-900); }
+.s-vincom-dau-ra__k4 { padding-block: var(--section-y); }
+.s-vincom-dau-ra__z { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #fff; cursor: zoom-in; overflow: hidden; border-radius: var(--r-md); box-shadow: 0 0 0 1px var(--c-line), 0 14px 30px -22px rgba(18, 21, 43, .35); }
+.s-vincom-dau-ra__z img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.s-vincom-dau-ra__z:focus-visible { outline: 2px solid var(--c-ink-900); outline-offset: 3px; }
+.s-vincom-dau-ra__lb { width: min(1120px, calc(100vw - 32px)); max-height: calc(100vh - 32px); margin: auto; padding: 0; border: 0; border-radius: var(--r-lg); background: #fff; overflow: auto; }
+.s-vincom-dau-ra__lb::backdrop { background: rgba(18, 21, 43, .55); }
+.s-vincom-dau-ra__lb__img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.s-vincom-dau-ra__lb__cap { margin: 0; padding: 10px 16px 14px; border-top: 1px solid var(--c-line); font-size: var(--fs-small); color: var(--c-ink-800); }
+.s-vincom-dau-ra__lb__x { position: absolute; right: 10px; top: 10px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: var(--c-ink-900); color: #fff; font-size: 22px; cursor: pointer; }
+.s-vincom-dau-ra__z { display: block; padding: 0; border: 0; background: none; cursor: zoom-in; min-width: 0; }
+.s-vincom-dau-ra__z:focus-visible { outline: 2px solid var(--c-ink-900); outline-offset: 4px; border-radius: 12px; }
+.s-vincom-dau-ra__z img { display: block; width: 100%; height: auto; }
+.s-vincom-dau-ra__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--n); }
+.s-vincom-dau-ra__legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: var(--sp-6) 0 0; padding: 0; list-style: none; font-size: var(--fs-small); color: var(--c-ink-800); }
+.s-vincom-dau-ra__legend li { display: inline-flex; align-items: center; gap: 8px; }
+.s-vincom-dau-ra__strip { margin-top: var(--sp-6); padding: var(--sp-5); border-radius: var(--r-xl); background: #fff; box-shadow: inset 0 0 0 1px var(--c-line); }
+.s-vincom-dau-ra__strip + .s-vincom-dau-ra__strip { margin-top: var(--sp-4); }
+.s-vincom-dau-ra__strip__h { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-4); margin-bottom: var(--sp-4); }
+.s-vincom-dau-ra__strip__k { margin: 0; font: 600 var(--fs-label)/1.2 var(--font-body); letter-spacing: .05em; text-transform: uppercase; color: var(--c-ink-600); }
+.s-vincom-dau-ra__strip__k span { margin-left: 4px; color: var(--c-ink-900); }
+.s-vincom-dau-ra__arr { display: inline-flex; gap: 6px; }
+.s-vincom-dau-ra__arr button { width: 36px; height: 36px; border: 0; border-radius: 50%; background: var(--c-alt); box-shadow: inset 0 0 0 1px var(--c-line); font-size: 20px; line-height: 1; color: var(--c-ink-900); cursor: pointer; }
+.s-vincom-dau-ra__arr button:hover { background: #fff; }
+.s-vincom-dau-ra__arr button:focus-visible { outline: 2px solid var(--c-ink-900); outline-offset: 2px; }
+.s-vincom-dau-ra__strip__l { display: grid; grid-auto-flow: column; gap: 16px; margin: 0; padding: 0 0 4px; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.s-vincom-dau-ra__strip__l::-webkit-scrollbar { display: none; }
+.s-vincom-dau-ra__strip__l--v { grid-auto-columns: calc((100% - 16px * 5) / 6); }
+.s-vincom-dau-ra__strip__l--h { grid-auto-columns: calc((100% - 16px * 3) / 4); }
+.s-vincom-dau-ra__c { scroll-snap-align: start; display: grid; gap: 8px; min-width: 0; }
+.s-vincom-dau-ra__c__m { display: block; width: 100%; padding: 0; border: 0; border-radius: 10px; overflow: hidden; background: var(--n50); box-shadow: 0 0 0 1px rgba(18, 21, 43, .08); cursor: zoom-in; }
+.s-vincom-dau-ra__c__m img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .4s var(--ease); }
+.s-vincom-dau-ra__c__m:hover img { transform: scale(1.03); }
+.s-vincom-dau-ra__c__m:focus-visible { outline: 2px solid var(--c-ink-900); outline-offset: 3px; }
+.s-vincom-dau-ra__strip__l--v .s-vincom-dau-ra__c__m { aspect-ratio: 3 / 4; }
+.s-vincom-dau-ra__strip__l--h .s-vincom-dau-ra__c__m { aspect-ratio: 16 / 9; }
+.s-vincom-dau-ra__c__c { display: flex; align-items: center; gap: 7px; margin: 0; font-size: var(--fs-label); font-weight: 600; color: var(--c-ink-800); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.s-vincom-dau-ra__c__c span { overflow: hidden; text-overflow: ellipsis; }
+.s-vincom-dau-ra__c .s-vincom-dau-ra__dot { flex: none; }
+@media (max-width: 1023px) {
+.s-vincom-dau-ra__strip__l--v { grid-auto-columns: calc((100% - 16px * 3) / 4); }
+.s-vincom-dau-ra__strip__l--h { grid-auto-columns: calc((100% - 16px) / 2); }
+}
+@media (max-width: 639px) {
+.s-vincom-dau-ra__strip { padding: var(--sp-4); }
+.s-vincom-dau-ra__strip__l--v { grid-auto-columns: 42%; }
+.s-vincom-dau-ra__strip__l--h { grid-auto-columns: 78%; }
+}

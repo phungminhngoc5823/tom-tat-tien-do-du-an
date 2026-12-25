@@ -19,7 +19,7 @@ Năng lực
 Dự án
 Vincom Retail
 dùng chung
-trung tâm thương mại
+thương mại Vincom
 Research & Strategy
 Growth & Analytics
 Sales & Marketing
@@ -81,3 +81,10 @@ social automation
 sau go-live
 lên website
 AI & No-code
+# Case Vincom (Bước 2d, 25/12)
+Green Leadership 2025
+Canva, CapCut
+MyVincom App
+Social automation
+Sắp có
+website · video

@@ -21,6 +21,7 @@ node_modules/
 .env.*
 .DS_Store
 
-# Ảnh Vincom đã chuyển WebP cho Bước 2d (gồm tài liệu nội bộ Dream Christmas, V-Creator): chờ Ngọc duyệt đưa lên repo công khai
-PORTFOLIO/src/img/vincom/*
-!PORTFOLIO/src/img/vincom/dream-christmas-cover.webp
+# Ảnh Vincom: Ngọc duyệt đưa lên repo (25/12). Riêng ảnh Zalo OA đã che chờ Ngọc xem lại
+PORTFOLIO/src/img/vincom/zalo-oa-vinclub.webp
+# Slide đối chiếu Dream Christmas (trang 12 PDF BQL): đã che tài khoản đăng nhập + tên/SĐT, chờ Ngọc xem lại
+PORTFOLIO/src/img/vincom/dc-doi-chieu.webp

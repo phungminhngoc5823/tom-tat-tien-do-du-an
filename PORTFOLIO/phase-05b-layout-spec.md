@@ -1661,3 +1661,22 @@ Khuyến nghị v5: A · H · C · **M** · A (hoặc N nếu giữ đúng copy)
 - Q-2d5 chấm 🟢 K1 chỉ cho 91 fanpage (mặc định: có).
 - Q-2d8 K2 H ý 2 kết thúc bằng ";" theo copy (đề xuất đổi thành ".").
 - Q-2d12 ảnh `src/img/vincom/` (26 ảnh, có tài liệu nội bộ đã ẩn số) đưa lên repo công khai hay giữ trên máy (mặc định: giữ trên máy; trang dựng vẫn chạy ở bản xuất).
+
+## 15g. Bước 2d · S-b dựng case Vincom (25/12)
+
+Trang: `dist/case/vincom-retail/index.html` (sections.json `case-vincom-retail`). 6 section `vincom-mo-dau` · `vincom-bai-toan` · `vincom-tiep-can` · `vincom-dau-ra` · `vincom-ket-qua` · `vincom-dieu-huong`, chuyển từ wireframe v5rec (K1 A · K2 H · K3 C · K4 M · K5 A · K6 khung chung).
+
+Áp 7 câu trả lời Q-2d (25/12):
+- Ảnh workflow chỉ ở K3 ④ (tab 3 luồng Make.com, có phím ← → Home End).
+- K1 không gắn chấm 🟢 nào.
+- K2 H: ý 2 kết thúc bằng ".", ý 3 viết hoa "Campaign".
+- Nhãn giữ như wireframe.
+- Ảnh Zalo OA đã che: chưa đưa lên trang, chờ Ngọc xem.
+- Slide Dream Christmas thay bằng trang 12 PDF BQL (đối chiếu và bàn giao cho ban quản lý), đã che khối tài khoản đăng nhập và tên/SĐT. Ảnh để ngoài repo đến khi Ngọc duyệt; trang dựng tại máy vẫn dùng.
+- 26 ảnh Vincom đưa lên repo. 4 ảnh thay bản nét hơn từ PDF Ngọc gửi: bìa V-Creator, Top 3 yếu tố viral, bìa hướng dẫn trang trí, trang 3.2 mỹ phẩm.
+
+Hiệu ứng: K1 vào trang (như case 1); K5 3 bài học hiện lần lượt khi cuộn tới; K6 ảnh dự án tiếp trượt vào. Mỗi hiệu ứng có bản tĩnh khi giảm chuyển động hoặc khi `?fx=0`.
+
+Chữ: bỏ cụm "trung tâm thương mại" (chỉ H1 Vincom dùng), thêm "thương mại Vincom" để H1 không tràn ở 320 px và không rơi chữ "Vincom".
+
+QA: 4 trang qa 0 lỗi, breaks 0. Có 6 kiểm tra riêng cho Vincom trong browser-check.js.

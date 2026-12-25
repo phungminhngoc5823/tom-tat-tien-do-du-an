@@ -1,0 +1,43 @@
+/* Case Vincom · K3 Cách tiếp cận (C). Chuyển từ wireframe 2d (25/12), chỉ giữ quy tắc section dùng tới. */
+.container { position: relative; }
+h2, h3, ul, ol, figure) { margin: 0; }
+ol) { list-style: none; padding: 0; }
+.s-vincom-tiep-can__c-h2 { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-h2); line-height: var(--lh-head); color: var(--c-ink-900); }
+.s-vincom-tiep-can__c-k { font: 600 var(--fs-label)/1.2 var(--font-body); letter-spacing: .06em; text-transform: uppercase; color: var(--c-ink-600); }
+.s-vincom-tiep-can__num { font: 600 var(--fs-label)/1 var(--font-body); letter-spacing: .06em; color: var(--c-ink-600); }
+.s-vincom-tiep-can__h3 { margin: 0; font: 500 1.25rem/1.3 var(--font-head); color: var(--c-ink-900); text-wrap: balance; }
+.s-vincom-tiep-can__badge { display: inline-flex; align-items: center; padding: 2px 9px; border-radius: var(--r-pill); font: 600 var(--fs-label)/1.5 var(--font-body); letter-spacing: .04em; background: var(--c-alt); color: var(--c-ink-600); box-shadow: inset 0 0 0 1px var(--c-line); }
+.s-vincom-tiep-can__badge--demo { background: var(--n4-50); color: var(--n4-text); box-shadow: inset 0 0 0 1px var(--n4-line); }
+.s-vincom-tiep-can__them { margin: var(--sp-8) 0 0; padding-top: var(--sp-4); border-top: 1px solid var(--c-line); font-size: var(--fs-small); line-height: 1.65; color: var(--c-ink-800); }
+.s-vincom-tiep-can__them b { color: var(--c-ink-900); }
+.s-vincom-tiep-can__k3 { padding-block: var(--section-y); }
+.s-vincom-tiep-can__auto { margin-top: var(--sp-5); padding: var(--sp-6); border-radius: var(--r-xl); background:
+  radial-gradient(40% 70% at 100% 0%, color-mix(in oklab, var(--n4-line) 60%, transparent), transparent 70%), linear-gradient(140deg, var(--n4-50), #fff 60%); box-shadow: inset 0 0 0 1px var(--n4-line); }
+.s-vincom-tiep-can__auto__head { display: flex; align-items: center; gap: var(--sp-3); }
+.s-vincom-tiep-can__auto__grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.25fr); gap: var(--sp-6); margin-top: var(--sp-5); }
+.s-vincom-tiep-can__auto__fs { display: grid; gap: var(--sp-4); align-content: start; }
+.s-vincom-tiep-can__auto__f p { margin: 0; font-size: var(--fs-small); line-height: 1.6; color: var(--c-ink-800); }
+.s-vincom-tiep-can__auto__f .s-vincom-tiep-can__c-k { margin-bottom: 4px; }
+.s-vincom-tiep-can__auto__f--try { padding: var(--sp-4); border-radius: var(--r-md); border: 1.5px dashed var(--n4-mid); background: rgba(255, 255, 255, .6); }
+.s-vincom-tiep-can__auto__soon { display: flex; align-items: center; gap: 8px; margin-top: 8px !important; color: var(--c-ink-600) !important; font-size: var(--fs-label) !important; }
+.s-vincom-tiep-can__flow { display: grid; grid-template-rows: auto 1fr; overflow: hidden; border-radius: var(--r-lg); background: #fff; box-shadow: 0 0 0 1px var(--c-line), 0 24px 50px -34px rgba(18, 21, 43, .4); }
+.s-vincom-tiep-can__flow__tabs { display: flex; gap: 4px; padding: 8px; border-bottom: 1px solid var(--c-line); background: #FAFAFC; overflow-x: auto; }
+.s-vincom-tiep-can__flow__tabs button { flex: none; min-height: 32px; padding: 4px 12px; border: 0; border-radius: var(--r-pill); background: transparent; font: 600 var(--fs-label)/1.2 var(--font-body); color: var(--c-ink-600); cursor: pointer; }
+.s-vincom-tiep-can__flow__tabs button[aria-selected="true"] { background: #fff; color: var(--c-ink-900); box-shadow: 0 0 0 1px var(--c-line), 0 2px 6px -3px rgba(18, 21, 43, .25); }
+.s-vincom-tiep-can__flow__stage { display: grid; min-height: 0; background: #EDEDED; }
+.s-vincom-tiep-can__flow__shot { margin: 0; display: grid; place-items: center; aspect-ratio: 16 / 10; padding: var(--sp-3); }
+.s-vincom-tiep-can__flow__shot[hidden] { display: none; }
+.s-vincom-tiep-can__flow__shot img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.s-vincom-tiep-can__hl { margin: var(--sp-10) 0 0; padding: 0; list-style: none; border-top: 1px solid var(--c-ink-900); }
+.s-vincom-tiep-can__hl__r { display: grid; grid-template-columns: 60px minmax(0, .9fr) minmax(0, 1.4fr); gap: var(--sp-6); align-items: baseline; padding: var(--sp-5) 0; border-bottom: 1px solid var(--c-line); }
+.s-vincom-tiep-can__hl__r p { margin: 0; font-size: var(--fs-body); line-height: 1.65; color: var(--c-ink-800); }
+.s-vincom-tiep-can__hl__r--auto { display: block; border-bottom: 0; }
+.s-vincom-tiep-can__hl__r--auto .s-vincom-tiep-can__auto { margin-top: 0; }
+@media (max-width: 1023px) {
+.s-vincom-tiep-can__auto__grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 767px) {
+.s-vincom-tiep-can__hl__r { grid-template-columns: 40px minmax(0, 1fr); }
+.s-vincom-tiep-can__hl__r p { grid-column: 2; }
+.s-vincom-tiep-can__auto { padding: var(--sp-4); }
+}
