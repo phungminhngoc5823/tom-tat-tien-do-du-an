@@ -449,3 +449,4 @@ PORTFOLIO/
 - 25/12 · Bước 2d S-b: dựng case Vincom 6 section, QA 0 lỗi (mục 15g). Chờ duyệt ảnh Zalo OA + slide đối chiếu DC đã che.
 - 25/12 · Ngọc duyệt trang Vincom + ảnh Zalo OA + slide đối chiếu DC (đã che): thêm Zalo vào K4, đưa 2 ảnh lên repo.
 - 25/12 · Case 3 AI · S-a: 2 phương án mỗi khối K1–K5 + K6 chung (mục 16). Ảnh AI/ICP ở src/img/ai (chưa lên repo).
+- 25/12 · Case 3 · S-c v2: chốt A·B·A·Lab·A; K4 = Marketing Lab cũ (3 module) nhúng srcdoc, đổi màu theo token; K1 dùng ảnh thật 1AI (mục 16b).

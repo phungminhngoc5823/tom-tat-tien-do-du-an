@@ -1720,3 +1720,27 @@ Không lặp hiệu ứng giữa 2 khối liền nhau.
 4. Ảnh chatbot 1AI: Ngọc gửi 1–2 ảnh chụp giao diện chat (desktop hoặc điện thoại), nhớ che tên và số điện thoại nếu có.
 5. Bài học case 3 vẫn đang [XÁC NHẬN].
 6. Ảnh `src/img/ai/` đang để ngoài repo. Có đưa lên repo khi dựng không?
+
+### 16b. Case 3 · S-c v2: chốt khung + Đầu ra tương tác (25/12)
+
+**Ngọc chọn (25/12):** K1 A · K2 B · K3 A · K4 "dựng bản interaction như bản gốc" · K5 A · K6 chung. Wireframe: `wireframe/case-ai-3-chot.html`.
+
+| Khối | Phương án | Thay đổi so với S-a |
+|---|---|---|
+| K1 | A | Điện thoại trong bộ 3 ảnh dùng **ảnh chụp thật 1AI** (`chatbot-ref.webp`, màn chào trên 1office.vn, lấy từ repo portfolio cũ, không có dữ liệu cá nhân) thay mock. |
+| K2 | B | Giữ nguyên. |
+| K3 | A | Ô "Thử ngay" bỏ nhãn "Sắp có", thay bằng nút **"Mở demo ↓"**: cuộn xuống K4 và mở đúng module. |
+| K4 | **Lab** | Marketing Lab của portfolio cũ (`my-portfolio/public/marketing-lab`), nhúng bằng iframe `srcdoc` (một file, không gọi mạng). Giữ 3 module: 01 AI Readiness Snapshot (4 bước → báo cáo 6 nhóm + radar + kế hoạch hành động) · 02 ICP Scoring (L1 → L2 → phân luồng) · 03 1AI Chatbot (chọn tình huống → bảng "Phía sau" cập nhật). Module Automation (Vincom) ẩn. Dưới demo là dải 12 ảnh thật (bấm để phóng to). |
+| K5 | A | Giữ nguyên. |
+
+**Đổi trên bản gốc để khớp design system L4:** màu cam 1Office → mực `#12152B`, nền tối → các sắc ink, teal → `--n1-text`, ô chọn đang bật → `--n1-50`. Font lấy từ trang mẹ (Be Vietnam Pro, Newsreader; JetBrains Mono không nhúng nên rơi về mono hệ thống). Số module đổi thành 01–03. Iframe tự đổi chiều cao theo nội dung. Giảm chuyển động: tắt mọi animation/transition trong iframe.
+
+**Hiệu ứng chính K4:** không thêm; tương tác là do người xem bấm.
+
+**Chưa xong:** chữ trong demo là chữ của bản gốc, không lấy từ `phase-04-copy-vi.md` (xem Q-3b1). Bản tĩnh khi JS lỗi: chưa làm; định dùng dải ảnh thật làm bản tĩnh. Khi dựng S-b: chuyển Lab thành section thật `.s-case3-dau-ra` (không iframe) hoặc giữ iframe; chờ Ngọc chọn (Q-3b3).
+
+**Q-3b (mới):**
+1. Chữ trong 3 module (tiêu đề, mô tả, "Phần tôi tham gia", nhãn nút) lấy nguyên từ bản gốc, chưa có trong copy v4.1. Giữ nguyên hay đưa vào copy để chị duyệt?
+2. Nút K3 "Mở demo ↓" là chữ mới (copy chỉ có trường "Thử ngay"). Có đồng ý không?
+3. Khi dựng: giữ iframe (nhanh, giống bản gốc 100%) hay viết lại thành section thường (đồng bộ hơn với các trang khác, mất khoảng 1 phiên)?
+4. K3 bên phải vẫn là mock tĩnh, nay trùng ý với demo thật ở K4. Giữ hay bỏ mock để K3 chỉ còn 4 trường chữ?
