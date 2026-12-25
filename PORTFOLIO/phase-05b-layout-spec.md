@@ -1638,3 +1638,16 @@ K2: hiểu "B" = phương án thứ 2 của v3 (**H** hai cột đối xứng), 
 
 Nhãn loại và tên ngắn dưới ảnh (vd. "Tài liệu vận hành · Kịch bản đào tạo nhân viên gian hàng") đặt theo nội dung ảnh, không có trong copy → Q-2d9. L chọn Dream Christmas làm nổi bật → Q-2d10.
 Khuyến nghị v4: A · H · C · **K** · A.
+
+### 15e. S-c v5 (25/12) — Ngọc: "K2 H; K4 chưa phần nào ổn, ảnh bị dàn trải nhiều với kích cỡ khác nhau quá nhiều"
+**K2 ✅ chốt H** (khung chia đôi Bài toán | Tôi phụ trách). K4 làm lại với nguyên tắc: **trong một dải, mọi ảnh cùng khung, cùng cỡ**; gom gọn, không trải dài. Wireframe `wireframe/case-vincom-2d-{v5m,v5n,v5o,v5rec}.html` (A · H · C · M/N/O · A). Ảnh `qa/buoc2d/v5*-*.jpg`.
+
+| Phương án | Mô tả | Ref | Đo @1440 · 375 |
+|---|---|---|---|
+| **M** (khuyến nghị, đổi dạng) | 2 dải theo định dạng: dải dọc 3:4 (8 ảnh: bài đăng, website, video TikTok, 6 ảnh/hàng) + dải ngang 16:9 (12 deck · tài liệu, 4 ảnh/hàng), nút ‹ › cuộn dải. Chấm màu dưới ảnh = mảng, chú giải 4 mảng ở đầu | R14 quynh.moe (dải ảnh), Editroom (nhãn dưới thẻ) | 966 · 862 |
+| N | Tab 4 mảng (đúng copy: nhóm theo mảng K3) + một hàng 4 khung 4:3 đúng cùng cỡ, ảnh lấp khung từ mép trên; mảng > 4 ảnh có ‹ › | case 1 Ba nhóm A3 (nút viên) | 644 · 685 |
+| O | Một khung trình chiếu cố định 16:8, ảnh dọc đặt giữa nền mờ của chính nó; hàng ảnh nhỏ vuông 52 px cùng cỡ chia theo 4 mảng | R1 Granola (khung ghim, đổi nội dung) | 1128 · 639 |
+
+Lưu ý: ảnh trong khung đồng cỡ bị cắt bớt mép dưới (bài đăng) hoặc hai bên (ảnh vuông); bấm vào ảnh xem bản đầy đủ.
+**Conflict Q-2d11:** copy K4 ghi "nhóm theo 4 mảng của K3" (và K-7). M nhóm theo **định dạng**, chỉ giữ mảng bằng chấm màu → cần Ngọc quyết; N giữ đúng nhóm theo mảng.
+Khuyến nghị v5: A · H · C · **M** · A (hoặc N nếu giữ đúng copy).
