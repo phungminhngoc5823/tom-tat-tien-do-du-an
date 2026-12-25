@@ -1,0 +1,89 @@
+/* S7 · Về tôi · AC1 v5b (Ngọc duyệt 19/12). Nền --c-alt (G-R1).
+   Khung cửa sổ hồ sơ (từ C) + thẻ ảnh giấy xoay (từ A). Không dùng màu N1–N5 làm nhóm (G-R7);
+   ngoại lệ đã duyệt: chip chứng chỉ nền gradient --n2-line → --n5-line là trang trí, như quầng nền Hero.
+   Hiệu ứng chính duy nhất: thẻ ảnh trượt lên + xoay về, một lần. ?fx=0 / giảm chuyển động → hiện sẵn. */
+.s-ve-toi { padding-block: var(--section-y); overflow: clip; }
+.s-ve-toi h2, .s-ve-toi h3, .s-ve-toi h4 { margin: 0; }
+
+/* ---- tiêu đề: căn giữa từ 1024 (như S4, S5) ---- */
+.s-ve-toi__head { max-width: 760px; margin-bottom: var(--sp-10); }
+.s-ve-toi__sub { margin: var(--sp-4) 0 0; font-size: var(--fs-lead); color: var(--c-ink-800); text-wrap: balance; }
+@media (min-width: 1024px) { .s-ve-toi__head { margin: 0 auto var(--sp-20); text-align: center; } }
+
+/* ---- khung cửa sổ ---- */
+.s-ve-toi__win { position: relative; border-radius: var(--r-xl); background: var(--c-surface); border: 1px solid var(--c-line); box-shadow: 0 24px 60px -30px rgba(18, 21, 43, .22); }
+.s-ve-toi__bar { display: flex; gap: 6px; padding: 12px 18px; border-bottom: 1px solid var(--c-line); }
+.s-ve-toi__bar i { width: 9px; height: 9px; border-radius: 50%; background: var(--c-line); }
+.s-ve-toi__body { display: grid; grid-template-columns: 360px minmax(0, 1fr); }
+
+/* ---- cột trái: ảnh, tên, học vấn, chứng chỉ ---- */
+.s-ve-toi__side { position: relative; padding: 36px 28px 32px; border-right: 1px solid var(--c-line); border-bottom-left-radius: var(--r-xl);
+  background: color-mix(in srgb, var(--c-alt) 50%, var(--c-surface)); }
+.s-ve-toi__photo { position: relative; width: 268px; margin: 0 0 36px 6px; transition: transform .9s var(--ease), opacity .6s; }
+.s-ve-toi__photo::before { content: ""; position: absolute; inset: 0; border-radius: var(--r-xl); background: var(--c-surface); border: 1px solid var(--c-line); transform: rotate(5deg) translate(12px, 8px); }
+.s-ve-toi__img { position: relative; overflow: hidden; aspect-ratio: 4 / 5; border-radius: var(--r-xl); border: 6px solid var(--c-surface);
+  box-shadow: 0 18px 40px -18px rgba(18, 21, 43, .35); transform: rotate(-3deg);
+  background: radial-gradient(120% 60% at 70% 100%, var(--n2-50), transparent 70%), radial-gradient(90% 50% at 20% 95%, var(--n5-50), transparent 70%), linear-gradient(160deg, var(--c-alt), var(--c-line)); }
+.s-ve-toi__img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.s-ve-toi__name { margin: 0; font: 500 1.75rem/1.2 var(--font-head); color: var(--c-ink-900); }
+.s-ve-toi__now { margin: 4px 0 0; font-size: var(--fs-small); color: var(--c-ink-600); }
+.s-ve-toi__now b { font-weight: 600; color: var(--c-ink-800); }
+.s-ve-toi .s-ve-toi__lbl { margin: 0 0 10px; }
+.s-ve-toi__edu { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--c-line); }
+.s-ve-toi__deg { margin: 0; font-size: var(--fs-small); font-weight: 600; color: var(--c-ink-900); }
+.s-ve-toi__school { margin: 2px 0 0; font-size: var(--fs-small); color: var(--c-ink-800); }
+.s-ve-toi__time { margin: 2px 0 0; flex: none; font-size: var(--fs-label); font-weight: 600; color: var(--c-ink-600); font-variant-numeric: tabular-nums; }
+.s-ve-toi__certs { margin-top: 20px; }
+.s-ve-toi__certs ul { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.s-ve-toi__certs li { padding: 3px 10px; border-radius: var(--r-pill); font-size: .8125rem; line-height: 1.5; color: var(--c-ink-800);
+  background: linear-gradient(120deg, var(--n2-line), var(--n5-line)); }
+.s-ve-toi__certs b { font-weight: 700; color: var(--c-ink-900); }
+
+/* ---- cột phải: giới thiệu, nguyên tắc, kinh nghiệm ---- */
+.s-ve-toi__main { padding: 8px 40px 24px; }
+.s-ve-toi__blk { padding: 26px 0; border-bottom: 1px solid var(--c-line); }
+.s-ve-toi__blk:last-child { border-bottom: 0; }
+.s-ve-toi .s-ve-toi__blk > .s-ve-toi__lbl { margin-bottom: 16px; }
+.s-ve-toi__intro { margin: 0; font-family: var(--font-head); font-size: clamp(1.2rem, 1.08rem + .5vw, 1.45rem); line-height: 1.5; color: var(--c-ink-900); text-wrap: pretty; }
+.s-ve-toi__pr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 32px; margin: 0; padding: 0; list-style: none; }
+.s-ve-toi__pr li { display: flex; gap: 14px; }
+.s-ve-toi__pn { flex: none; width: 30px; font: 500 1.25rem/1.2 var(--font-head); color: var(--c-ink-600); }
+.s-ve-toi .s-ve-toi__pname { margin: 0 0 4px; font-family: var(--font-body); font-size: 1rem; font-weight: 700; line-height: 1.4; color: var(--c-ink-900); }
+.s-ve-toi__pr p { margin: 0; font-size: var(--fs-small); color: var(--c-ink-800); }
+.s-ve-toi__fd { position: relative; display: grid; gap: 16px; margin: 0; padding: 0 0 0 24px; list-style: none; }
+.s-ve-toi__fd::before { content: ""; position: absolute; left: 4px; top: 6px; bottom: 6px; width: 1px; background: var(--c-line); }
+.s-ve-toi__fd li { position: relative; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.s-ve-toi__dot { position: absolute; left: -24px; top: 6px; width: 9px; height: 9px; border-radius: 50%; background: var(--c-surface); border: 2px solid var(--c-ink-600); }
+.s-ve-toi__fd li:first-child .s-ve-toi__dot { border-color: var(--c-ink-900); background: var(--c-ink-900); }
+.s-ve-toi__role { margin: 0; font-size: var(--fs-small); color: var(--c-ink-800); }
+.s-ve-toi__role b { color: var(--c-ink-900); }
+.s-ve-toi__fd .s-ve-toi__time { margin: 0; }
+
+/* ---- hiệu ứng: thẻ ảnh trượt lên + xoay về (một lần) ---- */
+.s-ve-toi.is-fx .s-ve-toi__photo { transform: translateY(56px) rotate(4deg); opacity: 0; }
+.s-ve-toi.is-fx[data-anim] .s-ve-toi__photo { transform: none; opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .s-ve-toi__photo { transition: none; } }
+
+/* ---- responsive ---- */
+@media (min-width: 1024px) and (max-width: 1199px) { .s-ve-toi__photo { width: 288px; } }
+@media (max-width: 1023px) {
+  .s-ve-toi__body { grid-template-columns: minmax(0, 1fr); }
+  .s-ve-toi__side { display: grid; grid-template-columns: 150px minmax(0, 1fr); column-gap: 24px; align-items: end; padding: 24px;
+    border-right: 0; border-bottom: 1px solid var(--c-line); border-radius: 0; }
+  .s-ve-toi__photo { width: 150px; margin: 0; grid-row: span 3; }
+  .s-ve-toi__edu, .s-ve-toi__certs { grid-column: 1 / -1; }
+  .s-ve-toi__main { padding: 4px 24px 16px; }
+}
+@media (max-width: 599px) {
+  .s-ve-toi__side { grid-template-columns: 110px minmax(0, 1fr); column-gap: 18px; padding: 20px; }
+  .s-ve-toi__photo { width: 110px; }
+  .s-ve-toi__name { font-size: 1.375rem; }
+  .s-ve-toi__main { padding: 4px 20px 12px; }
+  .s-ve-toi__pr { grid-template-columns: minmax(0, 1fr); }
+  .s-ve-toi__fd li { flex-direction: column; gap: 2px; }
+}
+@media (max-width: 399px) {
+  .s-ve-toi__side { grid-template-columns: 80px minmax(0, 1fr); column-gap: 14px; padding: 18px; }
+  .s-ve-toi__photo { width: 80px; }
+  .s-ve-toi__name { font-size: 1.125rem; }
+}

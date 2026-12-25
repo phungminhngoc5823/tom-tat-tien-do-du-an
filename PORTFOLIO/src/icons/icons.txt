@@ -1,0 +1,19 @@
+# Icon Lucide dùng trên site (thêm tên rồi chạy tools/make_sprite.py)
+menu
+x
+arrow-right
+arrow-up-right
+mail
+chevron-down
+target
+search
+compass
+send
+circle-check
+refresh-cw
+check
+building-2
+briefcase
+calendar
+users
+wrench

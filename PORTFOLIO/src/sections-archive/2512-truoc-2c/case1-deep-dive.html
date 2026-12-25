@@ -1,0 +1,35 @@
+<!-- Case 1 · Deep dive (D2 "bảng so sánh kẻ mảnh" v6, Ngọc duyệt 22/12; phase-05b mục 11w, 11z-c, 11z-d).
+     Chữ theo phase-04-copy-vi.md (case 1, Deep dive): 3 trang × 2 trường (Bài toán · Positioning). Claim control + Kết quả dời sang section Outcome (chưa có).
+     Ảnh: màn đầu trang live (1CRM, SME) và 1SIGN bản mới (HTML Ngọc gửi 22/12), ảnh trang trí (alt rỗng, tên trang nằm ngay dưới).
+     Bảng thật (<table>), xếp bằng CSS grid; ≤ 899 mỗi trang thành một khối dọc, nhãn trường hiện trong ô. -->
+<section class="s-case1-deep-dive" id="deep-dive" data-section="case1-deep-dive" aria-labelledby="s-case1-deep-dive-title">
+  <div class="container">
+    <h2 class="s-case1-deep-dive__h2" id="s-case1-deep-dive-title" data-vi="Deep dive" data-en="">Deep dive</h2>
+    <div class="s-case1-deep-dive__wrap" data-fx-target>
+      <table class="s-case1-deep-dive__t" aria-labelledby="s-case1-deep-dive-title">
+        <thead>
+        <tr class="s-case1-deep-dive__tr">
+          <td class="s-case1-deep-dive__corner"></td>
+          <th class="s-case1-deep-dive__ch" scope="col" style="--k:0"><span class="s-case1-deep-dive__th"><img src="@img/case1/deep-dive/1crm.webp" width="960" height="500" decoding="async" alt=""></span><span class="s-case1-deep-dive__hd"><span class="s-case1-deep-dive__no" aria-hidden="true">01</span><span class="s-case1-deep-dive__pg" lang="en" data-vi="1CRM" data-en="">1CRM</span><span class="s-case1-deep-dive__tt" data-vi="Positioning cho trang Product đầu tiên" data-en="">Positioning cho trang Product đầu tiên</span></span></th>
+          <th class="s-case1-deep-dive__ch" scope="col" style="--k:1"><span class="s-case1-deep-dive__th"><img src="@img/case1/deep-dive/1sign.webp" width="960" height="500" decoding="async" alt=""></span><span class="s-case1-deep-dive__hd"><span class="s-case1-deep-dive__no" aria-hidden="true">02</span><span class="s-case1-deep-dive__pg" lang="en" data-vi="1SIGN" data-en="">1SIGN</span><span class="s-case1-deep-dive__tt" data-vi="Định vị khi chưa có positioning doc" data-en="">Định vị khi chưa có positioning doc</span></span></th>
+          <th class="s-case1-deep-dive__ch" scope="col" style="--k:2"><span class="s-case1-deep-dive__th"><img src="@img/case1/deep-dive/sme.webp" width="960" height="500" decoding="async" alt=""></span><span class="s-case1-deep-dive__hd"><span class="s-case1-deep-dive__no" aria-hidden="true">03</span><span class="s-case1-deep-dive__pg" lang="en" data-vi="SME" data-en="">SME</span><span class="s-case1-deep-dive__tt" data-vi="Định vị cho doanh nghiệp vừa làm vừa dò" data-en="">Định vị cho doanh nghiệp vừa làm vừa dò</span></span></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="s-case1-deep-dive__tr">
+          <th class="s-case1-deep-dive__rh" scope="row" style="--r:0" data-vi="Bài toán" data-en="">Bài toán</th>
+          <td class="s-case1-deep-dive__td" style="--k:0;--r:0"><span class="s-case1-deep-dive__ml" aria-hidden="true" data-vi="Bài toán" data-en="">Bài toán</span><p class="s-case1-deep-dive__v" data-vi="CRM là thị trường đông đối thủ; trang cần nói rõ 1CRM khác ở đâu mà không dùng claim so sánh nhất." data-en="">CRM là thị trường đông đối thủ; trang cần nói rõ 1CRM khác ở đâu mà không dùng claim so sánh nhất.</p></td>
+          <td class="s-case1-deep-dive__td" style="--k:1;--r:0"><span class="s-case1-deep-dive__ml" aria-hidden="true" data-vi="Bài toán" data-en="">Bài toán</span><p class="s-case1-deep-dive__v" data-vi="sản phẩm mới, chưa có tài liệu positioning riêng; rủi ro pháp lý nếu khách nhầm 1Office là nhà cung cấp chữ ký số (CA)." data-en="">sản phẩm mới, chưa có tài liệu positioning riêng; rủi ro pháp lý nếu khách nhầm 1Office là nhà cung cấp chữ ký số (CA).</p></td>
+          <td class="s-case1-deep-dive__td" style="--k:2;--r:0"><span class="s-case1-deep-dive__ml" aria-hidden="true" data-vi="Bài toán" data-en="">Bài toán</span><p class="s-case1-deep-dive__v" data-i18n-html data-vi="SME thường vướng ở một bài toán cụ thể, chưa sẵn ngân sách cho &lt;span class=&quot;s-case1-deep-dive__nw&quot;&gt;all-in-one&lt;/span&gt; và chọn công cụ theo kiểu vừa làm vừa dò." data-en="">SME thường vướng ở một bài toán cụ thể, chưa sẵn ngân sách cho <span class="s-case1-deep-dive__nw">all-in-one</span> và chọn công cụ theo kiểu vừa làm vừa dò.</p></td>
+        </tr>
+        <tr class="s-case1-deep-dive__tr">
+          <th class="s-case1-deep-dive__rh" scope="row" style="--r:1" lang="en" data-vi="Positioning" data-en="">Positioning</th>
+          <td class="s-case1-deep-dive__td" style="--k:0;--r:1"><span class="s-case1-deep-dive__ml" aria-hidden="true" lang="en" data-vi="Positioning" data-en="">Positioning</span><p class="s-case1-deep-dive__v" data-vi="headline category-based &quot;Phần mềm CRM quản lý xuyên suốt hành trình bán hàng, từ lead đến tiền thu&quot;, nhấn phạm vi end-to-end thay vì liệt kê tính năng." data-en="">headline category-based &quot;Phần mềm CRM quản lý xuyên suốt hành trình bán hàng, từ lead đến tiền thu&quot;, nhấn phạm vi end-to-end thay vì liệt kê tính năng.</p></td>
+          <td class="s-case1-deep-dive__td" style="--k:1;--r:1"><span class="s-case1-deep-dive__ml" aria-hidden="true" lang="en" data-vi="Positioning" data-en="">Positioning</span><p class="s-case1-deep-dive__v" data-vi="1SIGN là nền tảng ký số trong quy trình, kết nối nhà cung cấp chữ ký số, không định vị là CA." data-en="">1SIGN là nền tảng ký số trong quy trình, kết nối nhà cung cấp chữ ký số, không định vị là CA.</p></td>
+          <td class="s-case1-deep-dive__td" style="--k:2;--r:1"><span class="s-case1-deep-dive__ml" aria-hidden="true" lang="en" data-vi="Positioning" data-en="">Positioning</span><p class="s-case1-deep-dive__v" data-vi="1Office là nền tảng linh hoạt, bắt đầu từ một nghiệp vụ và mở rộng khi cần; headline nhấn &quot;bắt đầu từ nhu cầu ưu tiên&quot;." data-en="">1Office là nền tảng linh hoạt, bắt đầu từ một nghiệp vụ và mở rộng khi cần; headline nhấn &quot;bắt đầu từ nhu cầu ưu tiên&quot;.</p></td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,27 @@
+<!-- 24/12: avatar dùng ảnh tạm avatar.jpg Ngọc gửi (Ảnh_Port.zip); ảnh trang trí nên alt rỗng, tên đã có ở lời chào. -->
+<!-- S1 · Hero · bố cục A1p (chốt 17/12): chữ "Marketing" lấp ngang + dòng vai trò; ảnh chân dung nằm ở ô bên trái đoạn giới thiệu (desktop) / ảnh tròn nhỏ cạnh lời chào (< 1024).
+     Chữ nguyên văn phase-04-copy-vi.md mục S1. Hiệu ứng (hero.js): chỉ chạy khi có JS và không bật giảm chuyển động; ?fx=0 để tắt khi so sánh. "Marketing" và dòng vai trò là chữ tiếng Anh dùng chung cho cả 2 bản, không gắn data-vi/data-en. -->
+<section class="s-hero" id="hero" data-section="hero" aria-labelledby="s-hero-title">
+  <div class="s-hero__aura" aria-hidden="true"></div>
+  <div class="container s-hero__inner">
+    <p class="s-hero__badge" data-fx style="--d:0ms"><span class="s-hero__dot" aria-hidden="true"></span><span data-vi="Đang tìm cơ hội mới" data-en="">Đang tìm cơ hội mới</span></p>
+
+    <h1 class="s-hero__title" id="s-hero-title">
+      <span class="s-hero__hello" data-fx style="--d:80ms">
+        <span class="s-hero__avatar s-hero__avatar--sm" aria-hidden="true"><img class="s-hero__pic" src="@img/avatar.webp" width="400" height="400" alt="" decoding="async"></span>
+        <span data-vi="Xin chào, tôi là &lt;b&gt;Minh Ngọc&lt;/b&gt;" data-en="" data-i18n-html>Xin chào, tôi là <b>Minh Ngọc</b></span>
+      </span>
+      <span class="s-hero__display" lang="en">Marketing</span>
+    </h1>
+    <div class="s-hero__line" aria-hidden="true"></div>
+    <p class="s-hero__roles" lang="en"><span class="s-hero__role" data-n="2" style="--i:0">Product</span><span class="s-hero__sep" aria-hidden="true"> · </span><span class="s-hero__role" data-n="4" style="--i:1">Brand</span><span class="s-hero__sep" aria-hidden="true"> · </span><span class="s-hero__role" data-n="3" style="--i:2">Growth</span><span class="s-hero__sep" aria-hidden="true"> · </span><span class="s-hero__role" data-n="1" style="--i:3">Strategy</span></p>
+
+    <div class="s-hero__row">
+      <div class="s-hero__avatar s-hero__avatar--lg" aria-hidden="true" data-fx style="--d:1150ms"><img class="s-hero__pic" src="@img/avatar.webp" width="400" height="400" alt="" decoding="async"></div>
+      <div class="s-hero__body" data-fx style="--d:1250ms">
+        <p class="s-hero__intro" data-vi="Hiện tôi đang làm Product Marketing tại 1Office, trước đó phụ trách truyền thông thương hiệu và social media cho chuỗi Vincom Retail. Với cả B2B và B2C, mục tiêu của tôi đều là truyền tải thông điệp để khách hàng thấy rõ sản phẩm giải quyết được vấn đề gì của họ." data-en="">Hiện tôi đang làm Product Marketing tại 1Office, trước đó phụ trách truyền thông thương hiệu và social media cho chuỗi Vincom Retail. Với cả B2B và B2C, mục tiêu của tôi đều là truyền tải thông điệp để khách hàng thấy rõ sản phẩm giải quyết được vấn đề gì của họ.</p>
+        <a class="btn btn--primary" href="#du-an"><span data-vi="Xem dự án" data-en="">Xem dự án</span></a>
+      </div>
+    </div>
+  </div>
+</section>

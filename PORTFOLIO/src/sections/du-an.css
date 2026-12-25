@@ -1,0 +1,103 @@
+/* S3 · Dự án · Bước 2b (25/12, Ngọc chọn C): lưới 2 × 2 đều, 4 thẻ cùng 7 trường. Chỉ dùng token L4.
+   Màu thương hiệu dự án chỉ nằm trong vùng ảnh (1Office cam–đào · 1AI xanh–tím · Lead gen xanh 1Office · Vincom hồng N4);
+   chữ, tag, nút giữ màu mực. Thẻ ★ có thêm nền cam–trắng cho cả thẻ. Spec: phase-05b mục 13. */
+.s-du-an { padding-block: var(--section-y); }
+.s-du-an [data-brand="1office"] { --t50: #FFF6F1; --tl: #FDDCCB; }
+.s-du-an [data-brand="ebook"]   { --t50: #EEF4FF; --tl: #CDE0FF; }
+.s-du-an [data-brand="1ai"]     { --t50: #F5F2FF; --tl: #E2D8FF; }
+.s-du-an [data-brand="vincom"]  { --t50: var(--n4-50); --tl: var(--n4-line); }
+
+.s-du-an__head { margin-bottom: var(--sp-12); }
+.s-du-an__head h2 { margin: 0; }
+.s-du-an__sub { margin: var(--sp-4) 0 0; font-size: var(--fs-lead); color: var(--c-ink-800); text-wrap: balance; }
+
+.s-du-an__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-6); }
+.s-du-an__card {
+  position: relative; display: flex; flex-direction: column; overflow: hidden;
+  background: var(--c-surface); border-radius: var(--r-xl); box-shadow: inset 0 0 0 1px var(--c-line);
+  transition: transform var(--motion-base) var(--ease), box-shadow var(--motion-base) var(--ease);
+}
+.s-du-an__card--feat { background: linear-gradient(170deg, #FFFFFF 40%, #FFF6F1 75%, #FFE4D6 100%); box-shadow: inset 0 0 0 1px #FDDCCB; }
+
+/* ---- chữ ---- */
+.s-du-an__body { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: var(--sp-4); flex: 1; padding: var(--sp-6) var(--sp-8) var(--sp-5); }
+.s-du-an__title { margin: calc(-1 * var(--sp-2)) 0 0; font-size: var(--fs-h3); text-wrap: balance; }
+.s-du-an__card--feat .s-du-an__title { font-size: var(--fs-h3-lg); }
+.s-du-an__pl { color: var(--c-ink-800); }  /* B2B / B2C: chữ thường, không chấm màu */
+.s-du-an__txt { margin: 0; font-size: var(--fs-small); line-height: 1.6; color: var(--c-ink-800); text-wrap: pretty; }
+.s-du-an__f--kq { padding-top: var(--sp-4); border-top: 1px solid var(--c-line); }
+.s-du-an__card--feat .s-du-an__f--kq { border-top-color: #FDDCCB; }
+.s-du-an__list { margin: 0; padding: 0; display: grid; gap: var(--sp-2); font-size: var(--fs-small); line-height: 1.55; color: var(--c-ink-800); }
+.s-du-an__list li { position: relative; padding-left: 16px; text-wrap: pretty; }
+.s-du-an__list li::before { content: ""; position: absolute; left: 2px; top: .68em; width: 5px; height: 5px; border-radius: 50%; background: var(--c-ink-600); }
+.s-du-an__list b { font-weight: 600; color: var(--c-ink-900); }
+.s-du-an__stats { margin-top: var(--sp-1); }  /* C-STAT (02-components) */
+.s-du-an__stats .stat__num { font-size: clamp(2rem, 1.6rem + 1.4vw, 2.75rem); }
+/* Điểm nhấn: ô nền nhạt + sao 4 cánh (CSS) + gạch gradient chữ ký --sig bên trái */
+.s-du-an__dn { position: relative; display: flex; gap: 10px; align-items: flex-start; margin: 0; padding: 12px 14px 12px 16px; overflow: hidden;
+  border-radius: var(--r-md); font-size: var(--fs-small); line-height: 1.55; color: var(--c-ink-900); background: var(--c-alt); text-wrap: pretty; }
+.s-du-an__dn::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--sig); }
+.s-du-an__card--feat .s-du-an__dn { background: rgba(255, 255, 255, .75); }
+.s-du-an__star { flex: none; width: 14px; height: 14px; margin-top: 3px; background: var(--c-ink-900);
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%); }
+
+/* Nút "Xem chi tiết": phủ cả thẻ */
+.s-du-an__go { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: auto; align-self: end; justify-self: start; font-weight: 600; font-size: var(--fs-small); }
+.s-du-an__go::after { content: ""; position: absolute; inset: 0; z-index: 7; border-radius: inherit; }
+.s-du-an__go:focus-visible { box-shadow: none; }
+.s-du-an__card:has(.s-du-an__go:focus-visible) { box-shadow: inset 0 0 0 1px var(--c-line), var(--ring-focus); }
+.s-du-an__go .icon { transition: transform var(--motion-fast) var(--ease); }
+
+/* ---- ảnh: khung trình duyệt + điện thoại (thẻ ★, Lead gen) · 2 cửa sổ xếp bậc (AI) · ảnh tràn (Vincom). Không xoay. ---- */
+.s-du-an__media { position: relative; overflow: hidden; background: var(--t50); }
+.s-du-an__m { position: relative; aspect-ratio: 16 / 8.6; }
+.s-du-an .s-du-an__m img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.s-du-an .s-du-an__m--vin img { object-position: center 40%; }
+.s-du-an__card--feat .s-du-an__media { background: linear-gradient(140deg, #FFFFFF 0%, #FFF6F1 45%, #FFE4D6 100%); }
+.s-du-an [data-brand="ebook"] .s-du-an__media { background: linear-gradient(140deg, #FFFFFF 0%, #EEF4FF 50%, #CDE0FF 100%); }
+.s-du-an [data-brand="1ai"] .s-du-an__media { background: linear-gradient(140deg, #FFFFFF 0%, #F5F2FF 45%, #E2D8FF 100%); }
+.s-du-an__desk { position: absolute; left: 6%; top: 10%; width: 78%; aspect-ratio: 16 / 10; display: block; overflow: hidden;
+  border-radius: 12px; background: #fff; box-shadow: var(--shadow-md); transition: transform var(--motion-slow) var(--ease); }
+.s-du-an__mob { position: absolute; right: 5%; bottom: 8%; width: 20%; aspect-ratio: 390 / 844; display: block; overflow: hidden; z-index: 2;
+  border-radius: 16px; background: #fff; box-shadow: 0 0 0 4px var(--c-ink-900), var(--shadow-md); transition: transform var(--motion-slow) var(--ease); }
+.s-du-an .s-du-an__m--lg .s-du-an__mob img { object-fit: contain; object-position: top center; background: #fff; }  /* quảng cáo FB: giữ đủ bề ngang */
+.s-du-an__desk--back { left: 18%; top: 7%; width: 74%; box-shadow: var(--shadow-sm); }
+.s-du-an__desk--front { left: 6%; top: 24%; width: 74%; z-index: 2; }
+
+@media (hover: hover) {
+  .s-du-an__card:hover { transform: translateY(-4px); box-shadow: inset 0 0 0 1px var(--c-line), var(--shadow-md); }
+  .s-du-an__card--feat:hover { box-shadow: inset 0 0 0 1px #FDDCCB, var(--shadow-md); }
+  .s-du-an__card:hover .s-du-an__go .icon { transform: translateX(3px); }
+  .s-du-an__card:hover .s-du-an__mob, .s-du-an__card:hover .s-du-an__desk--front { transform: translateY(-8px); }
+}
+
+/* ≥ 1024: 2 thẻ cùng hàng dùng chung hàng (subgrid) → ảnh, tag, tên, 4 trường, nút thẳng hàng */
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 1024px) {
+    .s-du-an__card { display: grid; grid-row: span 8; grid-template-rows: subgrid; row-gap: 0; }
+    .s-du-an__body { grid-row: span 7; grid-template-rows: subgrid; }
+    .s-du-an__title { margin: 0; }
+    .s-du-an__go { margin-top: 0; }
+  }
+}
+
+/* ---- < 1024: một cột ---- */
+@media (max-width: 1023px) {
+  .s-du-an__grid { grid-template-columns: minmax(0, 1fr); }
+  .s-du-an__m { aspect-ratio: 16 / 9; }
+}
+/* ---- < 768 ---- */
+@media (max-width: 767px) {
+  .s-du-an__head { margin-bottom: var(--sp-8); }
+  .s-du-an__sub { text-wrap: pretty; }
+  .s-du-an__grid { gap: var(--sp-5); }
+  .s-du-an__card { border-radius: var(--r-lg); }
+  .s-du-an__body { padding: var(--sp-5) var(--sp-5) var(--sp-4); row-gap: var(--sp-3); }
+  .s-du-an__desk { border-radius: 8px; }
+  .s-du-an__mob { border-radius: 10px; box-shadow: 0 0 0 3px var(--c-ink-900), var(--shadow-md); }
+  .s-du-an__f--kq { padding-top: var(--sp-3); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .s-du-an__card, .s-du-an__mob, .s-du-an__desk { transition: none; }
+  .s-du-an__card:hover { transform: none; }
+}

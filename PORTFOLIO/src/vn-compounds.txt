@@ -1,0 +1,83 @@
+# Cụm từ tiếng Việt không được tách khi xuống dòng.
+# build.py nối các chữ trong cụm bằng khoảng trắng không ngắt (U+00A0), cả trong chữ hiển thị và thuộc tính data-vi.
+# Quy tắc tự động (không cần liệt kê): số + chữ liền sau ("4 master", "358 lead", "~5 tuần"); không để "·" đứng đầu dòng.
+# Mỗi dòng một cụm, phân biệt hoa thường. Cụm dài đặt trước cụm ngắn.
+Phùng Minh Ngọc
+Minh Ngọc
+Product Marketing
+Marketing Ops
+B2B SaaS
+landing page
+master layout
+gần đây
+cơ hội mới
+Xem dự án
+Về tôi
+Liên hệ
+Cách làm
+Năng lực
+Dự án
+Vincom Retail
+dùng chung
+trung tâm thương mại
+Research & Strategy
+Growth & Analytics
+Sales & Marketing
+Social Media
+Dream Christmas
+AI Readiness
+ICP Scoring
+lead generation
+owned media
+Brand & CX
+chatbot 1AI
+Chatbot 1AI
+Zalo OA
+Mục tiêu
+Phạm vi
+Kết quả
+nửa ngày
+Product Marketing · 2026
+Research & Strategy · 2026
+Marketing Ops · 2025
+còn 15–30 phút
+báo cáo
+trên website
+từ 07/2026
+toàn bộ funnel
+các kênh của chuỗi
+dịch vụ B2B
+≥ 3 ICP
+dự án
+đối thủ
+competitive benchmark
+theo category
+khách hàng
+nội dung
+thời gian
+triển khai
+sản phẩm
+chuẩn hoá
+pain point map
+Hero Anatomy
+Master layout
+messaging doc
+decision log
+demo HTML
+báo cáo QA
+Brief từng trang
+Tab duyệt
+pain point
+# case 2 (24/12)
+kênh content
+email, CRM
+page 1Office
+# 24/12 điều hướng
+trung tâm
+fanpage từng
+# 25/12 S3 card 2b
+social automation
+# 25/12 case 1 Bước 2c
+sau go-live
+lên website
+AI & No-code

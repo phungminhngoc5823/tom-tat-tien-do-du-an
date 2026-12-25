@@ -1,0 +1,1 @@
+# Quy ước tương tự vn-compounds.txt cho bản EN (áp cho thuộc tính data-en). Điền khi có copy EN (bước L8).

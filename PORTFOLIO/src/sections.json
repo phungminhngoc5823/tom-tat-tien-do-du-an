@@ -1,0 +1,145 @@
+{
+  "_ghi_chu": "Thứ tự section từng trang. status: built = đã dựng (ghép html/css/js), placeholder = khung giữ chỗ khi dev. Chữ hiển thị lấy từ phase-04-copy-vi.md.",
+  "pages": {
+    "index": {
+      "out": "dist/index.html",
+      "title_vi": "Phùng Minh Ngọc · Marketing",
+      "title_en": "",
+      "desc_vi": "Minh Ngọc, Product Marketing tại 1Office. Positioning, landing page, lead generation B2B SaaS và brand communication cho Vincom Retail.",
+      "desc_en": "",
+      "header": "header",
+      "footer": "footer",
+      "sections": [
+        {
+          "id": "hero",
+          "label": "S1 · Hero",
+          "status": "built"
+        },
+        {
+          "id": "du-an",
+          "label": "S3 · Dự án",
+          "status": "built"
+        },
+        {
+          "id": "cach-lam",
+          "label": "S4 · Cách làm",
+          "status": "built",
+          "bg": "alt"
+        },
+        {
+          "id": "nang-luc",
+          "label": "S5 · Năng lực",
+          "status": "built"
+        },
+        {
+          "id": "ve-toi",
+          "label": "S7 · Về tôi",
+          "status": "built",
+          "bg": "alt"
+        },
+        {
+          "id": "lien-he",
+          "label": "S8 · Liên hệ",
+          "status": "built"
+        }
+      ]
+    },
+    "case-landing-page-1office": {
+      "out": "dist/case/landing-page-1office/index.html",
+      "home": "../../index.html",
+      "title_vi": "Hệ thống landing page cho một nền tảng nhiều sản phẩm · Phùng Minh Ngọc",
+      "title_en": "",
+      "desc_vi": "11 trang theo product, use case, segment và ngành, triển khai trên master layout chuẩn hoá cho từng category.",
+      "desc_en": "",
+      "header": "header",
+      "footer": "footer",
+      "sections": [
+        {
+          "id": "case1-mo-dau",
+          "label": "K1 · Mở đầu",
+          "status": "built"
+        },
+        {
+          "id": "case1-bai-toan",
+          "label": "K2 · Bài toán & vai trò",
+          "status": "built",
+          "bg": "alt"
+        },
+        {
+          "id": "case1-tiep-can",
+          "label": "K3 · Cách tiếp cận · 3 bước",
+          "status": "built"
+        },
+        {
+          "id": "case1-ba-nhom",
+          "label": "K3 · Ba nhóm trang (★ mở rộng)",
+          "status": "built"
+        },
+        {
+          "id": "case1-dau-ra",
+          "label": "K4 · Đầu ra",
+          "status": "built",
+          "bg": "alt"
+        },
+        {
+          "id": "case1-ket-qua",
+          "label": "K5 · Kết quả & bài học",
+          "status": "built"
+        },
+        {
+          "id": "case1-dieu-huong",
+          "label": "K6 · Điều hướng",
+          "status": "built"
+        }
+      ]
+    },
+    "case-lead-gen-b2b-da-kenh": {
+      "out": "dist/case/lead-gen-b2b-da-kenh/index.html",
+      "home": "../../index.html",
+      "title_vi": "Content funnel cho chuỗi ebook B2B, từ quảng cáo đến CRM · Phùng Minh Ngọc",
+      "title_en": "",
+      "desc_vi": "Mỗi tháng một ebook về bài toán quản trị theo ngành; content cho Ads, landing page, email ABM và sàng lọc lead trên CRM.",
+      "desc_en": "",
+      "header": "header",
+      "footer": "footer",
+      "sections": [
+        {
+          "id": "case2-mo-dau",
+          "label": "Mở đầu",
+          "status": "built"
+        },
+        {
+          "id": "case2-bai-toan",
+          "label": "Bài toán & vai trò",
+          "status": "built",
+          "bg": "alt"
+        },
+        {
+          "id": "case2-cach-lam",
+          "label": "Cách làm",
+          "status": "built"
+        },
+        {
+          "id": "case2-dau-ra",
+          "label": "Sản phẩm đầu ra",
+          "status": "built",
+          "bg": "alt"
+        },
+        {
+          "id": "case2-bai-hoc",
+          "label": "Bài học",
+          "status": "built"
+        },
+        {
+          "id": "case2-dieu-huong",
+          "label": "Điều hướng",
+          "status": "built"
+        }
+      ]
+    }
+  },
+  "redirects": {
+    "dist/case/ebook-lead-generation/index.html": "../lead-gen-b2b-da-kenh/"
+  },
+  "_ghi_chu_redirects": "24/12: đổi slug case 4 (Ngọc duyệt). URL cũ ghi trang chuyển hướng sang URL mới."
+}

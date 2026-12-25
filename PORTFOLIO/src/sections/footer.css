@@ -1,0 +1,17 @@
+/* S9 · Footer — một dòng chia hai cụm (giữ thứ tự copy: tên · email · © 2026) */
+.s-footer { background: var(--c-alt); border-top: 1px solid var(--c-line); }
+.s-footer__row {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: var(--sp-2) var(--sp-6); padding-block: var(--sp-8);
+  font-size: var(--fs-small); color: var(--c-ink-600);
+}
+.s-footer__id span:first-child { color: var(--c-ink-900); font-weight: 600; }
+.s-footer__dot { color: var(--c-ink-600); padding: 0 2px; }
+.s-footer__mail { display: inline-block; padding-block: 4px; color: var(--c-ink-800); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+.s-footer__mail:hover { color: var(--c-ink-900); text-decoration-thickness: 2px; }
+@media (max-width: 767px) {
+  .s-footer__row { flex-direction: column; align-items: flex-start; padding-block: var(--sp-6); }
+  /* Email xuống dòng riêng: ẩn dấu chấm giữa để không treo cuối dòng */
+  .s-footer__id .s-footer__dot { display: none; }
+  .s-footer__mail { display: block; width: fit-content; }
+}

@@ -1,0 +1,50 @@
+/* Case 1 · K3 · 3 bước (A "ba thẻ nối ngang", duyệt 25/12). Ref: R9 monday (thẻ trắng viền 1px, nối mũi tên), R16 Yogi Suria (nhãn "01 ——").
+   Vạch màu đầu thẻ N5 · N2 · N1. Ảnh sheet trong khung cửa sổ, bấm để phóng to (dialog). ≤ 1023: 1 cột, ảnh + chữ cạnh nhau; ≤ 639: ảnh trên chữ.
+   Hiệu ứng chính: 3 thẻ hiện lần lượt một lần khi cuộn tới; ?fx=0 / giảm chuyển động: hiện sẵn. */
+.s-case1-tiep-can { padding-block: var(--section-y); }
+.s-case1-tiep-can :where(p, h2, h3, ol) { margin: 0; }
+.s-case1-tiep-can__head { display: grid; gap: var(--sp-2); }
+.s-case1-tiep-can__h2 { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-h2); line-height: var(--lh-head); color: var(--c-ink-900); }
+.s-case1-tiep-can__h3 { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-h3-lg); line-height: 1.25; color: var(--c-ink-800); }
+.s-case1-tiep-can__steps { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-10); margin-top: var(--sp-10) !important; padding: 0; list-style: none; }
+.s-case1-tiep-can__it { position: relative; display: grid; grid-template-rows: auto 1fr; gap: var(--sp-5); padding: var(--sp-4) var(--sp-4) var(--sp-6); border-radius: var(--r-lg); background: var(--c-surface);
+  box-shadow: inset 0 3px 0 var(--m, var(--n5-mid)), inset 0 0 0 1px var(--c-line); }
+.s-case1-tiep-can__it:nth-child(2) { --m: var(--n2-mid); }
+.s-case1-tiep-can__it:nth-child(3) { --m: var(--n1-mid); }
+.s-case1-tiep-can__it:not(:last-child)::after { content: "→"; position: absolute; z-index: 2; top: calc(var(--sp-4) + 22%); right: calc(-1 * var(--sp-10) / 2 - 18px); display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;
+  background: var(--c-surface); box-shadow: 0 0 0 1px var(--c-line), 0 6px 14px -8px rgba(18, 21, 43, .3); font-size: 16px; color: var(--c-ink-900); }
+.s-case1-tiep-can__btn { position: relative; display: grid; grid-template-rows: auto 1fr; width: 100%; aspect-ratio: 16 / 10; padding: 0; border: 0; border-radius: var(--r-md); overflow: hidden; background: #fff; cursor: zoom-in;
+  box-shadow: 0 0 0 1px var(--c-line), 0 14px 30px -22px rgba(18, 21, 43, .35); transition: box-shadow .3s; }
+.s-case1-tiep-can__btn:hover { box-shadow: 0 0 0 1px var(--c-ink-600), 0 18px 34px -22px rgba(18, 21, 43, .45); }
+.s-case1-tiep-can__btn:focus-visible { outline: 2px solid var(--c-ink-900); outline-offset: 3px; }
+.s-case1-tiep-can__bar { display: flex; gap: 5px; padding: 8px 10px; border-bottom: 1px solid var(--c-line); background: #FAFAFC; }
+.s-case1-tiep-can__bar i { width: 7px; height: 7px; border-radius: 50%; background: var(--c-line); }
+.s-case1-tiep-can .s-case1-tiep-can__btn img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: left top; }
+.s-case1-tiep-can__tx { display: grid; gap: var(--sp-3); align-content: start; padding-inline: var(--sp-2); }
+.s-case1-tiep-can__n { display: flex; align-items: center; gap: 10px; font: 600 var(--fs-label)/1 var(--font-body); letter-spacing: .06em; color: var(--c-ink-600); }
+.s-case1-tiep-can__n i { width: 28px; height: 1px; background: currentColor; opacity: .5; }
+.s-case1-tiep-can__p { font-size: var(--fs-small); line-height: 1.65; color: var(--c-ink-800); text-wrap: pretty; }
+.s-case1-tiep-can__p b { display: block; margin-bottom: 4px; font: 500 1.2rem/1.3 var(--font-head); color: var(--c-ink-900); }
+.s-case1-tiep-can__claim { display: inline-block; padding: 1px 9px; border-radius: var(--r-pill); font-size: var(--fs-label); font-weight: 600; line-height: 1.6; }
+.s-case1-tiep-can__claim--0 { background: var(--n1-50); color: var(--n1-text); box-shadow: inset 0 0 0 1px var(--n1-line); }
+.s-case1-tiep-can__claim--1 { background: var(--n3-50); color: var(--n3-text); box-shadow: inset 0 0 0 1px var(--n3-line); }
+.s-case1-tiep-can__claim--2 { background: var(--c-alt); color: var(--c-ink-600); box-shadow: inset 0 0 0 1px var(--c-line); text-decoration: line-through; text-decoration-thickness: 1px; }
+.s-case1-tiep-can__dot { color: var(--c-ink-600); }
+/* khung phóng to */
+.s-case1-tiep-can__lb { width: min(1120px, calc(100vw - 32px)); max-height: calc(100vh - 32px); margin: auto; padding: 0; border: 0; border-radius: var(--r-lg); background: #fff; box-shadow: 0 30px 80px -20px rgba(18, 21, 43, .5); overflow: auto; }
+.s-case1-tiep-can__lb::backdrop { background: rgba(18, 21, 43, .55); }
+.s-case1-tiep-can__lb-img { display: block; width: 100%; height: auto; }
+.s-case1-tiep-can__lb-cap { padding: 10px 16px 14px; border-top: 1px solid var(--c-line); font-size: var(--fs-small); color: var(--c-ink-800); }
+.s-case1-tiep-can__lb-x { position: absolute; right: 10px; top: 10px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: var(--c-ink-900); color: #fff; font-size: 22px; line-height: 1; cursor: pointer; }
+.s-case1-tiep-can__lb-x:focus-visible { outline: 2px solid var(--c-ink-900); outline-offset: 2px; }
+/* hiệu ứng */
+.s-case1-tiep-can__it { transition: opacity .5s var(--ease) calc(var(--i) * .14s), transform .8s cubic-bezier(.19, 1, .22, 1) calc(var(--i) * .14s); }
+.s-case1-tiep-can.is-fx .s-case1-tiep-can__it { opacity: 0; transform: translateY(16px); }
+.s-case1-tiep-can.is-fx[data-anim] .s-case1-tiep-can__it { opacity: 1; transform: none; }
+@media (max-width: 1023px) {
+  .s-case1-tiep-can__steps { grid-template-columns: minmax(0, 1fr); gap: var(--sp-8); }
+  .s-case1-tiep-can__it { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: none; align-items: center; }
+  .s-case1-tiep-can__it:not(:last-child)::after { content: "↓"; top: auto; bottom: calc(-1 * var(--sp-8) / 2 - 18px); right: auto; left: 50%; margin-left: -18px; }
+}
+@media (max-width: 639px) { .s-case1-tiep-can__it { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .s-case1-tiep-can * { transition: none !important; } }

@@ -1,0 +1,116 @@
+{
+  "AB1": {
+    "name": "Lai A+B · nhấn cobalt",
+    "font_head": "Newsreader",
+    "font_body": "Be Vietnam Pro",
+    "bg": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "alt": "#F4F5FA",
+    "line": "#E2E4EE",
+    "ink900": "#12152B",
+    "ink800": "#2A2E45",
+    "ink600": "#5B5F76",
+    "accent": "#2B45D4",
+    "accent_hover": "#2236A8",
+    "on_accent": "#FFFFFF",
+    "link": "#2B45D4",
+    "radius": {
+      "sm": 8,
+      "md": 12,
+      "lg": 16,
+      "xl": 28,
+      "btn": 999
+    },
+    "fam": {
+      "N1": {
+        "c50": "#E7F7F1",
+        "line": "#BFE8D7",
+        "text": "#0E6447",
+        "mid": "#6CCFA6"
+      },
+      "N2": {
+        "c50": "#F6EEFF",
+        "line": "#E4D2FA",
+        "text": "#7030A8",
+        "mid": "#C29BEF"
+      },
+      "N3": {
+        "c50": "#F7F5DC",
+        "line": "#E6E2A3",
+        "text": "#585409",
+        "mid": "#D2CB55"
+      },
+      "N4": {
+        "c50": "#FDEEF6",
+        "line": "#F7CFE3",
+        "text": "#982C65",
+        "mid": "#EE97C2"
+      },
+      "N5": {
+        "c50": "#E6F6FA",
+        "line": "#BCE6F0",
+        "text": "#0A5E71",
+        "mid": "#62C3DA"
+      }
+    },
+    "serif": true,
+    "persona": "Nền trắng lạnh, 5 họ pastel và bo góc của B; tiêu đề Newsreader, nội dung Be Vietnam Pro của A. Màu nhấn cobalt của B. Tag N2 lệch sang tím hồng để không lẫn với nút."
+  },
+  "AB2": {
+    "name": "Lai A+B · nhấn mực xanh đen",
+    "font_head": "Newsreader",
+    "font_body": "Be Vietnam Pro",
+    "bg": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "alt": "#F4F5FA",
+    "line": "#E2E4EE",
+    "ink900": "#12152B",
+    "ink800": "#2A2E45",
+    "ink600": "#5B5F76",
+    "accent": "#12152B",
+    "accent_hover": "#2A2E45",
+    "on_accent": "#FFFFFF",
+    "link": "#12152B",
+    "radius": {
+      "sm": 8,
+      "md": 12,
+      "lg": 16,
+      "xl": 28,
+      "btn": 999
+    },
+    "fam": {
+      "N1": {
+        "c50": "#E7F7F1",
+        "line": "#BFE8D7",
+        "text": "#0E6447",
+        "mid": "#6CCFA6"
+      },
+      "N2": {
+        "c50": "#F6EEFF",
+        "line": "#E4D2FA",
+        "text": "#7030A8",
+        "mid": "#C29BEF"
+      },
+      "N3": {
+        "c50": "#F7F5DC",
+        "line": "#E6E2A3",
+        "text": "#585409",
+        "mid": "#D2CB55"
+      },
+      "N4": {
+        "c50": "#FDEEF6",
+        "line": "#F7CFE3",
+        "text": "#982C65",
+        "mid": "#EE97C2"
+      },
+      "N5": {
+        "c50": "#E6F6FA",
+        "line": "#BCE6F0",
+        "text": "#0A5E71",
+        "mid": "#62C3DA"
+      }
+    },
+    "serif": true,
+    "persona": "Giống AB-1, chỉ đổi màu nhấn sang mực xanh đen #12152B (trùng màu chữ tiêu đề). Trang trung tính hơn; màu chỉ đến từ 5 họ pastel và đường gradient."
+  }
+}

@@ -1,0 +1,22 @@
+# Bản build (tạo lại bằng tools/build.py và tools/export_standalone.py)
+PORTFOLIO/dist/
+PORTFOLIO/export/
+
+# Không đưa lên repo công khai (Ngọc chọn 25/12): ảnh gốc nội bộ chưa che (D12), wireframe các vòng S-a, ảnh ref website khác
+PORTFOLIO/assets/*
+!PORTFOLIO/assets/README.md
+!PORTFOLIO/assets/live/
+PORTFOLIO/wireframe/
+PORTFOLIO/refs/
+
+# Ảnh chụp QA (tạo lại bằng tools/qa.py; một số ảnh ghép cạnh ảnh ref) — chỉ giữ báo cáo .md
+PORTFOLIO/qa/*
+!PORTFOLIO/qa/*.md
+
+# Python, Node, bí mật
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+.DS_Store

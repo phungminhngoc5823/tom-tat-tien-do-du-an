@@ -1,0 +1,58 @@
+/* Case 1 · C3 "Bài toán" + C4 "Vai trò" (B, Ngọc duyệt 21/12; phase-05b mục 11l–11m).
+   Bài toán: 3 ô nối bằng đường đứt (01 → 02 → Outcome kỳ vọng viền N2 → N1), cột 1 : 0,75 : 1,25 để 3 ô đều chữ.
+   Vai trò: thanh 2 ngăn, Phụ trách nền pastel (6 nhãn) / Phối hợp nền trắng (2 dòng). */
+.s-case1-boi-canh { padding-block: var(--section-y); }
+.s-case1-boi-canh :where(p, h2, ul, ol) { margin: 0; }
+.s-case1-boi-canh__h2 { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-h2); line-height: var(--lh-head); color: var(--c-ink-900); }
+.s-case1-boi-canh__h2--sm { font-size: var(--fs-h3-lg); }
+.s-case1-boi-canh__k { font: 600 var(--fs-label)/1.2 var(--font-body); letter-spacing: .04em; text-transform: uppercase; color: var(--c-ink-600); }
+
+/* Bài toán: 3 ô nối nhau */
+.s-case1-boi-canh__flow { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .75fr) minmax(0, 1.25fr); gap: var(--sp-12); margin-top: var(--sp-10); padding: 0; list-style: none; }
+.s-case1-boi-canh__flow::before { content: ""; position: absolute; left: 4%; right: 4%; top: 50%; z-index: 0; border-top: 1.5px dashed var(--c-wire); transform-origin: left; }
+.s-case1-boi-canh__node { position: relative; z-index: 1; display: grid; align-content: start; gap: var(--sp-3); padding: var(--sp-6); border-radius: var(--r-lg); background: var(--c-surface);
+  box-shadow: 0 0 0 1px var(--c-line), 0 12px 28px -22px rgba(18, 21, 43, .25); }
+.s-case1-boi-canh__node + .s-case1-boi-canh__node::before { content: ""; position: absolute; left: calc(-1 * var(--sp-12) / 2 - 7px); top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%;
+  background: var(--c-surface); box-shadow: 0 0 0 1.5px var(--c-wire); }
+.s-case1-boi-canh__n { font: 500 var(--fs-small)/1 var(--font-head); color: var(--c-ink-600); }
+.s-case1-boi-canh__p { font-size: var(--fs-lead); line-height: 1.65; color: var(--c-ink-800); }
+.s-case1-boi-canh__node--out { border: 1.5px solid transparent;
+  background: linear-gradient(var(--c-surface), var(--c-surface)) padding-box, linear-gradient(135deg, var(--n2-mid), var(--n1-mid)) border-box;
+  box-shadow: 0 16px 36px -24px rgba(112, 48, 168, .35); }
+.s-case1-boi-canh__node--out .s-case1-boi-canh__p { font-weight: 500; color: var(--c-ink-900); }
+.s-case1-boi-canh__ol { font: 600 var(--fs-label)/1.2 var(--font-body); letter-spacing: .04em; text-transform: uppercase; color: var(--n2-text); }
+
+/* Vai trò: thanh 2 ngăn */
+.s-case1-boi-canh__role { margin-top: var(--sp-16); }
+.s-case1-boi-canh__split { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); margin-top: var(--sp-5); border-radius: var(--r-lg); overflow: hidden; box-shadow: 0 0 0 1px var(--c-line); }
+.s-case1-boi-canh__own { padding: var(--sp-6); background: linear-gradient(120deg, var(--n2-50), color-mix(in oklab, var(--n1-50) 60%, #fff)); }
+.s-case1-boi-canh__co { padding: var(--sp-6); background: var(--c-surface); border-left: 1px dashed var(--c-line); }
+.s-case1-boi-canh__chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: var(--sp-3); padding: 0; list-style: none; }
+.s-case1-boi-canh__chips li { padding: 7px 14px; border-radius: var(--r-pill); background: var(--c-surface); box-shadow: inset 0 0 0 1px var(--c-line); font-size: var(--fs-small); font-weight: 500; color: var(--c-ink-900); white-space: nowrap; }
+.s-case1-boi-canh__co-list { display: grid; gap: var(--sp-2); margin-top: var(--sp-3); padding: 0; list-style: none; font-size: var(--fs-small); line-height: 1.55; color: var(--c-ink-800); }
+.s-case1-boi-canh__co-list b { font-weight: 600; color: var(--c-ink-900); }
+
+/* Hiệu ứng (một lần, khi cuộn tới): đường nối chạy từ trái, 3 ô hiện lần lượt */
+.s-case1-boi-canh__flow::before { transition: transform 1.1s cubic-bezier(.65, 0, .35, 1); }
+.s-case1-boi-canh__node { transition: opacity .5s var(--ease), transform .7s cubic-bezier(.19, 1, .22, 1); }
+.s-case1-boi-canh.is-fx .s-case1-boi-canh__flow::before { transform: scaleX(0); }
+.s-case1-boi-canh.is-fx .s-case1-boi-canh__node { opacity: 0; transform: translateY(12px); }
+.s-case1-boi-canh.is-fx[data-anim] .s-case1-boi-canh__flow::before { transform: none; }
+.s-case1-boi-canh.is-fx[data-anim] .s-case1-boi-canh__node { opacity: 1; transform: none; transition-delay: calc(var(--i) * .35s); }
+
+@media (max-width: 1023px) {
+  .s-case1-boi-canh__flow { gap: var(--sp-8); }
+  .s-case1-boi-canh__node + .s-case1-boi-canh__node::before { left: calc(-1 * var(--sp-8) / 2 - 7px); }
+}
+@media (max-width: 767px) {
+  .s-case1-boi-canh__flow { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); }
+  .s-case1-boi-canh__flow::before { left: 28px; right: auto; top: 4%; bottom: 4%; border-top: 0; border-left: 1.5px dashed var(--c-wire); transform-origin: top; }
+  .s-case1-boi-canh__node + .s-case1-boi-canh__node::before { left: 21px; top: calc(-1 * var(--sp-6) / 2 - 7px); margin-top: 0; }
+  .s-case1-boi-canh.is-fx .s-case1-boi-canh__flow::before { transform: scaleY(0); }
+  .s-case1-boi-canh__split { grid-template-columns: minmax(0, 1fr); }
+  .s-case1-boi-canh__co { border-left: 0; border-top: 1px dashed var(--c-line); }
+  .s-case1-boi-canh__chips li { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .s-case1-boi-canh__flow::before, .s-case1-boi-canh__node { transition: none; }
+}

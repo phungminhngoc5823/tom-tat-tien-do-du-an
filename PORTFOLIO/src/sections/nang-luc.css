@@ -1,0 +1,76 @@
+/* S5 · Năng lực · D2 "Ma trận sống", màu pastel (Ngọc chốt 19/12). Nền trắng (Mốc R).
+   Màu N1–N5 là tín hiệu nhóm năng lực (G-R7): chấm ô giao, gạch đầu dòng "Đã làm", nền hàng khi soi.
+   Hiệu ứng chính duy nhất: chấm nở lần lượt từng hàng khi cuộn tới (một lần). Soi hàng/cột theo thao tác chuột, ≥ 1200. */
+.s-nang-luc { padding-block: var(--section-y); }
+.s-nang-luc [data-n="1"] { --c50: var(--n1-50); --cl: var(--n1-line); --ct: var(--n1-text); --cm: var(--n1-mid); }
+.s-nang-luc [data-n="2"] { --c50: var(--n2-50); --cl: var(--n2-line); --ct: var(--n2-text); --cm: var(--n2-mid); }
+.s-nang-luc [data-n="3"] { --c50: var(--n3-50); --cl: var(--n3-line); --ct: var(--n3-text); --cm: var(--n3-mid); }
+.s-nang-luc [data-n="4"] { --c50: var(--n4-50); --cl: var(--n4-line); --ct: var(--n4-text); --cm: var(--n4-mid); }
+.s-nang-luc [data-n="5"] { --c50: var(--n5-50); --cl: var(--n5-line); --ct: var(--n5-text); --cm: var(--n5-mid); }
+
+.s-nang-luc__head { max-width: 720px; margin-bottom: var(--sp-10); }
+.s-nang-luc__head h2 { margin: 0; }
+.s-nang-luc__sub { margin: var(--sp-4) 0 0; font-size: var(--fs-lead); color: var(--c-ink-800); }
+/* Tiêu đề căn giữa từ 1024, cùng nhịp S4 (Ngọc duyệt 19/12); mobile/tablet căn trái */
+@media (min-width: 1024px) { .s-nang-luc__head { max-width: 760px; margin-inline: auto; text-align: center; } }
+
+/* ---- bảng ---- */
+.s-nang-luc__wrap { border-top: 1px solid var(--c-ink-900); }
+.s-nang-luc__table { width: 100%; border-collapse: collapse; }
+.s-nang-luc__table thead th { text-align: left; vertical-align: bottom; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--c-line); font-weight: 500; transition: background .25s; }
+.s-nang-luc__hname { padding-left: 12px !important; }
+.s-nang-luc__row > * { padding: 26px 16px 26px 0; border-bottom: 1px solid var(--c-line); vertical-align: top; transition: background .25s, opacity .3s; }
+.s-nang-luc__name { width: 34%; text-align: left; font-weight: 400; padding-left: 12px !important; }
+.s-nang-luc__code { margin-bottom: 8px; }
+.s-nang-luc__name h3 { margin: 0; font-size: var(--fs-h3); line-height: 1.2; }
+.s-nang-luc__desc { margin: 6px 0 0; font-size: var(--fs-small); color: var(--c-ink-600); max-width: 36ch; text-wrap: pretty; }
+.s-nang-luc__mproj, .s-nang-luc__mlbl { display: none; }
+.s-nang-luc__ex ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 7px; }
+.s-nang-luc__ex li { position: relative; padding-left: 18px; font-size: var(--fs-small); color: var(--c-ink-800); }
+.s-nang-luc__ex li::before { content: ""; position: absolute; left: 0; top: .72em; width: 9px; height: 1.5px; border-radius: 1px; background: var(--cm); }
+
+/* ---- chấm ---- */
+.s-nang-luc__cell { text-align: center; vertical-align: middle !important; padding-right: 0 !important; }
+.s-nang-luc__hit { position: relative; display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--cm);
+  transition: transform .45s cubic-bezier(.3, 1.5, .5, 1), opacity .3s; transition-delay: calc(var(--r) * 90ms); }
+.s-nang-luc__hit::after { content: ""; position: absolute; inset: -5px; border-radius: 50%; border: 1.5px solid var(--cm); opacity: 0; transform: scale(.7); transition: opacity .25s, transform .25s; }
+.s-nang-luc__miss { display: inline-block; width: 4px; height: 4px; border-radius: 50%; background: var(--c-line); }
+.s-nang-luc.is-fx .s-nang-luc__hit { transform: scale(0); opacity: 0; }
+.s-nang-luc.is-fx[data-anim] .s-nang-luc__hit { transform: none; opacity: 1; }
+
+/* ---- đầu cột dự án (link tới trang case) ---- */
+.s-nang-luc__pc { width: 112px; text-align: center !important; padding: 14px 4px !important; }
+.s-nang-luc__plh { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; font-size: .8125rem; line-height: 1.3; font-weight: 600; color: var(--c-ink-900); text-decoration: none; text-align: center; text-wrap: balance; }
+.s-nang-luc__plh .icon, .s-nang-luc__plink .icon { color: var(--c-ink-600); transition: transform .2s, color .2s; }
+.s-nang-luc__plh:hover .icon, .s-nang-luc__pc.is-col .icon { transform: translate(2px, -2px); color: var(--c-ink-900); }
+.s-nang-luc__pc.is-col .s-nang-luc__plh > span { text-decoration: underline; text-underline-offset: 3px; }
+.s-nang-luc__plh:focus-visible, .s-nang-luc__plink:focus-visible { outline: none; box-shadow: var(--ring-focus); border-radius: 6px; }
+
+/* ---- soi hàng / cột (JS gắn data-hl, ≥ 1200) ---- */
+.s-nang-luc[data-hl] .s-nang-luc__row:not(.is-on) > * { opacity: .35; }
+.s-nang-luc[data-hl="row"] .s-nang-luc__row.is-on > * { background: var(--c50); }
+.s-nang-luc__row.is-on .s-nang-luc__hit::after, .s-nang-luc__cell.is-on .s-nang-luc__hit::after { opacity: 1; transform: none; }
+.s-nang-luc__cell.is-col, .s-nang-luc__pc.is-col { background: var(--c-alt); }
+
+/* ---- nút dự án (mobile) ---- */
+.s-nang-luc__plink { display: inline-flex; align-items: center; gap: 4px; padding: 5px 10px; border: 1px solid var(--c-line); border-radius: var(--r-pill); background: var(--c-surface); font-size: var(--fs-label); font-weight: 600; color: var(--c-ink-900); text-decoration: none; white-space: nowrap; transition: border-color .2s; }
+.s-nang-luc__plink:hover { border-color: var(--c-ink-900); }
+
+/* ---- công cụ ---- */
+.s-nang-luc__tools { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: var(--sp-12); padding-top: var(--sp-6); border-top: 1px solid var(--c-line); }
+.s-nang-luc__tools-label { margin: 0; }
+.s-nang-luc__tools-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.s-nang-luc__tool { padding: 5px 12px; border-radius: var(--r-pill); background: var(--c-alt); font-size: .8125rem; font-weight: 500; color: var(--c-ink-800); }
+
+/* < 1200: bỏ cột chấm, mỗi năng lực một khối (nút dự án thay cho chấm) */
+@media (max-width: 1199px) {
+  .s-nang-luc__table thead { display: none; }
+  .s-nang-luc__table, .s-nang-luc__table tbody, .s-nang-luc__row, .s-nang-luc__row > * { display: block; width: auto; }
+  .s-nang-luc__row { padding: 22px 0; border-bottom: 1px solid var(--c-line); }
+  .s-nang-luc__row > * { padding: 0 !important; border: 0; }
+  .s-nang-luc__cell { display: none; }
+  .s-nang-luc__mproj { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .s-nang-luc__ex { margin-top: 14px; }
+  .s-nang-luc__mlbl { display: block; margin: 0 0 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .s-nang-luc__hit, .s-nang-luc__hit::after { transition: none; } }

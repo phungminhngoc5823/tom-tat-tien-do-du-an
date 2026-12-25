@@ -1,0 +1,42 @@
+/* Case 1 · C9 Điều hướng (N1 thẻ dự án tiếp). Phạm vi .s-case1-dieu-huong. */
+.s-case1-dieu-huong { padding-block: var(--section-y); }
+.s-case1-dieu-huong :where(p) { margin: 0; }
+.s-case1-dieu-huong__card { --t50: #EEF4FF; --tl: #CDE0FF; --tm: #7FA8F5; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); overflow: hidden; border-radius: var(--r-xl); background: var(--c-surface); box-shadow: 0 0 0 1px var(--c-line), 0 30px 60px -40px rgba(18, 21, 43, .35); color: inherit; text-decoration: none; transition: box-shadow .3s, transform .3s; }
+.s-case1-dieu-huong__card:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px var(--tl), 0 36px 70px -40px rgba(43, 106, 209, .4); }
+.s-case1-dieu-huong__card:focus-visible { outline: 2px solid var(--c-ink-900); outline-offset: 3px; }
+.s-case1-dieu-huong__tx { display: grid; align-content: start; justify-items: start; gap: 16px; padding: var(--sp-12) var(--sp-12) var(--sp-10); }
+.s-case1-dieu-huong__k { font: 600 var(--fs-label)/1 var(--font-body); letter-spacing: .06em; text-transform: uppercase; color: var(--c-ink-600); }
+.s-case1-dieu-huong__t { display: block; font: 500 clamp(2rem, 1.3rem + 2.2vw, 3.25rem)/1.1 var(--font-head); color: var(--c-ink-900); }
+.s-case1-dieu-huong__tags { margin: 0; }
+.s-case1-dieu-huong__g { max-width: 440px; text-wrap: pretty; font-size: var(--fs-small); line-height: 1.6; color: var(--c-ink-800); }
+.s-case1-dieu-huong__go { display: grid; place-items: center; width: 52px; height: 52px; margin-top: 8px; border-radius: 50%; background: var(--c-ink-900); color: #fff; transition: transform .3s; }
+.s-case1-dieu-huong__card:hover .s-case1-dieu-huong__go { transform: translateX(6px); }
+.s-case1-dieu-huong__media { position: relative; min-height: 260px; background: radial-gradient(70% 70% at 60% 40%, #fff, transparent 70%), linear-gradient(160deg, var(--t50), var(--tl)); }
+.s-case1-dieu-huong__card { --t50: var(--n4-50); --tl: var(--n4-line); --tm: var(--n4-mid); }
+.s-case1-dieu-huong__card:hover { box-shadow: 0 0 0 1px var(--tl), 0 36px 70px -40px rgba(18, 21, 43, .35); }
+.s-case1-dieu-huong__img { display: block; position: absolute; left: 10%; top: 50%; width: 84%; height: auto; border-radius: var(--r-lg); box-shadow: 0 24px 40px -24px rgba(18, 21, 43, .45); transform: translateY(-50%) rotate(-3deg); transition: transform .9s cubic-bezier(.2, .7, .1, 1), opacity .6s; }
+/* Hiệu ứng một lần: ảnh trượt vào từ phải và nghiêng nhẹ; giảm chuyển động → nằm sẵn. */
+.is-fx .s-case1-dieu-huong__img { opacity: 0; transform: translate(14%, -50%) rotate(4deg); }
+[data-anim] .s-case1-dieu-huong__img { opacity: 1; transform: translateY(-50%) rotate(-3deg); }
+@media (max-width: 899px) {
+  .s-case1-dieu-huong__card { grid-template-columns: minmax(0, 1fr); }
+  .s-case1-dieu-huong__tx { padding: var(--sp-6); }
+  .s-case1-dieu-huong__media { order: -1; min-height: 200px; }
+}
+@media (prefers-reduced-motion: reduce) { .s-case1-dieu-huong__card, .s-case1-dieu-huong__go, .s-case1-dieu-huong__img { transition: none; } }
+/* 24/12 · K-10: dải Tất cả dự án + Về trang chủ (cùng kiểu case 2) */
+.s-case1-dieu-huong__foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: var(--sp-8); }
+.s-case1-dieu-huong__home { display: inline-flex; gap: 6px; align-items: center; font-size: var(--fs-small); font-weight: 600; color: var(--c-ink-800); text-decoration: none; }
+.s-case1-dieu-huong__home:hover { color: var(--c-ink-900); text-decoration: underline; }
+.s-case1-dieu-huong__all { display: grid; gap: 12px; margin-top: var(--sp-8); }
+.s-case1-dieu-huong__ls { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.s-case1-dieu-huong__m a { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 10px; align-items: baseline; height: 100%; padding: 14px 16px; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px var(--c-line); color: var(--c-ink-900); text-decoration: none; transition: box-shadow .2s; }
+.s-case1-dieu-huong__m a:hover { box-shadow: 0 0 0 1px var(--c-ink-900); }
+.s-case1-dieu-huong__m__no { font: 400 1.2rem/1 var(--font-head); color: var(--c-ink-600); }
+.s-case1-dieu-huong__m__t { font-size: var(--fs-small); font-weight: 600; line-height: 1.4; }
+.s-case1-dieu-huong__m__now { grid-column: 2; width: fit-content; padding: 2px 8px; border-radius: 999px; background: var(--c-ink-900); color: #fff; font-size: 11px; font-weight: 600; }
+.s-case1-dieu-huong__m.is-cur a { background: var(--c-alt); box-shadow: none; }
+@media (max-width: 1199px) { .s-case1-dieu-huong__ls { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .s-case1-dieu-huong__ls { grid-template-columns: minmax(0, 1fr); } }
+.s-case1-dieu-huong__all .s-case1-dieu-huong__k { display: block; }
+.s-case1-dieu-huong__ls { margin: 0; padding: 0; list-style: none; }

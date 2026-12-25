@@ -1,0 +1,65 @@
+/* S0 · Header — dính trên cùng, nền trắng, viền + bóng khi cuộn */
+.s-header {
+  position: sticky; top: 0; z-index: var(--z-header);
+  background: rgba(255,255,255,.92);
+  -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px);
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--motion-base) var(--ease), box-shadow var(--motion-base) var(--ease);
+}
+.s-header.is-scrolled { border-bottom-color: var(--c-line); box-shadow: var(--shadow-sm); }
+
+.s-header__bar { display: flex; align-items: center; gap: var(--sp-6); height: var(--header-h); }
+
+.s-header__brand {
+  font-family: var(--font-head); font-weight: 500; font-size: 1.375rem; line-height: 1;
+  letter-spacing: -0.01em; color: var(--c-ink-900); text-decoration: none; white-space: nowrap;
+  margin-right: auto;
+  display: inline-flex; align-items: center; min-height: 44px;
+}
+
+.s-header__links { display: flex; align-items: center; gap: var(--sp-1); }
+.s-header__links a {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 0 var(--sp-3);
+  font-size: 0.9375rem; font-weight: 500; color: var(--c-ink-600); text-decoration: none;
+  border-radius: var(--r-pill);
+  transition: color var(--motion-fast) var(--ease), background-color var(--motion-fast) var(--ease);
+}
+.s-header__links a:hover { color: var(--c-ink-900); background: var(--c-alt); }
+.s-header__links a[aria-current="location"] { color: var(--c-ink-900); background: var(--c-alt); }
+
+.s-header__actions { display: flex; align-items: center; gap: var(--sp-3); margin-left: var(--sp-4); }
+
+.s-header__menu-btn {
+  display: none; width: 44px; height: 44px; border-radius: var(--r-pill);
+  align-items: center; justify-content: center; color: var(--c-ink-900);
+}
+.s-header__menu-btn:hover { background: var(--c-alt); }
+.s-header__ico-close { display: none; }
+.s-header__menu-btn[aria-expanded="true"] .s-header__ico-open { display: none; }
+.s-header__menu-btn[aria-expanded="true"] .s-header__ico-close { display: block; }
+
+.s-header__drawer { border-top: 1px solid var(--c-line); background: var(--c-surface); padding: var(--sp-4) 0 var(--sp-6); box-shadow: var(--shadow-md); }
+.s-header__drawer-links { margin-bottom: var(--sp-4); }
+.s-header__drawer-links a {
+  display: flex; align-items: center; min-height: 52px; padding: 0 var(--sp-1);
+  font-family: var(--font-head); font-size: 1.375rem; font-weight: 500; color: var(--c-ink-900);
+  text-decoration: none; border-bottom: 1px solid var(--c-line);
+}
+.s-header__drawer-links a[aria-current="location"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+
+/* Tablet + mobile: menu thu vào ngăn kéo, giữ công tắc ngôn ngữ */
+@media (max-width: 1023px) {
+  .s-header__nav, .s-header__contact { display: none; }
+  .s-header__menu-btn { display: inline-flex; }
+  .s-header__actions { gap: var(--sp-1); margin-left: 0; }
+  .s-header__brand { font-size: 1.25rem; }
+}
+@media (min-width: 1024px) {
+  .s-header__drawer { display: none !important; }
+}
+@media (max-width: 359px) {
+  .s-header__brand { font-size: 1.125rem; }
+}
+
+/* Nút Liên hệ: khi đang ở S8, nền nhạt để báo vị trí (thay cho mục menu đã bỏ) */
+.s-header__contact[aria-current="location"] { background: var(--c-alt); }

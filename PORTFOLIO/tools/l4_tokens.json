@@ -1,0 +1,47 @@
+{
+  "A": {
+    "name": "Biên tập ấm",
+    "font_head": "Newsreader", "font_body": "Be Vietnam Pro",
+    "bg": "#FBF8F3", "surface": "#FFFFFF", "alt": "#F3EEE6", "line": "#E6DFD3",
+    "ink900": "#22201C", "ink800": "#3A3631", "ink600": "#6B655C",
+    "accent": "#22201C", "accent_hover": "#45403A", "on_accent": "#FFFFFF", "link": "#22201C",
+    "radius": {"sm": 6, "md": 10, "lg": 14, "xl": 20, "btn": 10},
+    "fam": {
+      "N1": {"c50": "#EEF4EC", "line": "#CFE2CB", "text": "#3B6636", "mid": "#9CC596"},
+      "N2": {"c50": "#F3EFFB", "line": "#DDD3F3", "text": "#6243A8", "mid": "#B19CE6"},
+      "N3": {"c50": "#EAF3FA", "line": "#C9E0F1", "text": "#2C6189", "mid": "#86B7DE"},
+      "N4": {"c50": "#FBEEF1", "line": "#F2D0D9", "text": "#9C3556", "mid": "#E79AB0"},
+      "N5": {"c50": "#F8F2E4", "line": "#EADDB9", "text": "#725410", "mid": "#D9BA6A"}
+    }
+  },
+  "B": {
+    "name": "Sản phẩm sắc nét",
+    "font_head": "Bricolage Grotesque", "font_body": "Be Vietnam Pro",
+    "bg": "#FFFFFF", "surface": "#FFFFFF", "alt": "#F4F5FA", "line": "#E2E4EE",
+    "ink900": "#12152B", "ink800": "#2A2E45", "ink600": "#5B5F76",
+    "accent": "#2B45D4", "accent_hover": "#2236A8", "on_accent": "#FFFFFF", "link": "#2B45D4",
+    "radius": {"sm": 8, "md": 12, "lg": 16, "xl": 28, "btn": 999},
+    "fam": {
+      "N1": {"c50": "#E7F7F1", "line": "#BFE8D7", "text": "#0E6447", "mid": "#6CCFA6"},
+      "N2": {"c50": "#F1EDFF", "line": "#D9CFFF", "text": "#5636BE", "mid": "#A390F5"},
+      "N3": {"c50": "#F7F5DC", "line": "#E6E2A3", "text": "#585409", "mid": "#D2CB55"},
+      "N4": {"c50": "#FDEEF6", "line": "#F7CFE3", "text": "#982C65", "mid": "#EE97C2"},
+      "N5": {"c50": "#E6F6FA", "line": "#BCE6F0", "text": "#0A5E71", "mid": "#62C3DA"}
+    }
+  },
+  "C": {
+    "name": "Mềm, thân thiện",
+    "font_head": "Lexend", "font_body": "Nunito",
+    "bg": "#FFFFFF", "surface": "#FFFFFF", "alt": "#F3F8F7", "line": "#DDE8E6",
+    "ink900": "#1C2A2C", "ink800": "#2F3D3E", "ink600": "#5A6869",
+    "accent": "#0B6E62", "accent_hover": "#08574D", "on_accent": "#FFFFFF", "link": "#0B6E62",
+    "radius": {"sm": 10, "md": 14, "lg": 20, "xl": 28, "btn": 999},
+    "fam": {
+      "N1": {"c50": "#EAF1FF", "line": "#CADBFF", "text": "#2B57BE", "mid": "#86A9F2"},
+      "N2": {"c50": "#F4EEFC", "line": "#E1D2F6", "text": "#6E3FAD", "mid": "#BB9BE8"},
+      "N3": {"c50": "#FFF6DC", "line": "#F6E3A8", "text": "#715100", "mid": "#F0C65A"},
+      "N4": {"c50": "#FFEEF0", "line": "#FBD0D6", "text": "#A8364A", "mid": "#F29AA8"},
+      "N5": {"c50": "#F0F9E4", "line": "#D4EDB5", "text": "#466410", "mid": "#A8D46A"}
+    }
+  }
+}

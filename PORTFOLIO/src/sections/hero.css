@@ -1,0 +1,101 @@
+/* S1 · Hero — bố cục A1p (chốt 17/12). Chỉ dùng token; cỡ chữ lớn riêng của section (không thêm token global). */
+.s-hero { position: relative; isolation: isolate; overflow: hidden; padding-block: clamp(40px, 1.5rem + 4vw, 96px) var(--section-y); }
+/* 18/12 (Ngọc: "hero hơi to, chưa fit màn đầu"): desktop ≥ 1024 và màn đủ cao → Hero cao đúng một màn (trừ header), nội dung căn giữa theo chiều dọc. */
+@media (min-width: 1024px) and (min-height: 600px) {
+  .s-hero { min-height: calc(100svh - var(--header-h)); display: flex; flex-direction: column; justify-content: center;
+    padding-block: clamp(24px, 4svh, 56px) var(--sp-6); }  /* đệm dưới 24px: Hero → S3 gần hơn (Mốc R, S-R1) */
+}
+.s-hero__inner { container-type: inline-size; }
+
+/* Badge trạng thái */
+.s-hero__badge {
+  display: inline-flex; align-items: center; gap: var(--sp-2); margin: 0;
+  min-height: 32px; padding: 0 14px; border-radius: var(--r-pill);
+  background: var(--c-alt); color: var(--c-ink-800); font-size: var(--fs-small); font-weight: 500;
+}
+.s-hero__dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: var(--c-status-ok); box-shadow: 0 0 0 3px rgba(30, 158, 98, .18); }
+
+/* H1 = lời chào + chữ lớn (để tiêu đề trang có cả tên lẫn vai trò) */
+.s-hero__title { margin: var(--sp-5) 0 0; font: inherit; color: inherit; letter-spacing: normal; }
+.s-hero__hello { display: flex; align-items: center; gap: var(--sp-3); font-size: var(--fs-lead); color: var(--c-ink-800); }
+.s-hero__hello b { font-weight: 600; color: var(--c-ink-900); }
+
+/* "Marketing" ≈ 4,43 em → 22cqi lấp gần đủ bề ngang khung.
+   18/12: desktop chặn thêm theo chiều cao màn: header 72 + phần còn lại của Hero ≈ 395–420 + đệm 10svh → chữ lớn = 100svh − 560px (tối thiểu 4,5rem, tối đa 15rem). */
+.s-hero__display {
+  display: block; margin-top: var(--sp-5);
+  font-family: var(--font-head); font-weight: 500; color: var(--c-ink-900);
+  font-size: min(22cqi, 16.5rem); line-height: .9; letter-spacing: -0.02em; white-space: nowrap;
+}
+@media (min-width: 1024px) { .s-hero__display { margin-top: var(--sp-3); font-size: min(22cqi, 15rem, max(4.5rem, calc(100svh - 560px))); } }
+
+/* Gạch gradient chữ ký (1/3 chỗ dùng gradient, G5) */
+.s-hero__line { margin-top: var(--sp-5); height: 6px; border-radius: 3px; transform-origin: left center;
+  background: var(--sig); }
+
+/* Dòng vai trò */
+.s-hero__roles { margin: var(--sp-5) 0 0; font-size: var(--fs-lead); font-weight: 500; color: var(--c-ink-800); letter-spacing: .01em; }
+.s-hero__sep { color: var(--c-ink-600); }
+/* Vai trò giữ màu mực (17/12: bớt màu; màu họ năng lực để dành cho S5). data-n giữ lại để S5 dùng chung quy ước. */
+
+/* Hàng dưới: ảnh (trái) + đoạn giới thiệu, nút (phải) */
+.s-hero__row { display: grid; grid-template-columns: 5fr 7fr; gap: var(--sp-12); margin-top: var(--sp-8); }
+.s-hero__body { grid-column: 2; grid-row: 1; display: grid; gap: var(--sp-6); justify-items: start; align-content: start; }
+.s-hero__intro { margin: 0; max-width: 62ch; font-size: var(--fs-lead); line-height: 1.65; color: var(--c-ink-800); }
+
+/* Ảnh chân dung tạm: khối nền nhạt + quầng gradient (D-L4). Thay bằng <img> khi có ảnh. */
+.s-hero__avatar { position: relative; overflow: hidden; background: var(--c-alt); flex: none; }
+.s-hero__avatar::before { content: ""; position: absolute; inset: auto -20% -30% -20%; height: 70%; background: var(--sig); filter: blur(28px); opacity: .3; }
+.s-hero__avatar--lg { grid-column: 1; grid-row: 1; justify-self: start; width: min(100%, 200px, 22svh); aspect-ratio: 1; border-radius: var(--r-xl); }
+.s-hero__avatar--sm { display: none; width: 56px; height: 56px; border-radius: 50%; }
+.s-hero__avatar--sm::before { filter: blur(10px); }
+
+@media (max-width: 1023px) {
+  .s-hero__row { grid-template-columns: 1fr; }
+  .s-hero__body { grid-column: 1; }
+  .s-hero__avatar--lg { display: none; }
+  .s-hero__avatar--sm { display: block; }
+}
+@media (max-width: 767px) {
+  .s-hero__avatar--sm { width: 44px; height: 44px; }
+  .s-hero__line { margin-top: var(--sp-3); height: 4px; }
+  .s-hero__roles { margin-top: var(--sp-4); }
+  .s-hero__row { margin-top: var(--sp-6); }
+  .s-hero__body { gap: var(--sp-6); }
+}
+
+/* ---------- Quầng nền tĩnh phía sau chữ lớn (nền, không phải hiệu ứng) ---------- */
+.s-hero__aura { position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  /* mờ dần ở mép trên (giáp header) và mép dưới (giáp S3) để không có đường cắt */
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 160px, #000 calc(100% - 180px), transparent 100%);
+          mask-image: linear-gradient(to bottom, transparent 0, #000 160px, #000 calc(100% - 180px), transparent 100%); }
+/* Vệt sáng tím → xanh rất nhạt từ góc phải trên (tông -50 của N2, N5), vùng chữ bên trái giữ trắng.
+   17/12: thay 3 quầng tím–xanh–hồng, rồi thay 1 quầng tím (còn lộ viền tròn) bằng gradient trải mượt. */
+.s-hero__aura { background:
+  radial-gradient(ellipse 65% 75% at 92% 8%, var(--n2-50) 0%, rgba(246, 238, 255, .6) 35%, rgba(255, 255, 255, 0) 70%),
+  radial-gradient(ellipse 55% 60% at 70% 85%, var(--n5-50) 0%, rgba(230, 246, 250, 0) 70%); }
+@media (max-width: 767px) {
+  .s-hero__aura { background:
+    radial-gradient(ellipse 120% 55% at 100% 20%, var(--n2-50) 0%, rgba(246, 238, 255, .6) 40%, rgba(255, 255, 255, 0) 75%),
+    radial-gradient(ellipse 100% 45% at 60% 80%, var(--n5-50) 0%, rgba(230, 246, 250, 0) 70%); }
+}
+
+/* ---------- Chuyển động khi vào trang (chỉ khi hero.js gắn .is-anim; không JS / giảm chuyển động thì hiện ngay) ---------- */
+.s-hero.is-anim [data-fx] { opacity: 0; transform: translateY(18px); }
+.s-hero.is-anim .s-hero__ch { display: inline-block; opacity: 0; transform: translateY(.32em); filter: blur(10px); }
+.s-hero.is-anim .s-hero__line { transform: scaleX(0); }
+.s-hero.is-anim .s-hero__role, .s-hero.is-anim .s-hero__sep { opacity: 0; }
+.s-hero.is-anim .s-hero__role { display: inline-block; transform: translateY(8px); }
+
+.s-hero.is-in [data-fx] { opacity: 1; transform: none; transition: opacity .7s ease var(--d, 0ms), transform .8s cubic-bezier(.2, .7, .2, 1) var(--d, 0ms); }
+.s-hero.is-in .s-hero__ch { opacity: 1; transform: none; filter: none;
+  transition: opacity .6s ease, transform .9s cubic-bezier(.2, .8, .2, 1), filter .7s ease; transition-delay: calc(180ms + var(--i) * 45ms); }
+.s-hero.is-in .s-hero__line { transform: none; transition: transform 1s cubic-bezier(.65, 0, .25, 1) 700ms; }
+.s-hero.is-in .s-hero__role { opacity: 1; transform: none; transition: opacity .5s ease, transform .6s cubic-bezier(.2, .7, .2, 1); transition-delay: calc(1000ms + var(--i) * 110ms); }
+.s-hero.is-in .s-hero__sep { opacity: 1; transition: opacity .5s ease 1100ms; }
+
+
+/* Hiệu ứng chính duy nhất của section: chuỗi vào trang ở trên (chạy một lần). Giảm chuyển động / không JS: bản tĩnh, hiện ngay. */
+
+/* 24/12 · ảnh avatar */
+.s-hero__pic { position: relative; z-index: 1; display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }

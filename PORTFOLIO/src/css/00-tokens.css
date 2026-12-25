@@ -1,0 +1,95 @@
+/* =========================================================
+   00-tokens.css · Design tokens portfolio
+   Nguồn: phase-05c-design-system.md v1.2 · hướng lai A + B, biến thể AB-2 (D-L1, D-L2)
+   Chỉ đổi khi đã đề xuất và được duyệt (quy tắc dev 2).
+   ========================================================= */
+:root {
+  /* Nền & đường kẻ (B: trắng lạnh) */
+  --c-bg: #FFFFFF;
+  --c-surface: #FFFFFF;
+  --c-alt: #F4F5FA;
+  --c-line: #E2E4EE;
+
+  /* Chữ */
+  --c-ink-900: #12152B;   /* tiêu đề, số */
+  --c-ink-800: #2A2E45;   /* thân bài */
+  --c-ink-600: #5B5F76;   /* phụ */
+
+  /* Màu nhấn duy nhất cho hành động (AB-2 · mực xanh đen) */
+  --c-accent: #12152B;
+  --c-accent-hover: #2A2E45;
+  --c-on-accent: #FFFFFF;
+  --c-link: #12152B;
+
+  /* Trạng thái (chỉ chấm/icon) */
+  --c-status-ok: #1E9E62;
+
+  /* 5 họ pastel · mỗi họ gắn đúng một năng lực (D-I3) */
+  /* N1 Research & Strategy */
+  --n1-50: #E7F7F1; --n1-line: #BFE8D7; --n1-text: #0E6447; --n1-mid: #6CCFA6;
+  /* N2 Product Marketing */
+  --n2-50: #F6EEFF; --n2-line: #E4D2FA; --n2-text: #7030A8; --n2-mid: #C29BEF;
+  /* N3 Growth & Analytics */
+  --n3-50: #F7F5DC; --n3-line: #E6E2A3; --n3-text: #585409; --n3-mid: #D2CB55;
+  /* N4 Brand & Customer Experience */
+  --n4-50: #FDEEF6; --n4-line: #F7CFE3; --n4-text: #982C65; --n4-mid: #EE97C2;
+  /* N5 Marketing Ops & Automation */
+  --n5-50: #E6F6FA; --n5-line: #BCE6F0; --n5-text: #0A5E71; --n5-mid: #62C3DA;
+
+  /* Đường gradient chữ ký N1 → N5 (chỉ dùng ở 2 chỗ: gạch chân Hero, thanh đọc trang case; tuỳ chọn viền 1 node duy nhất · G-D9, DS v1.4) */
+  --sig: linear-gradient(90deg, var(--n1-mid), var(--n2-mid), var(--n3-mid), var(--n4-mid), var(--n5-mid));
+
+  /* DS v1.4 (18/12, duyệt): canvas quy trình · G-D6, G-D8, G-D11 */
+  --c-wire: color-mix(in srgb, var(--c-ink-600) 55%, transparent);   /* đường nối */
+  --canvas-dots: radial-gradient(circle, #D3D6E2 1.1px, transparent 1.3px) 0 0 / 20px 20px;
+  --fs-eyebrow: 0.6875rem;   /* 11 · nhãn nhỏ in hoa trong component UI */
+  --track-eyebrow: .08em;
+
+  /* Font (nhúng woff2 latin + vietnamese, D-L3) */
+  --font-head: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-body: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+
+  /* Thang chữ (desktop → mobile bằng clamp, mốc 375 → 1440) */
+  --fs-display: clamp(2.75rem, 1.6rem + 4.9vw, 6.5rem);   /* 44 → 104 */
+  --fs-h1: clamp(2rem, 1.47rem + 2.25vw, 3.5rem);          /* 32 → 56 */
+  --fs-h2: clamp(1.875rem, 1.43rem + 1.9vw, 3rem);         /* 30 → 48 · Mốc R 18/12 (G-R3), trước 26 → 40 */
+  --fs-h3-lg: clamp(1.5rem, 1.32rem + 0.75vw, 2rem);       /* 24 → 32 · tiêu đề thẻ nổi bật (G-R3) */
+  --fs-h3: clamp(1.3125rem, 1.21rem + 0.47vw, 1.625rem);   /* 21 → 26 */
+  --fs-lead: clamp(1rem, 0.93rem + 0.28vw, 1.125rem);      /* 16 → 18 */
+  --fs-body: 1rem;
+  --fs-small: 0.9375rem;   /* 15 · Mốc R (G-R4), trước 14 */
+  --fs-label: 0.75rem;
+  --lh-tight: 1.02;
+  --lh-head: 1.25;
+  --lh-body: 1.625;
+
+  /* Bo góc (B) */
+  --r-sm: 8px; --r-md: 12px; --r-lg: 16px; --r-xl: 28px; --r-pill: 999px;
+
+  /* Bóng */
+  --shadow-sm: 0 1px 2px rgba(18,21,43,.06), 0 1px 3px rgba(18,21,43,.08);
+  --shadow-md: 0 8px 24px rgba(18,21,43,.08);
+  --ring-focus: 0 0 0 2px #FFFFFF, 0 0 0 4px var(--c-accent);
+
+  /* Khoảng cách */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 20px; --sp-6: 24px;
+  --sp-8: 32px; --sp-10: 40px; --sp-12: 48px; --sp-14: 56px; --sp-16: 64px; --sp-20: 80px; --sp-24: 96px; --sp-30: 120px;
+  --section-y: clamp(56px, 2.2rem + 3.6vw, 96px);   /* 56 → 96 · Mốc R (G-R2), trước tối đa 120 */
+
+  /* Lưới */
+  --container: 1200px;
+  --gutter: clamp(20px, 1rem + 1.2vw, 32px);
+
+  /* Chuyển động */
+  --motion-fast: 150ms; --motion-base: 250ms; --motion-slow: 400ms;
+  --ease: cubic-bezier(.2,.7,.2,1);
+
+  /* Lớp chồng */
+  --z-header: 100; --z-drawer: 110; --z-skip: 200;
+
+  /* Header */
+  --header-h: 72px;
+}
+@media (max-width: 1023px) {
+  :root { --header-h: 64px; }
+}

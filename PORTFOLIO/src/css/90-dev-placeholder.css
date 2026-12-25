@@ -1,0 +1,8 @@
+/* Chỉ dùng khi dev: khung giữ chỗ cho section chưa dựng. build.py chỉ ghép file này khi còn placeholder. */
+.dev-placeholder { padding-block: var(--section-y); border-bottom: 1px dashed var(--c-line); }
+.dev-placeholder__box {
+  min-height: 42vh; display: grid; place-items: center; text-align: center;
+  border: 1.5px dashed #C9CCDA; border-radius: var(--r-xl); background: repeating-linear-gradient(135deg, #FAFAFD 0 14px, #F4F5FA 14px 28px);
+  color: var(--c-ink-600); font-size: var(--fs-small);
+}
+.dev-placeholder__box b { display: block; font-family: var(--font-head); font-weight: 500; font-size: var(--fs-h3); color: var(--c-ink-900); margin-bottom: 4px; }
