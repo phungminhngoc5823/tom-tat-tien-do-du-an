@@ -1744,3 +1744,24 @@ Không lặp hiệu ứng giữa 2 khối liền nhau.
 2. Nút K3 "Mở demo ↓" là chữ mới (copy chỉ có trường "Thử ngay"). Có đồng ý không?
 3. Khi dựng: giữ iframe (nhanh, giống bản gốc 100%) hay viết lại thành section thường (đồng bộ hơn với các trang khác, mất khoảng 1 phiên)?
 4. K3 bên phải vẫn là mock tĩnh, nay trùng ý với demo thật ở K4. Giữ hay bỏ mock để K3 chỉ còn 4 trường chữ?
+
+### 16c. Case 3 · K4 dựng lại theo giao diện thật (25/12, thay K4 ở 16b)
+
+**Ngọc (25/12):** xem lại giao diện chatbot, survey, report… để dựng cho đúng. Ngọc gửi 3 file: `1office-ai-readiness-assessment_3.html`, `1office-ai-readiness-report-v3.html`, `ICP_Scoring_1Office_v8_fixed_2.html` (chỉ để ở scratchpad, không vào repo) + link 1office.vn.
+
+**Đối chiếu bản thật:**
+- Khảo sát: header logo 1Office, cột trái 4 bước, thẻ câu hỏi có vạch cam ở tiêu đề, "Câu N:" màu cam, lựa chọn dạng hàng radio, nút "← Quay lại" / "Tiếp theo →"; 5 màn (bước 2 chia 2 phần); xong thì sang màn cảm ơn + form email/SĐT.
+- Báo cáo: điểm /100 to + thang 4 mức bên phải; Bức tranh tổng quan (điểm mạnh / điểm yếu); 6 thanh + radar; 6 thẻ nhóm năng lực; Kế hoạch hành động ưu tiên (3 mục, có "Khuyến nghị"); 3 thẻ sản phẩm 1CRM / 1WORK / 1OFFICE.
+- ICP: tab "04 · Demo form + Live scoring": form "Đăng ký nhận tư vấn 1Office" bên trái (bài toán đổi theo ngành), bảng chấm điểm trực tiếp bên phải (Trạng thái Sales, L1/L2 từng tiêu chí, 2 ô điểm, dải phân luồng).
+- Chatbot: widget trên 1office.vn tải từ `home.1office.vn`, mạng của phiên chặn host này → dựng theo ảnh màn chào thật (`chatbot-reference.png`, repo cũ): header logo tròn, lời chào, 4 nút chủ đề có icon màu, ô "Viết tin nhắn...".
+
+**Bản dựng (`wireframe/case-ai-3-chot.html`, nguồn `scratchpad/gen/lab4/`):** viết mới, không dùng lại Marketing Lab cũ. Khung ngoài (3 tab, nhãn "Dựa trên project thật · dữ liệu mẫu", ghi chú) theo token portfolio, thứ tự module theo K3: 01 1AI · 02 AI Readiness · 03 ICP. Bên trong cửa sổ app theo giao diện 1Office thật (cam #F0500A, logo 1Office), để khớp với ảnh chụp thật ở dải ảnh bên dưới.
+- 1AI: 4 nút chủ đề → câu trả lời (chữ kịch bản của bản cũ) + bảng "Phía sau" (ý định, nguồn kiến thức, quy tắc, bước tiếp) cập nhật; HDSD có nhánh Tra cứu / Tạo Ticket; gõ tự do nhận từ khoá.
+- AI Readiness: màn mở đầu (chữ thật) + nút "Xem báo cáo mẫu"; 5 màn khảo sát với **câu hỏi nguyên văn** bản thật (A1–A4, B1–B12, C theo quy mô), **đã chọn sẵn câu trả lời mẫu**; màn cảm ơn (form liên hệ khoá, ghi "Bản demo bỏ qua bước để lại thông tin liên hệ"); báo cáo tính từ câu trả lời theo bố cục bản thật. Điểm: **quy đổi giản lược** (trung bình 6 nhóm), không dùng công thức gốc. Ghép câu hỏi vào 6 nhóm là ghép theo nghĩa (em tự ghép). Thẻ nhóm hiển thị đúng lựa chọn đã chọn; kế hoạch hành động lấy 3 mục khuyến nghị của báo cáo mẫu + 2 mục chung của bản cũ.
+- ICP: form + live scoring như bản thật; lead mẫu chọn sẵn. **Trọng số và ngưỡng là số mẫu, khác bản thật** (file thật ghi "1Office · Internal").
+
+**Q-3c (mới):**
+1. Bên trong cửa sổ demo dùng màu cam + logo 1Office (giống sản phẩm thật). Giữ, hay đổi sang màu portfolio như 16b?
+2. ICP dùng trọng số mẫu. Có được dùng số thật không (file ghi Internal)? Em khuyến nghị giữ số mẫu.
+3. Khảo sát giữ đủ 18 câu như bản thật (đã chọn sẵn đáp án). Giữ đủ hay rút gọn?
+4. Chatbot: nếu chị muốn khung chat giống hơn khi đang trả lời, gửi em 1–2 ảnh chụp đoạn hội thoại (không có tên/SĐT), hoặc cho phép host `home.1office.vn`.
