@@ -1605,3 +1605,18 @@ Wireframe: `wireframe/case-vincom-2d-{v2d,v2e,v2f,v2rec}.html` (K1 A · K3 C · 
 
 Khuyến nghị v2: A · **A1** · C · **D** · A — K2 A1 tách đoạn văn và vai trò thành hai tầng rõ, hai hộp bằng nhau; K4 D thấy cả 4 mảng ngay, ô bằng nhau, ảnh không còn viền trắng thừa. Q-2d1…Q-2d6 vẫn mở.
 Ghi chú: K2 case 1 (đã dựng) cùng kiểu A cũ. Nếu Ngọc chọn A1 cho Vincom, có thể áp lại cho case 1 khi Ngọc yêu cầu.
+
+### 15c. S-c v3 (25/12) — Ngọc: "Chưa có phương án nào ok" (K2 A1/A2, K4 D/E/F) → làm mới K2 + K4
+Giữ K1 A · K3 C · K5 A. Wireframe `wireframe/case-vincom-2d-{v3g,v3h,v3i,v3rec}.html` (nút G · H · I · ★). Ảnh `qa/buoc2d/v3*-*.jpg`. Chữ K2 tách theo dấu câu, không đổi chữ.
+
+| Khối | Phương án | Mô tả | Ref · mượn / bỏ | Điểm màu | Đo @1440 · 375 |
+|---|---|---|---|---|---|
+| K2 | **G** (khuyến nghị) | Đoạn bài toán tách thành 3 thẻ bằng nhau, mỗi thẻ 1 icon (chuỗi TTTM · kênh chuỗi / fanpage · campaign nhiều phòng ban); thẻ 3 kèm nhãn Phối hợp. Dưới: dải "Tôi phụ trách" 4 ô có icon | R3 Clay: ô đều, chữ ngắn / bỏ ô số liệu | dải Tôi phụ trách N4 → N5 | 698 · 1145 |
+| K2 | H | Một khung hai cột đối xứng: 01 Bài toán (3 ý có icon) ǀ 02 Tôi phụ trách (4 ý có icon, nền N4 → N5), Phối hợp một dòng ở chân | R4 Attio: khung kẻ mảnh / bỏ nền tối | cột Tôi phụ trách | 634 · 963 |
+| K2 | I (đổi dạng, P-1) | Câu đầu thành câu dẫn lớn (serif), phần còn lại bên phải; dưới là sơ đồ Phối hợp (3 node) ⇢ Tôi phụ trách (4 ô), nối nét đứt | R9 monday: node trắng viền 1px, đường nối / bỏ canvas lớn | khối Tôi phụ trách | 667 · 925 |
+| K4 | **G** (khuyến nghị) | Nút viên 4 mảng + sân khấu pastel theo màu mảng; ảnh đặt trong khung thiết bị thật: bài đăng trong điện thoại (khung feed), website trong trình duyệt, deck trên laptop + slide hai bên, TikTok trong điện thoại dạng lưới hồ sơ. Bấm ảnh phóng to | R12 tabOS: viền/khung quanh mock; case 1 Ba nhóm A3 (đã duyệt) / bỏ chuyển động tự chạy | sân khấu đổi màu theo mảng | 900 · 1026 |
+| K4 | H (đổi dạng) | Bảng 4 cột bằng nhau, mỗi cột 1 mảng, thấy hết ảnh không cần bấm | R14 quynh.moe: cọc ảnh / bỏ xoay nghiêng | vạch màu đầu cột | 1043 · 925 (vuốt ngang) |
+| K4 | I | 4 chương xen kẽ trái/phải: chữ (số · tên · mô tả) một bên, cảnh thiết bị một bên | R6 Tennr: biên tập, nhiều khoảng thở / bỏ ảnh người | nền cảnh theo màu mảng | 1862 · 2692 (dài) |
+
+Mô tả dưới ảnh K4 lấy nguyên cụm chữ trong dòng [ẢNH] của copy K4 (vd. "bìa proposal và deck (đã che)"), chờ duyệt (Q-2d7). Thẻ K2 G/H giữ dấu ";" cuối ý 2 theo copy (Q-2d8: có đổi thành "." khi tách thẻ không). Hiệu ứng: không thêm (K3 C đứng trước không có hiệu ứng; K5 A có). Không tràn ngang ở 1440 / 375.
+Khuyến nghị v3: A · **G** · C · **G** · A.
