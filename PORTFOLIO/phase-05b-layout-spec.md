@@ -1680,3 +1680,8 @@ Hiệu ứng: K1 vào trang (như case 1); K5 3 bài học hiện lần lượt 
 Chữ: bỏ cụm "trung tâm thương mại" (chỉ H1 Vincom dùng), thêm "thương mại Vincom" để H1 không tràn ở 320 px và không rơi chữ "Vincom".
 
 QA: 4 trang qa 0 lỗi, breaks 0. Có 6 kiểm tra riêng cho Vincom trong browser-check.js.
+
+**Ngọc duyệt trang + 2 ảnh đã che (25/12).**
+- Ảnh Zalo OA VinClub được thêm vào dải "Bài đăng · website · video" (nhãn "Zalo OA", nhóm Owned media), đặt sau ảnh Website, nên dải có 9 ảnh.
+- Slide đối chiếu Dream Christmas giữ ở dải Deck · tài liệu.
+- Cả hai ảnh đã đưa lên repo.

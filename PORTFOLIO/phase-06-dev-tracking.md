@@ -447,3 +447,4 @@ PORTFOLIO/
 - 25/12: Bước 2d S-a case Vincom: `wireframe/case-vincom-2d-{a,b,c,rec}.html` (★ = A·A·A·A·A), spec `phase-05b` mục 15, ảnh `qa/buoc2d/`. Ảnh Vincom chuẩn bị ở `src/img/vincom/` (chưa commit, chờ duyệt dùng). Chưa sửa section nào.
 - 25/12: 2d case Vincom chốt khung A · H · C · M · A (phase-05b mục 15f). Chờ Duyệt dựng + Q-2d1/2/3/4/5/8/9/12.
 - 25/12 · Bước 2d S-b: dựng case Vincom 6 section, QA 0 lỗi (mục 15g). Chờ duyệt ảnh Zalo OA + slide đối chiếu DC đã che.
+- 25/12 · Ngọc duyệt trang Vincom + ảnh Zalo OA + slide đối chiếu DC (đã che): thêm Zalo vào K4, đưa 2 ảnh lên repo.
