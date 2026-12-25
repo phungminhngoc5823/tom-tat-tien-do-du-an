@@ -1620,3 +1620,21 @@ Giữ K1 A · K3 C · K5 A. Wireframe `wireframe/case-vincom-2d-{v3g,v3h,v3i,v3r
 
 Mô tả dưới ảnh K4 lấy nguyên cụm chữ trong dòng [ẢNH] của copy K4 (vd. "bìa proposal và deck (đã che)"), chờ duyệt (Q-2d7). Thẻ K2 G/H giữ dấu ";" cuối ý 2 theo copy (Q-2d8: có đổi thành "." khi tách thẻ không). Hiệu ứng: không thêm (K3 C đứng trước không có hiệu ứng; K5 A có). Không tràn ngang ở 1440 / 375.
 Khuyến nghị v3: A · **G** · C · **G** · A.
+
+### 15d. S-c v4 (25/12) — Ngọc: "K2 B ok, K4 vẫn cần research thêm"
+K2: hiểu "B" = phương án thứ 2 của v3 (**H** hai cột đối xứng), chờ Ngọc xác nhận (có thể là K2 B vòng 1: sơ đồ hai tầng kênh). Wireframe `wireframe/case-vincom-2d-{v4j,v4k,v4l,v4rec}.html` (A · H · C · J/K/L · A). Ảnh `qa/buoc2d/v4*-*.jpg`.
+
+**Research K4 (25/12):**
+- Bài hướng dẫn portfolio marketing (ClickUp blog): mỗi ảnh mẫu cần **ngữ cảnh đi kèm** (làm gì, cho kênh nào, vai trò); nhóm theo chiến dịch để thấy chiều sâu, theo kênh để thấy độ rộng; dùng ảnh chụp thay link bài đăng (link dễ hỏng).
+- quynh.moe (trang dự án Hyundai TC Motor, chụp 25/12): cột thông tin đứng yên bên trái, sản phẩm chạy dọc bên phải, mỗi ảnh có nhãn nhỏ.
+- Robbie Tilton · Editroom (chụp 25/12): một khung lớn + lưới thẻ, mỗi thẻ = ảnh nhỏ + tên + một dòng mô tả.
+- Web của Framer và một portfolio mẫu không đọc được (mạng chặn).
+
+| Phương án | Mô tả | Ref · mượn / bỏ | Điểm màu | Đo @1440 · 375 |
+|---|---|---|---|---|
+| J | Cột 4 mảng đứng yên bên trái, sáng theo mảng đang xem (hiện mô tả + số ảnh); bên phải toàn bộ 22 ảnh, mỗi ảnh có nhãn **loại · tên** | quynh.moe: cột thông tin ghim / bỏ nền tối, bỏ ảnh tràn màn | mảng đang xem | 2350 · 3467 (dài) |
+| **K** (khuyến nghị) | 4 cột = 4 mảng, mỗi mảng 2 thẻ tiêu biểu (ảnh trên nền pastel, không cắt + nhãn loại · tên) + nút "Xem cả bộ · n ảnh" mở thư viện ‹ › | Editroom: lưới thẻ ảnh + chú thích / bỏ nền tối; ClickUp: ảnh kèm ngữ cảnh | nền thẻ theo màu mảng | 1004 · 890 (vuốt ngang) |
+| L | Dream Christmas làm chiến dịch nổi bật (laptop lớn + 4 trang tài liệu) + 3 thẻ mảng còn lại có cảnh thiết bị nhỏ + nút xem ảnh | Editroom: khung lớn + thẻ / bỏ thanh số | khung nổi bật xanh N1 | 1114 · 2445 |
+
+Nhãn loại và tên ngắn dưới ảnh (vd. "Tài liệu vận hành · Kịch bản đào tạo nhân viên gian hàng") đặt theo nội dung ảnh, không có trong copy → Q-2d9. L chọn Dream Christmas làm nổi bật → Q-2d10.
+Khuyến nghị v4: A · H · C · **K** · A.
