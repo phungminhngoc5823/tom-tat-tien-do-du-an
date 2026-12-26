@@ -1855,4 +1855,4 @@ Wireframe dựng bằng `gen/wf4.py` (scratchpad), ra `wireframe/case-4-a.html` 
 - **Q-4 tạm theo khuyến nghị:** hàng CRM không có nút; nhãn đếm K4 "3 trang" giữ theo copy, ô landing page Luật Lao động vẫn chờ ảnh; chữ giao diện mới như mục 18.
 - **Kiểm tra:** QA case 4 6 cỡ × VI/EN 0 lỗi; breaks 0 trên cả 5 trang; 1440 / 390 / giảm chuyển động: không tràn, 0 lỗi console, hiệu ứng chạy xong không còn phần tử mờ, 4 nút "Xem mẫu ↓" mở đúng tab; bản xuất một file có đủ 5 trang.
 
-**18c. Duyệt (26/12):** Ngọc **duyệt trang case 4** `/case/lead-gen-b2b-da-kenh`. Còn mở: Q-4 2–3 (ảnh landing page Luật Lao động, ảnh chuỗi email); 17 file `case2-*` cũ chưa xoá.
+**18c. Duyệt (26/12):** Ngọc **duyệt trang case 4** `/case/lead-gen-b2b-da-kenh`. Còn mở: Q-4 2–3 (ảnh landing page Luật Lao động, ảnh chuỗi email); 18 file `case2-*` cũ chưa xoá.
