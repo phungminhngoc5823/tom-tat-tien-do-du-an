@@ -461,3 +461,4 @@ PORTFOLIO/
 - 26/12 · Case 4 · S-a: wireframe A/B (`wireframe/case-4-{a,b}.html`), khuyến nghị tất cả A; Q-4 1–6 (mục 18).
 - 26/12 · Case 4 · Ngọc chọn tất cả A; **đã dựng** 6 section `case4-*`; QA 0, breaks 0 (5 trang); export OK. Chờ duyệt + Q-4.
 - 26/12 · Case 4 · **Ngọc duyệt trang case 4**.
+- 26/12 · Xoá 18 file `case2-*` cũ (Ngọc đồng ý); build lại 5 trang OK.
