@@ -455,3 +455,4 @@ PORTFOLIO/
 - 26/12 · Case 3 · **S-b đã dựng** `/case/ai-sales-marketing` 6 section (`src/sections/case3-*`), demo K4 tương tác (nguồn `src/demo/case3-lab/`, `tools/build_case3_demo.py`); QA 0, breaks 0 cả 5 trang; export 20261226.
 - 26/12 · Case 3 · K3 thay khung giữ chỗ bằng ảnh chụp thật từ demo (3 tab), bấm ảnh mở demo; QA 0, breaks 0.
 - 26/12 · Case 3 · **Ngọc duyệt trang case 3**.
+- 26/12 · Bước 3 panel · S-a 3 phương án A ngăn kéo phải ★ / B tấm trượt lên / C mở rộng từ thẻ (`wireframe/panel-*.html`, `phase-05b` mục 17), chờ Ngọc chọn.

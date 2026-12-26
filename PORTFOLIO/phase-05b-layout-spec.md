@@ -1794,3 +1794,20 @@ Ngọc: "Dựng luôn bản interactive luôn đi" → dựng trang thật theo 
 **16e. Sửa K3 (26/12):** Ngọc: "S cách tiếp cận vẫn để ảnh placeholder" → bỏ khung minh hoạ chữ giữ chỗ ([câu hỏi mẫu…], [tài liệu A]…), thay bằng **ảnh chụp thật từ demo K4** (dữ liệu mẫu): 01 khách hỏi "Bảng giá" + phần xử lý phía sau · 02 báo cáo mẫu (điểm, mức độ, 6 nhóm) · 03 form lead mẫu + điểm L1/L2. Bấm ảnh → cuộn tới K4 và mở đúng module (02 mở thẳng báo cáo). Giữ nút "Xem báo cáo mẫu" (copy). Ảnh: `src/img/ai/k3-{chat,ar,icp}.webp` (chụp từ `tools/build_case3_demo.py --out`, chưa lên repo cùng thư mục `img/ai`). Bỏ 50 luật CSS của khung cũ. QA 0, breaks 0. Q-3b4 đóng.
 
 **16f. Duyệt (26/12):** Ngọc **duyệt trang case 3** `/case/ai-sales-marketing`. Còn mở: bài học K5 [XÁC NHẬN], `src/img/ai/` lên repo hay không, câu trả lời thật của 1AI (Q-3c5).
+
+## 17. Bước 3 · Panel case trên trang chủ · S-a (26/12)
+**Nguồn:** copy v4.1 S3 "Hành vi" + Ghi chú cho dev số 2 (panel phủ, full-screen trên mobile, ≥ 80% chiều rộng trên desktop, URL `/case/...` bằng history, Esc / nút đóng / Back quay về đúng vị trí, mở thẳng URL = trang riêng). QC v4 mục H18 (⏸ Bước 3).
+**Conflict ghi nhận:** D-F1 (18/12, `phase-05d`) chốt "trang riêng, không pop up". Copy v4.1 (đã duyệt qua QC 24/12) đổi sang panel. Làm theo copy v4.1; vẫn giữ các lý do của D-F1: mỗi case có link riêng, Back hoạt động, mở thẳng URL là trang riêng, đọc trong panel không cuộn lồng (trang case cuộn trong khung riêng, trang chủ khoá cuộn).
+
+**Cơ chế chung (3 phương án giống nhau):** bấm link `/case/{slug}` ở trang chủ → panel mở trang case trong khung (iframe cùng nguồn), URL đổi sang `case/{slug}/`. Trong panel: ẩn header của trang case; "Dự án tiếp" đổi case ngay trong panel (Back lùi về case trước); "← Tất cả dự án" / "Về trang chủ" đóng panel. Esc, ×, bấm nền tối, Back đều đóng; vị trí cuộn trang chủ giữ nguyên; focus về đúng link vừa bấm; phần còn lại của trang `inert`. Lớp chờ khi đang tải: nền màu thẻ + tên dự án ở vị trí tiêu đề K1. Tắt panel (đi trang như cũ) khi mở bằng `file://` hoặc trong bản xuất một file. Giảm chuyển động: mở/đóng tức thì.
+
+| PA | Hình thức | Ref · mượn gì | Bỏ gì | Điểm màu | Hiệu ứng chính |
+|---|---|---|---|---|---|
+| **A ★** Ngăn kéo phải | panel 88vw (tối đa 1280px) trượt từ phải, bo 24px cạnh trái; còn thấy mép trang chủ bên trái | R14 quynh.moe · panel bo góc nằm trên nền | đồng hồ, chữ mono | thanh đầu panel mang màu nhạt của thẻ vừa bấm | trượt vào 0,42s, một lần |
+| B Tấm trượt lên | tấm rộng gần hết màn (cách mép 24px), trượt từ dưới, có tay nắm | R5 Jitter · khối bo lớn, viên thuốc | chữ sans đậm, nút tím | tay nắm + thanh đầu theo màu thẻ | trượt lên 0,45s |
+| C Mở rộng từ thẻ (đổi hình thức, P-1) | thẻ vừa bấm nở ra thành toàn màn | R11 Lenis · chuyển cảnh liền mạch | nền đen | màu thẻ lan ra cả màn khi mở | nở từ khung thẻ 0,5s |
+
+**Khuyến nghị A:** đúng "≥ 80% chiều rộng" trong copy, vẫn thấy trang chủ phía sau nên người đọc biết mình đang ở đâu và đóng là về chỗ cũ; trên mobile cả 3 đều thành toàn màn. B hợp điện thoại hơn desktop; C đẹp nhất nhưng trên desktop trông như chuyển trang, mất cảm giác "phủ lên".
+**Thử:** `wireframe/panel-{a,b,c}.html` (cần mở qua máy chủ, không mở file trực tiếp). Đã kiểm 3 PA ở 1440: mở → URL đổi → dự án tiếp trong panel → Back về case trước → Esc đóng, URL về trang chủ, vị trí cuộn và focus đúng; 0 lỗi console.
+**S-b dự kiến:** thêm section `case-panel` (html/css/js) vào trang chủ, không đổi file global, không đổi trang case.
+**Q-P1** chữ giao diện mới ngoài copy: nút "Mở trang riêng ↗" và nhãn "Đóng" (đọc màn hình) · **Q-P2** áp panel cho mọi link case ở trang chủ (thẻ S3 + tiêu đề cột/việc tiêu biểu S5) hay chỉ "Xem chi tiết" ở S3 · **Q-P3** giữ footer trang case trong panel?
