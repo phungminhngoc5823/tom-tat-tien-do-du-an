@@ -460,3 +460,4 @@ PORTFOLIO/
 - 26/12 · Bước 3 panel · **Ngọc duyệt panel D**.
 - 26/12 · Case 4 · S-a: wireframe A/B (`wireframe/case-4-{a,b}.html`), khuyến nghị tất cả A; Q-4 1–6 (mục 18).
 - 26/12 · Case 4 · Ngọc chọn tất cả A; **đã dựng** 6 section `case4-*`; QA 0, breaks 0 (5 trang); export OK. Chờ duyệt + Q-4.
+- 26/12 · Case 4 · **Ngọc duyệt trang case 4**.
