@@ -462,3 +462,4 @@ PORTFOLIO/
 - 26/12 · Case 4 · Ngọc chọn tất cả A; **đã dựng** 6 section `case4-*`; QA 0, breaks 0 (5 trang); export OK. Chờ duyệt + Q-4.
 - 26/12 · Case 4 · **Ngọc duyệt trang case 4**.
 - 26/12 · Xoá 18 file `case2-*` cũ (Ngọc đồng ý); build lại 5 trang OK.
+- 26/12 · Bản EN · Ngọc chọn để Claude Code soạn nháp: `phase-04-copy-en.md` v0.1 (chờ duyệt, chưa gắn vào trang); Q-EN 1–6. Kỹ thuật: case3-* và 4 section case4 (mo-dau, bai-toan, tiep-can, ket-qua) chưa có data-vi/data-en, cần gắn khi đổ EN.
