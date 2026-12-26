@@ -1,5 +1,5 @@
-# QA report · dist/case/vincom-retail/index.html
-**Chạy:** 25/12/2026 13:22 · cỡ 1440,1280,1024,768,375,320 · ngôn ngữ vi,en
+# QA report · dist/case/ai-sales-marketing/index.html
+**Chạy:** 26/12/2026 06:01 · cỡ 1440,1280,1024,768,375,320 · ngôn ngữ vi,en
 
 | Ngôn ngữ | Cỡ | Tràn ngang | Anchor hỏng | Ảnh thiếu alt | id trùng | H1 | Nhảy cấp heading | Tương phản thấp | Vùng chạm < 24px |
 |---|---|---|---|---|---|---|---|---|---|
@@ -33,12 +33,6 @@
 | 375: Esc → đóng ngăn kéo, focus về nút menu | ✅ |
 | Giảm chuyển động → transition ≈ 0, cuộn không mượt | ✅ |
 | Giảm chuyển động → không chạy hiệu ứng vào trang, mọi nội dung hiện ngay (opacity 1) | ✅ |
-| Case Vincom K5 · giảm chuyển động → không gắn is-fx, 3 bài học hiện sẵn (opacity 1, không dịch) | ✅ |
-| Case Vincom K1 · H1 đúng copy; 5 ô thông số; 3 thẻ số (91 · 5 · 14), không chấm 🟢; 3 ảnh kênh có alt | ✅ |
-| Case Vincom K2 · 2 cột cùng hàng @1440; 3 ý Bài toán (ý 2 kết thúc ".", ý 3 bắt đầu "Campaign"); 4 ý Tôi phụ trách; dòng Phối hợp | ✅ |
-| Case Vincom K3 · 3 mảng + ④ mở rộng; tab 3 luồng Make.com: bấm luồng 2 → hiện ảnh 2; phím → sang luồng 3 | ✅ |
-| Case Vincom K4 · 2 dải: dọc 9 ảnh (có Zalo OA đã che), ngang 13 ảnh, trong mỗi dải mọi khung cùng cỡ; 4 mảng chú giải; nút › cuộn dải; bấm ảnh mở hộp thoại có alt; Esc đóng, focus về ảnh | ✅ |
-| Case Vincom K6 · dự án tiếp = Ứng dụng AI cho Sales & Marketing; dải 4 dự án, 02 "Đang xem" (aria-current) | ✅ |
 
 **Tổng lỗi: 0**
 

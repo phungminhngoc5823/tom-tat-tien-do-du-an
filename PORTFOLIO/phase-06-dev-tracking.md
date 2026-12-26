@@ -452,3 +452,4 @@ PORTFOLIO/
 - 25/12 · Case 3 · S-c v2: chốt A·B·A·Lab·A; K4 = Marketing Lab cũ (3 module) nhúng srcdoc, đổi màu theo token; K1 dùng ảnh thật 1AI (mục 16b).
 - 25/12 · Case 3 · K4 dựng lại theo giao diện thật (khảo sát + báo cáo AI Readiness, form ICP live scoring, widget 1AI), mục 16c; chờ Q-3c.
 - 26/12 · Case 3 · giữ màu 1Office trong demo (Q-3c1 đóng); khung chat 1AI chỉnh theo widget thật; môi trường riêng tom-tat-tien-do-du-an (+demo/home.1office.vn); demo embed 404.
+- 26/12 · Case 3 · **S-b đã dựng** `/case/ai-sales-marketing` 6 section (`src/sections/case3-*`), demo K4 tương tác (nguồn `src/demo/case3-lab/`, `tools/build_case3_demo.py`); QA 0, breaks 0 cả 5 trang; export 20261226.

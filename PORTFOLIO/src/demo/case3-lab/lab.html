@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo case 3</title>
+<style>__CSS__</style>
+</head>
+<body>
+<div class="lab">
+  <div class="lab-tabs" role="tablist" aria-label="Chọn demo">
+    <button type="button" class="lab-tab" role="tab" id="t-chatbot" aria-controls="p-chatbot" aria-selected="true" data-st="chatbot" style="--n:var(--n2-mid);--n50:var(--n2-50);--nl:var(--n2-line)"><span class="lab-tab__no">01</span><span><b>1AI Chatbot</b><small>Chatbot → hệ thống AI phía sau</small></span></button>
+    <button type="button" class="lab-tab" role="tab" id="t-readiness" aria-controls="p-readiness" aria-selected="false" tabindex="-1" data-st="readiness" style="--n:var(--n1-mid);--n50:var(--n1-50);--nl:var(--n1-line)"><span class="lab-tab__no">02</span><span><b>AI Readiness Snapshot</b><small>Assessment → báo cáo tổng quan</small></span></button>
+    <button type="button" class="lab-tab" role="tab" id="t-icp-scoring" aria-controls="p-icp-scoring" aria-selected="false" tabindex="-1" data-st="icp-scoring" style="--n:var(--n3-mid);--n50:var(--n3-50);--nl:var(--n3-line)"><span class="lab-tab__no">03</span><span><b>ICP Scoring Simulator</b><small>ICP L1 → ICP L2 → phân luồng</small></span></button>
+  </div>
+
+  <!-- 01 · 1AI -->
+  <section class="lab-p" id="p-chatbot" role="tabpanel" aria-labelledby="t-chatbot" style="--n:var(--n2-mid)">
+    <div class="lab-meta"><span class="lab-meta__tag">Dựa trên project thật · dữ liệu mẫu</span><span>Giao diện theo widget 1AI đang chạy trên 1office.vn</span></div>
+    <div class="win"><div class="win__bar"><i></i><i></i><i></i><span>1AI · Trợ lý ảo 1Office</span></div>
+      <div class="win__body cbx">
+        <div class="cb-l">
+          <div class="cw" aria-label="Khung chat 1AI (demo)">
+            <div class="cw-h"><img src="__MARK__" alt="" width="38" height="38"><b>1Office</b>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M17 17L7 7M16 7H7v9"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></div>
+            <div class="cw-m" id="cwM" aria-live="polite">
+              <div class="cw-wel">
+                <p>👋 <b>Chào mừng bạn đến với 1Office.</b></p>
+                <p>Tôi là trợ lý 1AI - sẵn sàng giải đáp câu hỏi của bạn về:</p>
+                <p>• Tính năng &amp; giải pháp phù hợp</p><p>• Tư vấn bảng giá &amp; demo</p>
+                <p>Hỏi tôi bất cứ điều gì, hoặc chọn chủ đề bên dưới nhé!</p>
+              </div>
+              <div class="cw-chips">
+                <button type="button" class="cw-chip" data-sc="demo"><svg viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Đặt lịch demo miễn phí</button>
+                <button type="button" class="cw-chip" data-sc="solution"><svg viewBox="0 0 24 24" fill="none" stroke="#E5484D" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 15l4-4 3 3 4-5"/></svg>Tư vấn giải pháp</button>
+                <button type="button" class="cw-chip" data-sc="price"><svg viewBox="0 0 24 24" fill="none" stroke="#06A3C4" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.4-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.6-.5-3-1.5M12 6v2M12 16v2"/></svg>Bảng giá</button>
+                <button type="button" class="cw-chip" data-sc="support"><svg viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M9 6h6M18 9v6M6 9v6a3 3 0 003 3h6"/></svg>HDSD phần mềm</button>
+              </div>
+            </div>
+            <form class="cw-f" id="cwF" autocomplete="off"><label class="sr" for="cwI">Viết tin nhắn</label><input id="cwI" placeholder="Viết tin nhắn..." maxlength="200"><button type="submit" aria-label="Gửi"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.4 20.4l17.4-7.5c.8-.4.8-1.5 0-1.8L3.4 3.6c-.7-.3-1.4.3-1.2 1L4 11l9 1-9 1-1.8 6.4c-.2.7.5 1.3 1.2 1z"/></svg></button></form>
+          </div>
+        </div>
+        <div class="cb-r">
+          <h4>1AI hoạt động như thế nào</h4>
+          <p>Hội thoại phía trước. Hệ thống AI vận hành phía sau.</p>
+          <div class="tr"><p class="tr__k">Luồng xử lý theo tình huống</p><p class="tr__p" id="trP">Chọn một tình huống bên trái để xem 1AI xử lý yêu cầu như thế nào.</p>
+            <div class="tr__g"><div><small>Ý định · Intent</small><b id="trI">Chưa xác định</b></div><div><small>Nguồn kiến thức</small><b id="trK">Chờ lựa chọn</b></div><div><small>Quy tắc áp dụng</small><b id="trR">Chờ lựa chọn</b></div><div><small>Bước tiếp theo</small><b id="trA">Chờ lựa chọn</b></div></div></div>
+          <ul class="arch" role="list">
+            <li><i aria-hidden="true">✦</i><span><b>Prompt Architecture</b><small>Vai trò, nguyên tắc hội thoại, instruction theo intent, validation và guardrails.</small></span></li>
+            <li><i aria-hidden="true">⌕</i><span><b>Knowledge Retrieval / RAG</b><small>AI chọn phần thông tin liên quan từ knowledge base để đưa vào context trả lời.</small></span></li>
+            <li><i aria-hidden="true">⇄</i><span><b>Conversation &amp; Business Logic</b><small>Qualification, xử lý context và phân luồng demo / pricing / support.</small></span></li>
+            <li><i aria-hidden="true">↗</i><span><b>Handoff &amp; CRM</b><small>Thu thập dữ liệu cần thiết và chuyển sang bước xử lý phù hợp.</small></span></li>
+          </ul>
+        </div>
+      </div></div>
+    <p class="lab-foot">Bản demo mô phỏng với tình huống tiêu biểu, không kết nối với chatbot đang chạy thật.</p>
+  </section>
+
+  <!-- 02 · AI Readiness -->
+  <section class="lab-p" id="p-readiness" role="tabpanel" aria-labelledby="t-readiness" hidden style="--n:var(--n1-mid)">
+    <div class="lab-meta"><span class="lab-meta__tag">Dựa trên project thật · dữ liệu mẫu</span><span>Câu hỏi lấy nguyên văn bản khảo sát thật, rút gọn còn 4 bước · đã chọn sẵn câu trả lời mẫu</span></div>
+    <div class="win"><div class="win__bar"><i></i><i></i><i></i><span id="arBar">AI Readiness Assessment · 1Office</span></div>
+      <div class="win__body ar" id="ar">
+        <div class="o-head"><img class="o-logo" src="__LOGO__" alt="1Office" width="80" height="26"><span></span></div>
+        <div id="arIntro" class="ar-intro">
+          <span class="ar-badge">AI Readiness Assessment</span>
+          <p class="ar-intro__lead">Bài đánh giá giúp Anh/Chị định vị vị thế doanh nghiệp trên bản đồ AI &amp; Tự động hóa, đồng thời nhận diện cơ hội tối ưu chi phí và tạo đà tăng trưởng vượt trội.</p>
+          <hr>
+          <p class="ar-intro__p">Bắt đầu ngay để nhận báo cáo đánh giá và gợi ý cải thiện phù hợp với doanh nghiệp của Anh/Chị.</p>
+          <div class="ar-intro__cta"><button type="button" class="o-btn" id="arStart">Bắt đầu đánh giá ngay →</button><button type="button" class="o-btn o-btn--soft" id="arSample">Xem báo cáo mẫu</button></div>
+          <div class="ar-intro__meta"><span><b>3–5 phút</b> hoàn thành</span><span><b>Bảo mật</b> dữ liệu</span></div>
+        </div>
+        <div id="arSurvey" class="ar-sv" hidden>
+          <ol class="ar-steps" id="arSteps" role="list"></ol>
+          <div class="ar-card" id="arCard"></div>
+        </div>
+        <div id="arThanks" hidden>
+          <div class="ar-ty">
+            <div class="ar-ty__ic" aria-hidden="true">✓</div>
+            <h3>Cảm ơn Anh/Chị đã hoàn thành đánh giá</h3>
+            <p class="ar-ty__p">Bản báo cáo chi tiết về Mức độ sẵn sàng ứng dụng AI của doanh nghiệp sẽ được gửi về email của Anh/Chị. Vui lòng cung cấp thông tin liên hệ để nhận báo cáo.</p>
+            <div class="ar-ty__f"><div><label for="arE">Email <span class="rq">*</span></label><input class="ar-in" id="arE" placeholder="xxx@gmail.com" disabled></div><div><label for="arT">Số điện thoại <span class="rq">*</span></label><input class="ar-in" id="arT" placeholder="09xx xxx xxx" disabled></div></div>
+            <p class="ar-ty__note">Bản demo bỏ qua bước để lại thông tin liên hệ.</p>
+            <button type="button" class="o-btn" id="arToReport">Xem báo cáo →</button>
+          </div>
+        </div>
+        <div id="arReport" class="rp" hidden></div>
+      </div></div>
+    <p class="lab-foot">Công thức chấm điểm gốc không được đưa vào bản demo.</p>
+  </section>
+
+  <!-- 03 · ICP -->
+  <section class="lab-p" id="p-icp-scoring" role="tabpanel" aria-labelledby="t-icp-scoring" hidden style="--n:var(--n3-mid)">
+    <div class="lab-meta"><span class="lab-meta__tag">Dựa trên project thật · dữ liệu mẫu</span><span>Form đăng ký + chấm điểm trực tiếp, như bản đề xuất gửi Sales</span></div>
+    <div class="win"><div class="win__bar"><i></i><i></i><i></i><span>ICP L1/L2 Scoring · Demo form + Live scoring</span></div>
+      <div class="win__body icp">
+        <form class="icp-f" id="icpF" onsubmit="return false">
+          <h3>Đăng ký nhận tư vấn 1Office</h3>
+          <p class="icp-f__sub">Nhận đề xuất giải pháp phù hợp cho doanh nghiệp trên 50 nhân sự — dựa trên quy mô, ngành hoạt động và bài toán vận hành thực tế.</p>
+          <div class="icp-g">
+            <div class="full"><label for="fCo">Tên công ty <span class="rq">*</span></label><input class="icp-in" id="fCo" placeholder="Công ty TNHH..."></div>
+            <div><label for="fNm">Họ và tên <span class="rq">*</span></label><input class="icp-in" id="fNm" placeholder="Nguyễn Văn A"></div>
+            <div><label for="role">Chức vụ <span class="rq">*</span></label><select class="icp-in" id="role"><option value="">Chọn chức vụ...</option><option value="leader">Lãnh đạo</option><option value="hr">Quản lý nhân sự</option><option value="ops">Quản lý cấp trung / Ops</option><option value="it">Quản lý CNTT</option><option value="staff">Nhân viên</option><option value="other">Khác</option></select></div>
+            <div><label for="fEm">Email <span class="rq">*</span></label><input class="icp-in" id="fEm" placeholder="ten@congty.com"></div>
+            <div><label for="fPh">Số điện thoại <span class="rq">*</span></label><input class="icp-in" id="fPh" placeholder="09xx xxx xxx"></div>
+            <div><label for="region">Khu vực <span class="rq">*</span></label><select class="icp-in" id="region"><option value="">Chọn khu vực...</option><option>Hà Nội</option><option>Hồ Chí Minh</option><option>Miền Bắc</option><option>Miền Trung</option><option>Miền Nam</option></select></div>
+            <div><label for="size">Quy mô nhân sự <span class="rq">*</span></label><select class="icp-in" id="size"><option value="">Chọn quy mô...</option><option value="100_300">100 - 300 nhân viên</option><option value="300_500">300 - 500 nhân viên</option><option value="500_1000">500 - 1000 nhân viên</option><option value="1000p">Trên 1000 nhân viên</option><option value="50_100">50 - 100 nhân viên</option><option value="20_50">20 - 50 nhân viên</option><option value="u20">Dưới 20 nhân viên</option></select></div>
+            <div class="full"><label for="industry">Ngành hoạt động <span class="rq">*</span></label><select class="icp-in" id="industry"><option value="">Chọn ngành...</option><option value="tm">Thương mại / Dịch vụ B2B</option><option value="thk">Thiết kế / Thi công</option><option value="fb">Chuỗi (F&amp;B / Bán lẻ)</option><option value="sx">Sản xuất / Nhà máy</option><option value="kh">Khác</option></select></div>
+            <div class="full" id="painBox" hidden><span id="painL" style="display:block;font-size:13px;font-weight:600;color:var(--nv);margin-bottom:5px">Bài toán đang gặp phải <span style="color:var(--red)">*</span></span><div class="icp-pain" id="pain" role="group" aria-labelledby="painL"></div></div>
+          </div>
+          <button type="button" class="o-btn" id="icpGo">Tìm giải pháp phù hợp</button>
+          <div class="icp-trust"><span>Thông tin được bảo mật</span><span>Phản hồi trong 2 giờ làm việc</span><span>Không gửi spam quảng cáo</span></div>
+        </form>
+        <aside class="icp-s" aria-live="polite">
+          <p class="icp-s__k">Live scoring demo</p>
+          <h4>Điểm ICP tự động</h4>
+          <p class="icp-s__p">Các trường dưới đây mô phỏng field có thể lấy thêm từ CRM/Sales để tính ICP L2.</p>
+          <label for="st">Trạng thái Sales</label>
+          <select class="icp-in" id="st"><option value="signed">Đã ký hợp đồng</option><option value="trial">Dùng thử</option><option value="deal">Deal</option><option value="demo" selected>Hẹn demo</option><option value="consulting">Đang tư vấn</option><option value="contacting">Các trạng thái khác</option></select>
+          <div class="icp-rows"><div><span>Quy mô L1 / L2</span><b id="sSize">0 / 0</b></div><div><span>Chức vụ L1 / L2</span><b id="sRole">0 / 0</b></div><div><span>Ngành L1 / L2</span><b id="sInd">0 / 0</b></div><div><span>Pain theo ngành</span><b id="sPain">0</b></div><div><span>Trạng thái Sales</span><b id="sSt">0</b></div></div>
+          <div class="icp-tot"><div id="b1"><strong id="l1">0</strong><span id="l1L">Not ICP L1</span></div><div id="b2"><strong id="l2">0</strong><span id="l2L">Not ICP L2</span></div></div>
+          <div class="icp-route red" id="route">Chưa đủ ICP: mass route hoặc nurture</div>
+          <p class="icp-s__n">L1 lấy từ form. L2 = form + pain + sales status. Khi triển khai thật, trạng thái Sales sẽ được lấy từ CRM thay vì chọn tay tại đây.</p>
+        </aside>
+      </div></div>
+    <p class="lab-foot">Bản demo không dùng trọng số chấm điểm thật và không chứa dữ liệu ICP nội bộ.</p>
+  </section>
+</div>
+<script>const D=__DATA__;</script>
+<script>__JS__</script>
+</body>
+</html>

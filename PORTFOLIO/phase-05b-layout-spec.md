@@ -1771,3 +1771,22 @@ Không lặp hiệu ứng giữa 2 khối liền nhau.
 - Ngọc gửi file test nhúng widget `demo.1office.vn/embed/…/widget.js`. Đã tạo môi trường riêng `tom-tat-tien-do-du-an` (mở thêm `demo.1office.vn`, `home.1office.vn`). Kết quả: `demo.1office.vn` trả **404** cho đường dẫn widget (mã nhúng có thể chưa bật hoặc đã tắt). Widget trên 1office.vn mở được màn chào thật; câu trả lời cần thêm `115-ws.1office.vn` (kết nối chat trực tiếp) → **chưa mở**, vì sẽ gửi tin nhắn thật vào chatbot đang chạy (Q-3c5).
 - Chỉnh khung chat theo màn chào thật: nội dung dồn xuống đáy, chữ 15px, mỗi gạch đầu dòng một dòng, nút chủ đề thấp hơn, màu icon theo bản đang chạy (lịch xanh lá, biểu đồ đỏ, $ xanh ngọc, sơ đồ xanh dương), icon phóng to hướng ↖.
 - **Q-3c5 (mới):** Có cho em mở `115-ws.1office.vn` và gửi 2–3 tin thử (ví dụ bấm "Bảng giá", "HDSD phần mềm") vào 1AI thật để chụp màn trả lời không? Hoặc chị kiểm tra lại mã nhúng demo (đang 404) / gửi ảnh chụp đoạn hội thoại.
+
+### 16d. Case 3 AI · S-b đã dựng (26/12)
+Ngọc: "Dựng luôn bản interactive luôn đi" → dựng trang thật theo khung chốt **K1 A · K2 B · K3 A · K4 Lab · K5 A** (+ K6 khung chung K-10).
+
+| Section | File | Ghi chú |
+|---|---|---|
+| K1 Mở đầu | `case3-mo-dau.*` | ảnh thật màn chào 1AI + báo cáo + ICP; không có hiệu ứng |
+| K2 Bài toán & vai trò | `case3-bai-toan.*` | ma trận Vấn đề → Dự án → Tôi phụ trách |
+| K3 Cách tiếp cận | `case3-tiep-can.*` (+js) | tab 3 demo; "Mở demo ↓" và "Xem báo cáo mẫu" mở đúng module ở K4 (sự kiện `case3:demo`) |
+| K4 Đầu ra | `case3-dau-ra.*` (+js) | demo tương tác trong iframe srcdoc (giữ màu + logo 1Office, Q-3c1) + dải 12 ảnh dự án thật, bấm phóng to; thiếu JS vẫn còn dải ảnh |
+| K5 Kết quả & bài học | `case3-ket-qua.*` | bỏ nhãn nháp [XÁC NHẬN] khỏi trang; câu bài học vẫn chờ Ngọc xác nhận |
+| K6 Điều hướng | `case3-dieu-huong.*` (+js) | dự án tiếp: Lead gen B2B đa kênh; hiệu ứng ảnh trượt vào một lần (chép Vincom) |
+
+- **Nguồn demo:** `src/demo/case3-lab/` (lab.html/css/js, data.json, 2 logo). Sửa demo xong chạy `python3 -I tools/build_case3_demo.py` rồi `tools/build.py`. Trọng số ICP là số mẫu.
+- **Khảo sát rút còn 4 bước** đúng copy K3 ("Trả lời 4 bước khảo sát rút gọn"): A1, A3 · B1, B3, B5, B6, B7 · 2 câu theo quy mô · B10. Câu hỏi giữ nguyên văn bản thật (Q-3c3 → theo copy).
+- **Chấm điểm báo cáo mẫu** gom 6 nhóm (Q-3c4 → giữ, chờ Ngọc xem lại).
+- **Đổi so với wireframe:** 768–1023 tab K3 xếp số trên tên + ẩn nhãn Demo (hết tràn 40px); thêm cụm `vn-compounds.txt` (AI Readiness Snapshot, ICP Scoring Simulator, 1AI Chatbot, Google Sheets, CRM, dự án thật, đa kênh, bàn giao, trọn vẹn).
+- **Kiểm tra:** cao từng section khớp wireframe ở 1440 và 375 (so điểm ảnh, chỉ khác nhãn [XÁC NHẬN]); QA 6 cỡ × VI/EN 0 lỗi; breaks 0; 4 trang còn lại QA 0 / breaks 0 sau khi đổi cụm từ; bản một file `export/portfolio-standalone-20261226.html` chạy được demo.
+- **Còn mở:** Q-3b4 (K3 vẫn là khung minh hoạ có chữ giữ chỗ [câu hỏi mẫu…], trùng vai với demo K4), Q-3c2 trọng số ICP mẫu, Q-3c5 câu trả lời thật của 1AI, bài học [XÁC NHẬN], `src/img/ai/` chưa lên repo (người khác build từ repo sẽ thiếu ảnh case 3).

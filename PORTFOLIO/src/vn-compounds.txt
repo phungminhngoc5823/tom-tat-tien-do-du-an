@@ -2,6 +2,12 @@
 # build.py nối các chữ trong cụm bằng khoảng trắng không ngắt (U+00A0), cả trong chữ hiển thị và thuộc tính data-vi.
 # Quy tắc tự động (không cần liệt kê): số + chữ liền sau ("4 master", "358 lead", "~5 tuần"); không để "·" đứng đầu dòng.
 # Mỗi dòng một cụm, phân biệt hoa thường. Cụm dài đặt trước cụm ngắn.
+# Case 3 AI (26/12)
+AI Readiness Snapshot
+ICP Scoring Simulator
+1AI Chatbot
+Google Sheets, CRM
+dự án thật
 Phùng Minh Ngọc
 Minh Ngọc
 Product Marketing
@@ -88,3 +94,7 @@ MyVincom App
 Social automation
 Sắp có
 website · video
+# Case 3 AI (26/12) · cụm ngắn, đặt cuối
+đa kênh
+bàn giao
+trọn vẹn

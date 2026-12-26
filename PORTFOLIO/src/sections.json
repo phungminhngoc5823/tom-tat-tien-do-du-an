@@ -137,6 +137,48 @@
         }
       ]
     },
+    "case-ai-sales-marketing": {
+      "out": "dist/case/ai-sales-marketing/index.html",
+      "home": "../../index.html",
+      "title_vi": "Ứng dụng AI cho Sales & Marketing · Phùng Minh Ngọc",
+      "title_en": "",
+      "desc_vi": "Chatbot tư vấn sản phẩm, khảo sát mức sẵn sàng AI để thu lead và mô hình chấm điểm khách hàng tiềm năng, kèm 3 demo dùng thử.",
+      "desc_en": "",
+      "header": "header",
+      "footer": "footer",
+      "sections": [
+        {
+          "id": "case3-mo-dau",
+          "label": "K1 Mở đầu",
+          "status": "built"
+        },
+        {
+          "id": "case3-bai-toan",
+          "label": "K2 Bài toán & vai trò",
+          "status": "built"
+        },
+        {
+          "id": "case3-tiep-can",
+          "label": "K3 Cách tiếp cận",
+          "status": "built"
+        },
+        {
+          "id": "case3-dau-ra",
+          "label": "K4 Đầu ra",
+          "status": "built"
+        },
+        {
+          "id": "case3-ket-qua",
+          "label": "K5 Kết quả & bài học",
+          "status": "built"
+        },
+        {
+          "id": "case3-dieu-huong",
+          "label": "K6 Điều hướng",
+          "status": "built"
+        }
+      ]
+    },
     "case-lead-gen-b2b-da-kenh": {
       "out": "dist/case/lead-gen-b2b-da-kenh/index.html",
       "home": "../../index.html",
