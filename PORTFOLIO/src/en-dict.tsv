@@ -1,0 +1,468 @@
+# VI<tab>EN · soạn theo phase-04-copy-en.md (Ngọc duyệt 26/12). Sinh từ tools: python3 -I tools/i18n_en.py --write
+# === Chung / header / footer ===
+Phùng Minh Ngọc	Phùng Minh Ngọc
+Minh Ngọc	Minh Ngọc
+Bỏ qua tới nội dung	Skip to content
+Dự án	Projects
+Cách làm	How I work
+Năng lực	Skills
+Về tôi	About
+Liên hệ	Contact
+×	×
+Mở trang riêng	Open in its own page
+# === Hero ===
+Đang tìm cơ hội mới	Open to new opportunities
+Xin chào, tôi là	Hi, I'm
+Hiện tôi đang làm Product Marketing tại 1Office, trước đó phụ trách truyền thông thương hiệu và social media cho chuỗi Vincom Retail. Với cả B2B và B2C, mục tiêu của tôi đều là truyền tải thông điệp để khách hàng thấy rõ sản phẩm giải quyết được vấn đề gì của họ.	I currently work in Product Marketing at 1Office. Before that, I handled brand communication and social media for the Vincom Retail mall chain. In both B2B and B2C, my goal is the same: get the message across so customers see clearly which of their problems the product solves.
+Xem dự án	View projects
+# === S3 Dự án ===
+Những dự án tôi làm gần đây	Recent projects
+Mỗi dự án đều bắt đầu từ insight khách hàng, rồi mới đến thông điệp và kênh triển khai.	Every project starts with customer insight, then the message, then the channels.
+Bài toán	Problem
+Vai trò	Role
+Kết quả	Results
+Điểm nhấn	Highlight
+Xem chi tiết	View details
+Hệ thống landing page 1Office	1Office landing page system
+Truyền thông Vincom Retail	Vincom Retail communications
+Ứng dụng AI cho Sales & Marketing	AI for Sales & Marketing
+Lead gen B2B đa kênh	Multi-channel B2B lead gen
+Website của một nền tảng nhiều sản phẩm cần trang riêng trả lời đúng câu hỏi của từng nhóm khách hàng.	A multi-product platform needs a dedicated page that answers each customer group's specific questions.
+Research, positioning & messaging, master layout, copywriting, demo HTML.	Research, positioning & messaging, master layout, copywriting, HTML demo.
+trang live	pages live
+trang trong ~5 tuần	pages in ~5 weeks
+master layout dùng chung	shared master layouts
+Benchmark 44 landing page đối thủ trước khi chốt khung cho từng category.	Benchmarked 44 competitor landing pages before locking the framework for each category.
+Chuỗi TTTM toàn quốc cần truyền thông mùa lễ hội và chiến dịch đồng bộ trên kênh chuỗi lẫn fanpage từng trung tâm.	A nationwide mall chain needs seasonal and campaign communications that stay consistent across the chain's channels and each mall's own fanpage.
+Owned media, proposal & deck thương hiệu, campaign, social automation.	Owned media, brand proposals & decks, campaigns, social automation.
+Trực tiếp quản lý Facebook, Threads, Zalo OA, Website và MyVincom App	Directly managed Facebook, Threads, Zalo OA, the website and MyVincom App
+Dream Christmas triển khai tại	Dream Christmas rolled out at
+TTTM trong 18 ngày	malls in 18 days
+fanpage, thời gian đăng bài giảm từ nửa ngày còn 15–30 phút	fanpages, posting time cut from half a day to 15–30 minutes
+Workflow tự động hoá đăng bài cho cả chuỗi, có bản demo dùng thử.	An automated posting workflow for the whole chain, with a demo you can try.
+Rút ngắn quãng đường từ khách hàng tiềm năng đến sales: tư vấn tự động, thêm kênh thu lead, ưu tiên đúng khách hàng.	Shorten the path from prospect to sales: automated product advice, a new lead channel, and the right customers prioritised.
+Knowledge base chatbot, nội dung khảo sát, tiêu chí chấm điểm lead.	Chatbot knowledge base, survey content, lead scoring criteria.
+Chatbot 1AI tư vấn trên website	1AI chatbot advising visitors on the website
+Khảo sát AI Readiness từ bảng hỏi đến báo cáo	AI Readiness survey from questionnaire to report
+ICP Scoring áp dụng từ 07/2026	ICP Scoring in use since 07/2026
+3 demo bấm thử được ngay trong case.	3 demos you can try right inside the case.
+Một thông điệp phải đi qua 6 kênh, mỗi kênh một format, mà vẫn kéo về lead đúng ICP.	One message has to travel through 6 channels, each with its own format, and still bring in leads that fit the ICP.
+Content Social & Ads, landing page, chuỗi email ABM, SEO, sàng lọc lead trên CRM.	Social & Ads content, landing pages, ABM email sequences, SEO, lead screening in the CRM.
+Trung bình	An average of
+lead L1 mỗi chiến dịch	L1 leads per campaign
+chiến dịch theo ngành	industry campaigns
+kênh content	content channels
+Chuỗi email ABM làm trọn từ email xác nhận đến nurture theo nhóm khách hàng.	ABM email sequences built end to end, from the confirmation email to nurture by customer group.
+# === S4 Cách làm ===
+Tôi làm một dự án như thế nào	How I run a project
+Landing page, campaign hay dự án nội dung, tôi đều đi theo 5 bước này.	Landing page, campaign or content project, I follow the same 5 steps.
+Bước 01	Step 01
+Bước 02	Step 02
+Bước 03	Step 03
+Bước 04	Step 04
+Bước 05	Step 05
+Ví dụ	Examples
+Mục tiêu & input	Goals & inputs
+Làm rõ mục tiêu, KPI, đối tượng và nguồn lực; chốt scope trước khi triển khai.	Clarify goals, KPIs, audience and resources; lock the scope before execution.
+KPI lead đúng ICP cho từng chiến dịch	KPI: ICP-fit leads for each campaign
+ICP, pain point, insight khách hàng và competitive benchmark.	ICP, pain points, customer insight and competitive benchmark.
+landing page đối thủ	competitor landing pages
+pain point chung của ≥ 3 ICP	pain points shared by ≥ 3 ICPs
+Positioning, key message, lựa chọn kênh và format cho từng nhóm khách hàng.	Positioning, key message, and channel and format choices for each customer group.
+master layout theo category	master layouts by category
+Chủ đề chiến dịch theo thay đổi Luật Lao động	Campaign topics based on Labour Code changes
+Triển khai content, landing page, campaign; dùng AI và automation để rút ngắn thời gian.	Deliver content, landing pages and campaigns; use AI and automation to save time.
+Demo trong ngày nhận input	Demo on the same day as the input
+Auto-post cho	Auto-post for
+Kiểm tra chất lượng, xử lý feedback, theo dõi kết quả và điều chỉnh cho vòng sau.	Check quality, handle feedback, track results and adjust for the next round.
+feedback trong một vòng	pieces of feedback in one round
+Báo cáo creator hằng tháng	Monthly creator report
+# === S5 Năng lực ===
+Những việc tôi làm tốt	What I do well
+5 nhóm năng lực, mỗi nhóm gắn với dự án cụ thể.	5 skill areas, each tied to a specific project.
+Việc tiêu biểu	Key work
+Tổng hợp pain point từ tài liệu sales	Pain points synthesised from sales materials
+Positioning, messaging và claim control cho sản phẩm B2B SaaS.	Positioning, messaging and claim control for B2B SaaS products.
+Positioning cho	Positioning for
+Kiểm soát claim & nguồn số liệu	Claim and data source control
+Lead generation, tracking và tối ưu theo số liệu.	Lead generation, tracking and data-driven optimisation.
+Content 6 kênh cho lead gen	6-channel content for lead gen
+Lead tracking theo nguồn	Lead tracking by source
+Brand consistency đa kênh, customer journey.	Cross-channel brand consistency, customer journey.
+Customer journey cho TTTM	Customer journey for malls
+Hệ nhân vật Nhân sự số	Digital Employee character set
+Workflow automation, chuẩn hoá quy trình vận hành.	Workflow automation, standardised operating processes.
+Make.com cho fanpage	Make.com for fanpages
+Quy trình duyệt landing page	Landing page review process
+Implementation deck TTTM	Mall implementation deck
+Proposal & deck AREA 2025	AREA 2025 proposal & deck
+# === S7 Về tôi ===
+Nền tảng, nguyên tắc và quá trình làm việc.	Background, principles and experience.
+Tôi tốt nghiệp chuyên ngành Quản trị Thương hiệu tại ĐHQGHN. Công việc gần nhất là Product Marketing Executive tại 1Office, phụ trách positioning và messaging cho các sản phẩm B2B SaaS, từ đó xây dựng landing page, content thu lead và công cụ AI hỗ trợ sales. Trước đó, tôi có 1 năm làm brand communication và social media cho chuỗi Vincom Retail, quản lý từ owned media, campaign đến quy trình vận hành nội dung.	I graduated in Brand Management from VNU Hanoi. Most recently, I have been a Product Marketing Executive at 1Office, responsible for positioning and messaging for B2B SaaS products, and from there building landing pages, lead generation content and AI tools that support sales. Before that, I spent a year on brand communication and social media for the Vincom Retail mall chain, managing everything from owned media and campaigns to the content operations process.
+Nguyên tắc làm việc	Working principles
+Chuyên nghiệp	Professional
+Chốt brief, deadline và scope rõ ràng, báo sớm khi có vấn đề để kịp thời điều chỉnh.	Agree on the brief, deadline and scope clearly, and flag issues early so we can adjust in time.
+Giao tiếp rõ ràng	Clear communication
+Trao đổi ngắn gọn, đúng trọng tâm, luôn kết thúc khi thống nhất output rõ ràng.	Keep conversations short and focused, and always end with a clearly agreed output.
+Hợp tác win-win	Win-win collaboration
+Làm rõ mục tiêu từng bên để xác định cách làm việc hiệu quả.	Clarify each side's goals to find the most effective way of working together.
+Chuẩn hoá quy trình	Standardised processes
+Format & automate các công việc lặp lại, tối ưu thời gian và hiệu suất.	Template and automate repetitive work to save time and raise output.
+Học vấn	Education
+Cử nhân Quản trị Thương hiệu	Bachelor of Brand Management
+ĐHQGHN · GPA 3.6	VNU Hanoi · GPA 3.6
+Chứng chỉ	Certificates
+Kinh nghiệm	Experience
+04/2026 – nay	04/2026 – present
+· Almond Việt Nam	· Almond Việt Nam
+# === S8 Liên hệ ===
+Tôi đang tìm cơ hội mới	I'm looking for new opportunities
+Toàn thời gian, onsite hoặc remote.	Full-time, onsite or remote.
+Gửi email cho tôi	Email me
+# === Panel ===
+# === Nhãn chung trang case ===
+Tất cả dự án	All projects
+Bài toán & vai trò	Problem & role
+Cách tiếp cận	Approach
+Đầu ra	Output
+Kết quả & bài học	Results & lessons
+Bài học	Lessons
+Dự án tiếp	Next project
+Đang xem	Viewing
+Về trang chủ	Back to home
+Tôi phụ trách	My role
+Phối hợp	Worked with
+Phối hợp:	Worked with:
+Công cụ	Tools
+Kênh	Channels
+Thử ngay	Try it
+Logic phía sau	Logic behind it
+Phần tôi làm	My part
+# === Case 1 ===
+Hệ thống landing page cho một nền tảng nhiều sản phẩm	A landing page system for a multi-product platform
+11 trang theo product, use case, segment và ngành, triển khai trên master layout chuẩn hoá cho từng category.	11 pages by product, use case, segment and industry, built on a standardised master layout for each category.
+11/2026 – nay	11/2026 – present
+Xem 1CRM ↗	View 1CRM ↗
+landing page	landing pages
+master layout	master layouts
+trang go-live	pages live
+3 nhóm Product, Solution, AI & No-code	3 groups: Product, Solution, AI & No-code
+10 bản demo trong ~5 tuần	10 demos in ~5 weeks
+1Office là nền tảng quản trị doanh nghiệp nhiều phân hệ, phục vụ nhiều quy mô và ngành, nhưng các trang cũ nói chung chung, chưa trả lời câu hỏi cụ thể của từng ICP. Khi tái cấu trúc website, mỗi trang cần trả lời đúng một câu hỏi của một nhóm người đọc, positioning nhất quán trên toàn hệ thống và dẫn tới đăng ký demo.	1Office is a business management platform with many modules, serving many company sizes and industries, but the old pages spoke in general terms and did not answer each ICP's specific questions. During the website restructure, each page had to answer one question for one group of readers, keep positioning consistent across the system and lead to a demo sign-up.
+demo HTML	HTML demo
+QA trước bàn giao	QA before handover
+manager PMM	PMM manager
+duyệt positioning và nội dung	reviewed positioning and content
+team phát triển sản phẩm	product development team
+triển khai lên website	published to the website
+Từ benchmark đến từng trang	From benchmark to each page
+Benchmark 44 landing page đối thủ	Benchmarked 44 competitor landing pages
+theo hero, messaging, proof, CTA → bảng Hero Anatomy.	by hero, messaging, proof and CTA → Hero Anatomy table.
+Xây dựng 4 master layout	Built 4 master layouts
+cho Product, Use case, Solution, Capability → các trang cùng loại dùng chung khung.	for Product, Use case, Solution and Capability → pages of the same type share one framework.
+Chốt positioning từng trang	Locked positioning for each page
+từ tài liệu sản phẩm và sales; claim phân 3 mức:	from product and sales materials; claims sorted into 3 levels:
+có nguồn	sourced
+cần xác nhận	needs confirmation
+lược bỏ	removed
+→ demo HTML để manager duyệt trên giao diện thật.	→ HTML demo for the manager to review on the real interface.
+Ba nhóm trang	Three page groups
+“Sản phẩm này giải quyết được gì?”	“What does this product solve?”
+“Có phù hợp với doanh nghiệp tôi không?”	“Is it right for my business?”
+“Có gì mới và khác biệt?”	“What is new and different?”
+Phần mềm CRM quản lý xuyên suốt hành trình bán hàng, từ lead đến tiền thu	CRM software covering the whole sales journey, from lead to payment
+Tiếp nhận văn bản, phê duyệt, giao việc và theo dõi tiến độ trên cùng một luồng	Receive documents, approve, assign tasks and track progress in one flow
+Ký số ngay trong quy trình, lưu bản đã ký đúng hồ sơ liên quan	Sign digitally inside the workflow and keep the signed copy with the right file
+Sắp ra mắt	Coming soon
+Đang hoàn thiện	In progress
+Nhân sự	HR
+Vận hành	Operations
+CEO / Chủ DN	CEO / Owner
+Sản xuất	Manufacturing
+Thiết kế – Thi công	Design & Construction
+Ngành	Industry
+Chấm công, tính lương và quản lý hồ sơ nhân sự trên một hệ thống	Timekeeping, payroll and HR records on one system
+Quy trình phê duyệt, văn bản và ký số theo cấu hình riêng của từng doanh nghiệp	Approval workflows, documents and e-signatures configured for each business
+Nhịp điều hành hằng ngày: theo dõi số liệu, phê duyệt, giao việc trên một hệ thống	The daily management rhythm: track numbers, approve and assign work on one system
+Quản lý vận hành trên một nền tảng, bắt đầu từ nhu cầu ưu tiên	Run operations on one platform, starting from your priority need
+Nhân sự đa ca và phối hợp văn phòng – nhà máy, không thay hệ thống sản xuất lõi	Multi-shift staff and office–factory coordination, without replacing the core production system
+Theo sát hồ sơ chờ duyệt, chốt công đội thi công theo từng công trình	Keep track of files awaiting approval and finalise crew attendance per project
+Hub page và sub page cho từng template Digital Employee	A hub page and sub pages for each Digital Employee template
+Doanh nghiệp tự xây dựng ứng dụng, biểu mẫu và quy trình theo cách mình vận hành; tách rõ với Automation và AI Agents	Businesses build their own apps, forms and workflows the way they operate; clearly separated from Automation and AI Agents
+Bài toán → Cách định vị	Problem → Positioning
+Cách định vị	Positioning
+CRM là thị trường đông đối thủ, trang cần nói rõ 1CRM khác ở đâu mà không dùng claim so sánh nhất	CRM is a crowded market, so the page had to show clearly where 1CRM differs without superlative claims
+headline category-based nhấn phạm vi end-to-end; tách số vendor công bố (60%) khỏi customer proof	a category-based headline stressing end-to-end scope; vendor-published figures (60%) kept separate from customer proof
+sản phẩm mới, chưa có positioning doc; rủi ro pháp lý nếu khách nhầm 1Office là nhà cung cấp chữ ký số (CA)	a new product with no positioning doc; legal risk if customers mistook 1Office for a digital signature provider (CA)
+định vị nền tảng ký số trong quy trình, kết nối nhà cung cấp chữ ký số; chỉ dùng customer case có ký số thật (EQuest, Tasco)	positioned as a platform for signing inside workflows that connects to digital signature providers; only customer cases with real e-signing used (EQuest, Tasco)
+SME thường vướng ở một bài toán cụ thể, chưa sẵn ngân sách cho all-in-one và chọn công cụ theo kiểu vừa làm vừa dò	SMEs are usually stuck on one specific problem, are not ready to budget for all-in-one, and pick tools by trial and error
+1Office là nền tảng linh hoạt, bắt đầu từ một nghiệp vụ và mở rộng khi cần; headline nhấn "bắt đầu từ nhu cầu ưu tiên"	1Office as a flexible platform that starts from one function and expands when needed; headline stressing "start from your priority need"
+Hệ nhân vật Nhân sự số: 4 vai trò × 4 phong cách.	Digital Employee character set: 4 roles × 4 styles.
+Nhân sự số	Digital Employee
+Phòng ban khác	Other departments
+Line art nền tối	Line art on dark
+Kết quả theo trang	Results by page
+trang làm chuẩn cho các trang Product sau, QA nội bộ	the reference page for later Product pages, internal QA
+demo đầu tiên trong ngày nhận input	first demo on the same day as the input
+Hero viết lại từ 6 pain point chung của ≥ 3 ICP	Hero rewritten from 6 pain points shared by ≥ 3 ICPs
+Conversion sau go-live	Conversion after go-live
+CHỜ	PENDING
+Positioning chốt trước, layout theo sau.	Positioning first, layout second.
+Trang nào ôm nhiều bài toán thì phần giữa trang tự loãng. Mỗi trang chỉ nên trả lời một câu hỏi của một nhóm người đọc.	A page that tries to cover many problems gets thin in the middle. Each page should answer one question for one group of readers.
+Chuẩn hoá phần khung để dồn thời gian cho messaging.	Standardise the framework to spend time on messaging.
+Có master layout theo category, mỗi trang mới chỉ còn phải giải bài toán positioning, không phải thiết kế lại cấu trúc.	With a master layout per category, each new page only has to solve positioning, not redesign the structure.
+Claim control là một phần của positioning.	Claim control is part of positioning.
+Với B2B SaaS, một con số không rõ nguồn có thể làm giảm độ tin cậy của cả trang.	In B2B SaaS, one figure without a clear source can weaken trust in the whole page.
+# === Case 2 Vincom ===
+Brand communication & social media cho chuỗi trung tâm thương mại Vincom	Brand communication & social media for the Vincom mall chain
+Owned media, campaign và tài liệu thương hiệu cho hệ thống TTTM Vincom trên toàn quốc.	Owned media, campaigns and brand materials for Vincom's nationwide shopping mall network.
+kênh owned media	owned media channels
+trực tiếp quản lý	managed directly
+TTTM	malls
+Dream Christmas trong 18 ngày	Dream Christmas in 18 days
+fanpage	fanpages
+đăng bài từ nửa ngày còn 15–30 phút	posting cut from half a day to 15–30 minutes
+Vincom Retail vận hành chuỗi TTTM trên toàn quốc, mỗi TTTM có fanpage, tenant và lịch sự kiện riêng.	Vincom Retail runs a nationwide chain of shopping malls, each with its own fanpage, tenants and event calendar.
+Kênh chuỗi truyền thông mùa lễ hội và chiến dịch toàn hệ thống, trong khi fanpage từng trung tâm đăng chương trình tại chỗ.	The chain's channels cover seasonal and system-wide campaigns, while each mall's fanpage posts local programmes.
+Campaign lớn cần nhiều phòng ban phối hợp cùng lúc.	Big campaigns need many departments working together at once.
+proposal & deck thương hiệu	brand proposals & decks
+team Marketing · ban quản lý TTTM · nhà thầu sản xuất	Marketing team · mall management boards · production vendors
+Content calendar theo mùa (Tết, hè, Giáng sinh…), đồng bộ thông điệp trên 5 kênh owned media; brief và duyệt output nhà thầu.	A seasonal content calendar (Tết, summer, Christmas…), with one consistent message across 5 owned media channels; briefing and reviewing vendor output.
+Proposal & tài liệu thương hiệu	Proposals & brand materials
+Proposal cho khách hàng, đề xuất hợp tác với đối tác, presentation deck cho hồ sơ AREA Green Leadership 2025.	Client proposals, partnership proposals, and the presentation deck for the AREA Green Leadership 2025 submission.
+Dream Christmas (Vincom × Xanh SM) · 06–23/12/2025	Dream Christmas (Vincom × Xanh SM) · 06–23/12/2025
+Customer journey · operating flow có bước đối chiếu tại điểm PG bàn giao cho ban quản lý · kịch bản training · implementation deck dùng chung cho 14 TTTM.	Customer journey · an operating flow with a check step where PG staff hand over to mall management · training script · an implementation deck shared by 14 malls.
+Đăng một bài cho 91 fanpage mất khoảng nửa ngày, mỗi trung tâm một tenant và lịch riêng.	Posting one update to 91 fanpages took about half a day, with each mall having its own tenants and schedule.
+Chọn một yêu cầu truyền thông mẫu (tenant, chương trình, kênh) → xem AI tạo caption theo từng kênh → xem workflow đăng tải và xử lý sau đăng.	Pick a sample brief (tenant, programme, channel) → see AI write a caption for each channel → see the posting and post-publish workflow.
+Workflow Make.com + AI: tạo caption, đăng bài, chỉnh sửa, ghim bình luận theo từng TTTM và tenant.	A Make.com + AI workflow: write captions, post, edit and pin comments for each mall and tenant.
+Xây dựng logic tạo nội dung đa kênh và luồng tự động hoá đăng, sửa bài, ghim bình luận.	Built the multi-channel content logic and the automated flow for posting, editing and pinning comments.
+Sắp có	Coming soon
+bản dùng thử ở giai đoạn demo	trial version at demo stage
+Luồng tạo nội dung	Content flow
+Luồng đăng bài cho khách thuê	Tenant posting flow
+Luồng sửa, xoá bài & thêm top comment	Edit, delete & top comment flow
+Thêm:	More:
+báo cáo hằng tháng chương trình V-Creator (từ 09/2025), thử tracking bằng Apify · 6 video TikTok sản xuất trong 1–2 ngày/video khi chưa có nhà thầu.	monthly report for the V-Creator programme (from 09/2025), trial tracking with Apify · 6 TikTok videos produced in 1–2 days each before a vendor was in place.
+Bài đăng Facebook	Facebook posts
+Video TikTok	TikTok videos
+Key visual · bìa	Key visual · cover
+Tài liệu V-Creator	V-Creator materials
+Bài đăng · website · video	Posts · website · video
+Deck · tài liệu	Decks · documents
+Tài liệu vận hành	Operating materials
+Kết quả chung (không tính là cá nhân)	Shared results (not personal)
+V-Creator 2,4 tỷ+ views, 40.000+ video	V-Creator 2.4 billion+ views, 40,000+ videos
+Vincom Retail đạt giải AREA Green Leadership 2025	Vincom Retail won the AREA Green Leadership 2025 award
+🔵 công bố / kết quả chung	🔵 published / shared result
+Ở quy mô chuỗi, quy trình chuẩn là điều kiện để nội dung đi xa.	At chain scale, a standard process is what lets content travel.
+Phần lặp lại được tự động hoá thì đội ngũ có thời gian cho phần cần sáng tạo, và 91 fanpage vẫn đồng bộ.	Automate the repeatable parts and the team has time for the creative parts, while 91 fanpages stay in sync.
+Campaign đa điểm thành bại ở khâu bàn giao.	Multi-site campaigns succeed or fail at handover.
+Tài liệu vận hành phải đủ rõ để 14 địa điểm làm giống nhau mà không cần hỏi lại.	Operating materials must be clear enough for 14 locations to do the same thing without asking again.
+Proposal và deck cũng là brand communication.	Proposals and decks are brand communication too.
+Viết cho đối tác hay hội đồng giải thưởng vẫn cần cùng một tư duy: người đọc cần gì để ra quyết định.	Writing for a partner or an awards jury needs the same thinking: what does the reader need to make a decision.
+# === Case 3 AI ===
+05/2026 – nay	05/2026 – present
+Chatbot tư vấn sản phẩm, khảo sát mức sẵn sàng AI để thu lead và mô hình chấm điểm khách hàng tiềm năng, kèm 3 demo dùng thử.	A product advice chatbot, an AI readiness survey for lead generation and a prospect scoring model, with 3 demos to try.
+AI Readiness · báo cáo	AI Readiness · report
+chatbot đang hoạt động trên 1office.vn	chatbot live on 1office.vn
+từ bảng hỏi đến báo cáo	from questionnaire to report
+sales áp dụng từ 07/2026	used by sales since 07/2026
+Ba dự án cùng một mục tiêu: rút ngắn quãng đường từ khách hàng tiềm năng đến sales. Khách hỏi về sản phẩm mọi lúc, team cần thêm lead magnet mới, và sales cần biết nên ưu tiên ai.	Three projects, one goal: shorten the path from prospect to sales. Customers ask about the product at any hour, the team needs new lead magnets, and sales needs to know who to prioritise.
+Vấn đề	Need
+Khách hỏi về sản phẩm mọi lúc	Customers ask about the product at any hour
+team cần thêm lead magnet mới	the team needs new lead magnets
+sales cần biết nên ưu tiên ai	sales needs to know who to prioritise
+knowledge base và conversation flow cho 1AI	knowledge base and conversation flow for 1AI
+nội dung khảo sát và báo cáo AI Readiness	survey and report content for AI Readiness
+cập nhật tiêu chí và công thức ICP Scoring	updating ICP Scoring criteria and formula
+Câu trả lời của chatbot phải nhất quán với tài liệu sản phẩm, trong khi khách hỏi theo bài toán của họ.	The chatbot's answers must stay consistent with product documentation, while customers ask in terms of their own problems.
+Hỏi 1AI một câu về sản phẩm → xem câu trả lời bên trái và phần xử lý phía sau bên phải (prompt, tài liệu được truy xuất, nhánh hội thoại).	Ask 1AI a product question → see the answer on the left and the processing behind it on the right (prompt, retrieved documents, conversation branch).
+Knowledge base tổng hợp từ tài liệu sản phẩm có sẵn, viết lại theo câu hỏi của khách; luồng hội thoại theo tình huống.	A knowledge base compiled from existing product documents, rewritten around customer questions; conversation flows by scenario.
+Thiết kế prompt, tổng hợp tài liệu sản phẩm thành knowledge base, xây luồng hội thoại cho 1AI.	Designed prompts, compiled product documents into a knowledge base and built conversation flows for 1AI.
+Cần một lead magnet mới, đồng thời đo được mức sẵn sàng AI của doanh nghiệp.	A new lead magnet was needed that could also measure a company's AI readiness.
+Trả lời 4 bước khảo sát rút gọn → nhận snapshot mức độ sẵn sàng AI.	Answer a short 4-step survey → get a snapshot of AI readiness.
+Câu trả lời được tổng hợp thành mức độ trưởng thành AI, bức tranh năng lực và gợi ý bước tiếp theo.	Answers are combined into an AI maturity level, a capability overview and suggested next steps.
+Tham gia từ bảng hỏi, trực quan hoá báo cáo đến chuẩn bị nội dung bàn giao, phân phối.	Involved from the questionnaire and report visualisation to preparing handover and distribution content.
+Xem báo cáo mẫu	View sample report
+Sales cần biết nên ưu tiên khách hàng nào.	Sales needs to know which customers to prioritise.
+Nhập thông tin một lead mẫu → xem điểm L1 (độ phù hợp hồ sơ) và L2 (nhu cầu, tín hiệu từ sales) → kết quả phân luồng.	Enter a sample lead → see the L1 score (profile fit) and L2 score (needs, sales signals) → routing result.
+L1 đánh giá độ phù hợp theo vai trò, ngành, quy mô; L2 bổ sung nhu cầu và tín hiệu sales để xác định mức ưu tiên.	L1 scores fit by role, industry and company size; L2 adds needs and sales signals to set the priority level.
+Nghiên cứu ICP, theo dõi dữ liệu, hỗ trợ cập nhật logic chấm điểm và dựng form demo.	ICP research, data tracking, helping update the scoring logic and building the demo form.
+Mở demo	Open demo
+Mở demo ↓	Open demo ↓
+Dựa trên project thật · dữ liệu mẫu	Based on a real project · sample data
+Ảnh từ dự án thật	Images from the real project
+Chatbot website	Website chatbot
+Form khảo sát	Survey form
+Báo cáo	Report
+Guideline ICP	ICP guideline
+Quy trình	Process
+Bảng theo dõi	Tracking sheet
+chatbot 1AI hoạt động trên website	1AI chatbot live on the website
+AI Readiness bàn giao trọn vẹn	AI Readiness fully handed over
+Chatbot chỉ tốt bằng knowledge base.	A chatbot is only as good as its knowledge base.
+Viết lại tài liệu theo câu hỏi của khách, mỗi mục một ý và ghi rõ giới hạn của sản phẩm thì chatbot mới trả lời đúng. Về bản chất vẫn là positioning và messaging, chỉ khác người đọc đầu tiên là AI.	Rewrite documents around customer questions, one idea per entry, with product limits stated clearly, and the chatbot answers correctly. At heart it is still positioning and messaging; the first reader just happens to be AI.
+Lead magnet phải trao giá trị trước.	A lead magnet has to give value first.
+Doanh nghiệp làm khảo sát để nhận đánh giá về chính mình; dữ liệu cho 1Office là phần đi kèm.	Companies take the survey to get an assessment of themselves; the data for 1Office comes along with it.
+Mô hình chấm điểm chỉ có giá trị khi sales tin và sử dụng.	A scoring model only matters if sales trusts and uses it.
+Tiêu chí cần cập nhật theo dữ liệu thực tế và đủ dễ hiểu để sales đối chiếu.	Criteria need updating with real data and must be simple enough for sales to check against.
+# === Case 4 ===
+Content đa kênh cho chiến dịch lead gen B2B, từ quảng cáo đến CRM	Multi-channel content for B2B lead gen campaigns, from ads to CRM
+3 chiến dịch theo ngành, mỗi chiến dịch một lead magnet; một thông điệp chuyển thể qua Social & Ads, landing page, email ABM và SEO.	3 industry campaigns, each with its own lead magnet; one message adapted across Social & Ads, landing pages, ABM email and SEO.
+Chiến dịch đã kết thúc	Campaigns completed
+Facebook Ads · Luật Lao động	Facebook Ads · Labour Code
+Landing page · Xây dựng	Landing page · Construction
+Email ABM · Sản xuất	ABM email · Manufacturing
+team Digital, Sales	Digital team, Sales
+lead L1	L1 leads
+trung bình mỗi chiến dịch	average per campaign
+chiến dịch	campaigns
+Xây dựng, Sản xuất, Luật Lao động	Construction, Manufacturing, Labour Code
+Team Marketing chạy chiến dịch lead gen hằng tháng, mỗi chiến dịch dùng một ebook theo ngành làm lead magnet. Lead không chỉ cần đủ số lượng mà còn phải đúng ICP; khó nhất là giữ một thông điệp xuyên suốt nhiều kênh, mỗi kênh một format và một mức quan tâm khác nhau.	The Marketing team runs a lead gen campaign every month, each using an industry ebook as the lead magnet. Leads need to be not just enough in number but a fit for the ICP; the hardest part is keeping one message consistent across many channels, each with its own format and level of interest.
+team Digital chạy Ads · Sales tiếp nhận lead đã sàng lọc	Digital team ran the ads · Sales took over screened leads
+3 chiến dịch tôi phụ trách content	3 campaigns I wrote content for
+Kiểm soát tiến độ và chi phí dự án xây dựng	Controlling progress and costs in construction projects
+Xây dựng – Thi công	Construction – Contracting
+Workforce Management Playbook – Quản trị nhân sự nhà máy	Workforce Management Playbook – Managing factory staff
+Rà soát tuân thủ Luật Lao động 2026	Labour Code 2026 compliance review
+Một thông điệp, chuyển thể theo từng kênh	One message, adapted for each channel
+Vai trò trong funnel	Role in the funnel
+Thông điệp chuyển thể	Adapted message
+Tôi làm	What I did
+Mẫu	Samples
+Gây chú ý, lọc đúng người	Grab attention, filter the right people
+Nêu rủi ro cụ thể của ngành	Name a specific industry risk
+Đề xuất và so sánh 2 phương án quảng cáo; content cho từng nền tảng	Proposed and compared 2 ad options; content for each platform
+Chuyển đổi thành lead	Convert into leads
+Chứng minh tài liệu đáng tải	Prove the document is worth downloading
+Content cho 3 landing page	Content for 3 landing pages
+Nurture từ đầu đến cuối	Nurture from start to finish
+Dẫn từ tài liệu sang giải pháp	Lead from the document to the solution
+Email xác nhận → chuỗi 3–6 email theo nhóm khách hàng	Confirmation email → 3–6 email sequence by customer group
+Kéo traffic dài hạn	Bring long-term traffic
+Trả lời câu hỏi người đọc đang tìm	Answer what readers are searching for
+Bài viết SEO theo chủ đề chiến dịch	SEO articles on the campaign topic
+Sàng lọc trước khi chuyển sales	Screen before handing to sales
+Lead qualification theo tiêu chí ICP, theo dõi lead theo nguồn	Lead qualification by ICP criteria, lead tracking by source
+Xem mẫu ↓	View samples ↓
+Chọn chủ đề:	Choosing the topic:
+chủ đề chiến dịch gắn với ngành ICP, module bán chạy và thay đổi pháp lý. Ví dụ chiến dịch Luật Lao động gắn với HRM (module bán chạy nhất) và các quy định lao động thay đổi năm 2026.	campaign topics tie to ICP industries, best-selling modules and legal changes. For example, the Labour Code campaign tied to HRM (the best-selling module) and the labour regulations changing in 2026.
+Quảng cáo	Ads
+Bài viết SEO	SEO article
+5 creative	5 creatives
+3 trang	3 pages
+4 banner	4 banners
+1 bài viết	1 article
+Xây dựng	Construction
+Luật Lao động	Labour Code
+Landing page · màn đầu	Landing page · first screen
+2880 × 1800 px · chụp 1440 × 900 rồi ×2	2880 × 1800 px · capture 1440 × 900 at 2×
+Email ABM	ABM email
+Kết quả	Results
+trung bình 358 lead L1 mỗi chiến dịch	an average of 358 L1 leads per campaign
+3 chiến dịch triển khai đủ 6 kênh	3 campaigns delivered across all 6 channels
+lead được sàng lọc trước khi chuyển sales	leads screened before handover to sales
+Chủ đề sàng lọc lead trước cả kênh.	The topic screens leads before any channel does.
+Chiến dịch gắn với rủi ro có thật (luật thay đổi năm 2026) kéo đúng người đang phải xử lý. Khi chủ đề đúng, mỗi kênh chỉ cần nói rõ rủi ro và giá trị tài liệu.	A campaign tied to a real risk (the 2026 law changes) draws the people who actually have to deal with it. With the right topic, each channel only needs to state the risk and the value of the document clearly.
+Mỗi kênh làm một việc.	Each channel does one job.
+Người xem quảng cáo, người đọc landing page và người mở email đang ở ba mức quan tâm khác nhau; gộp nhiều việc vào một kênh làm thông điệp loãng.	Someone seeing an ad, someone reading a landing page and someone opening an email are at three different levels of interest; asking one channel to do several jobs dilutes the message.
+Sàng lọc lead cũng là phần việc của marketing.	Lead screening is marketing's job too.
+Tiêu chí qualify phản ánh đúng ICP mà thông điệp nhắm tới, nên thời gian tư vấn của sales dồn vào đúng khách hàng.	Qualification criteria reflect the same ICP the message targets, so sales spends advisory time on the right customers.
+# === Thuộc tính (alt, aria-label, title) · ảnh giữ chữ Việt (Q-EN4), chỉ dịch mô tả ===
+@Phóng to ảnh: 	Enlarge image: 
+@Phóng to: 	Enlarge: 
+@Live: 	Live: 
+1CRM: Bài toán → Cách định vị	1CRM: Problem → Positioning
+1SIGN: Bài toán → Cách định vị	1SIGN: Problem → Positioning
+SME: Bài toán → Cách định vị	SME: Problem → Positioning
+3 luồng Make.com	3 Make.com flows
+AI Readiness Assessment · form khảo sát	AI Readiness Assessment · survey form
+AI Readiness Assessment · trang giới thiệu khảo sát	AI Readiness Assessment · survey intro page
+Ba nhóm trang	Three page groups
+Banner email ABM, chiến dịch Sản xuất	ABM email banner, Manufacturing campaign
+Bài quảng cáo LinkedIn, ebook Luật Lao động	LinkedIn ad, Labour Code ebook
+Bài quảng cáo LinkedIn, ebook Xây dựng	LinkedIn ad, Construction ebook
+Bài viết SEO trên blog 1Office, màn đầu	SEO article on the 1Office blog, first screen
+Bài đăng Facebook Vincom Center Bà Triệu · Iconic Runway of Hanoi	Facebook post, Vincom Center Bà Triệu · Iconic Runway of Hanoi
+Bài đăng Facebook Vincom · End of season sale	Vincom Facebook post · End of season sale
+Bài đăng Facebook Vincom · Năm mới đi mall	Vincom Facebook post · New Year at the mall
+Báo cáo AI Readiness · bức tranh tổng quan (dữ liệu giả định)	AI Readiness report · overview (hypothetical data)
+Báo cáo AI Readiness · lộ trình hành động (dữ liệu giả định)	AI Readiness report · action roadmap (hypothetical data)
+Bìa ebook: Kiểm soát tiến độ và chi phí dự án xây dựng	Ebook cover: Controlling progress and costs in construction projects
+Bìa ebook: Rà soát tuân thủ Luật Lao động 2026	Ebook cover: Labour Code 2026 compliance review
+Bìa ebook: Workforce Management Playbook – Quản trị nhân sự nhà máy	Ebook cover: Workforce Management Playbook – Managing factory staff
+Bảng Hero Anatomy · Sheet · Competitor LP Research	Hero Anatomy table · Sheet · Competitor LP Research
+Bảng theo dõi lead L1 → L2 → L3 theo lĩnh vực (dữ liệu giả định)	Lead tracking sheet L1 → L2 → L3 by industry (hypothetical data)
+Bảng theo dõi lead theo lĩnh vực · tỉ lệ L2/L1 (dữ liệu giả định)	Lead tracking sheet by industry · L2/L1 rate (hypothetical data)
+Chatbot 1AI trên website 1office.vn · màn chào	1AI chatbot on 1office.vn · welcome screen
+Chi tiết dự án	Project details
+Có	Yes
+Deck hồ sơ AREA Green Leadership 2025 · Sustainable growth & continuity	AREA Green Leadership 2025 submission deck · Sustainable growth & continuity
+Deck hồ sơ AREA Green Leadership 2025 · trang bìa	AREA Green Leadership 2025 submission deck · cover
+Demo AI Readiness Snapshot: báo cáo mẫu với điểm tổng, mức độ trưởng thành và điểm theo 6 nhóm năng lực	AI Readiness Snapshot demo: sample report with the total score, maturity level and scores for 6 capability groups
+Demo ICP Scoring Simulator: form lead mẫu và điểm ICP L1, L2 tính trực tiếp, kết quả phân luồng	ICP Scoring Simulator demo: sample lead form with live L1 and L2 ICP scores and the routing result
+Demo tương tác: AI Readiness Snapshot, ICP Scoring Simulator, 1AI Chatbot	Interactive demo: AI Readiness Snapshot, ICP Scoring Simulator, 1AI Chatbot
+Dream Christmas · kịch bản đào tạo nhân viên gian hàng	Dream Christmas · booth staff training script
+Dream Christmas · quy trình vận hành, hành trình trải nghiệm khách hàng	Dream Christmas · operating process and customer experience journey
+Dream Christmas · đối chiếu và bàn giao cho ban quản lý (đã che thông tin đăng nhập)	Dream Christmas · check and handover to mall management (login details masked)
+Hướng dẫn gian hàng trang trí Giáng sinh Vincom 2025 · bìa	Vincom Christmas 2025 booth decoration guide · cover
+Hướng dẫn trang trí theo ngành hàng · mỹ phẩm	Decoration guide by retail category · cosmetics
+ICP Research · tổng quan ngành mục tiêu (dữ liệu giả định)	ICP Research · target industry overview (hypothetical data)
+ICP guideline · solution mapping theo phân khúc (dữ liệu giả định)	ICP guideline · solution mapping by segment (hypothetical data)
+Landing page ebook Sản xuất, màn đầu	Manufacturing ebook landing page, first screen
+Landing page ebook Xây dựng, màn đầu	Construction ebook landing page, first screen
+Một thông điệp, chuyển thể theo từng kênh	One message, adapted for each channel
+Mở demo 1AI Chatbot	Open the 1AI Chatbot demo
+Mở demo AI Readiness Snapshot	Open the AI Readiness Snapshot demo
+Mở demo ICP Scoring Simulator	Open the ICP Scoring Simulator demo
+Mở menu	Open menu
+Ngôn ngữ	Language
+Proposal đề xuất hợp tác đồng hành cùng nghệ sĩ Việt	Partnership proposal for working with Vietnamese artists
+Quy trình triển khai chiến dịch theo ICP · tổng quan	ICP-based campaign rollout process · overview
+Quy trình triển khai theo ICP · mục đích và chuẩn bị	ICP-based rollout process · purpose and preparation
+Quy trình triển khai theo ICP · triển khai và đo lường	ICP-based rollout process · execution and measurement
+Quảng cáo Facebook dạng carousel, ebook Xây dựng	Facebook carousel ad, Construction ebook
+Quảng cáo Facebook, chiến dịch Luật Lao động	Facebook ad, Labour Code campaign
+Quảng cáo Facebook, ebook Luật Lao động	Facebook ad, Labour Code ebook
+Quảng cáo Facebook, ebook Xây dựng	Facebook ad, Construction ebook
+Thumbnail video TikTok · Thủy cung Times City	TikTok video thumbnail · Times City aquarium
+Thumbnail video TikTok · VCCA triển lãm	TikTok video thumbnail · VCCA exhibition
+Thông báo MyVincom App · Chúc mừng năm mới 2026	MyVincom App notification · Happy New Year 2026
+Tin nhắn Zalo OA VinClub theo mùa (đã che thông tin khách hàng)	Seasonal VinClub Zalo OA message (customer details masked)
+Trang 1CRM trên 1office.vn, màn đầu desktop	1CRM page on 1office.vn, desktop first screen
+Trang 1CRM, màn đầu mobile	1CRM page, mobile first screen
+Trang mở rộng	Expanded page
+Trước	Previous
+Tài liệu hướng dẫn triển khai Dream Christmas Delivery · bìa	Dream Christmas Delivery implementation guide · cover
+Tài liệu đào tạo V-Creator · bìa	V-Creator training material · cover
+V-Creator · KPI tracking hằng tháng (đã ẩn số)	V-Creator · monthly KPI tracking (figures hidden)
+V-Creator · content analysis & action plan (đã ẩn số)	V-Creator · content analysis & action plan (figures hidden)
+V-Creator · yếu tố hỗ trợ video viral	V-Creator · factors behind viral videos
+Workflow Make.com · Luồng sửa, xoá bài & thêm top comment	Make.com workflow · Edit, delete & top comment flow
+Workflow Make.com · Luồng tạo nội dung	Make.com workflow · Content flow
+Workflow Make.com · Luồng đăng bài cho khách thuê	Make.com workflow · Tenant posting flow
+Xem 1CRM trên 1office.vn (tab mới)	View 1CRM on 1office.vn (new tab)
+Xem mẫu Email ABM ở phần Đầu ra	View ABM email samples in Output
+Xem mẫu Landing page ở phần Đầu ra	View landing page samples in Output
+Xem mẫu SEO ở phần Đầu ra	View SEO samples in Output
+Xem mẫu Social & Ads ở phần Đầu ra	View Social & Ads samples in Output
+Xem tiếp	Next
+Xem trước	Previous
+Xem ảnh	View image
+công bố / kết quả chung	published / shared result
+decision log · Sheet · 03_Use Case & Ưu tiên	decision log · Sheet · 03_Use Case & Priority
+mở trang 1CRM trên 1office.vn (tab mới)	open the 1CRM page on 1office.vn (new tab)
+mở trang 1WORK trên 1office.vn (tab mới)	open the 1WORK page on 1office.vn (new tab)
+mở trang CEO / Chủ DN trên 1office.vn (tab mới)	open the CEO / Owner page on 1office.vn (new tab)
+mở trang Nhân sự trên 1office.vn (tab mới)	open the HR page on 1office.vn (new tab)
+mở trang SME trên 1office.vn (tab mới)	open the SME page on 1office.vn (new tab)
+mở trang Sản xuất trên 1office.vn (tab mới)	open the Manufacturing page on 1office.vn (new tab)
+mở trang Thiết kế – Thi công trên 1office.vn (tab mới)	open the Design & Construction page on 1office.vn (new tab)
+mở trang Vận hành trên 1office.vn (tab mới)	open the Operations page on 1office.vn (new tab)
+Điều hướng chính	Main navigation
+Điều hướng dự án	Project navigation
+Đo được	Measured
+Đóng	Close
+Ảnh phóng to	Enlarged image
+🔵 công bố / kết quả chung	🔵 published / shared result
+Demo 1AI Chatbot: khách hỏi “Bảng giá”, bên phải là phần xử lý phía sau (intent, nguồn kiến thức, bước tiếp theo)	1AI Chatbot demo: a customer asks “Bảng giá” (pricing); on the right is the processing behind it (intent, knowledge source, next step)

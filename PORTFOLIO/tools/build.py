@@ -32,7 +32,8 @@ def load_compounds(name):
 
 
 VN = load_compounds('vn-compounds.txt')
-EN = load_compounds('en-compounds.txt')
+# Bản EN: cụm trong en-compounds.txt + các cụm không dấu của vn-compounds.txt (breaks.py soát cả hai ngôn ngữ theo vn-compounds)
+EN = sorted(set(load_compounds('en-compounds.txt')) | {c for c in VN if c.isascii()}, key=len, reverse=True)
 RE_NUM = re.compile(r'(?<![\w])(~?\d[\d.,]*[+%]?|[\d]+[KkMm]\+?)[ ](?=[^\s·|<>])')
 RE_DOT = re.compile(r'[ ]·[ ]')
 
@@ -45,13 +46,47 @@ def fix_text(s, compounds):
         for v in {c, c.replace('&', '&amp;')}:  # trong HTML, "&" nằm dưới dạng &amp;
             if v in s:
                 s = s.replace(v, v.replace(' ', NBSP))
-    s = RE_NUM.sub(lambda m: m.group(1) + NBSP, s)
+    # Bản EN: năm (2025, 2026…) không nối với chữ sau, tránh cụm không ngắt quá dài trong cột hẹp
+    s = RE_NUM.sub(lambda m: m.group(0) if compounds is EN and re.fullmatch(r'(19|20)\d\d', m.group(1)) else m.group(1) + NBSP, s)
     s = RE_DOT.sub(NBSP + '· ', s)
     s = RE_RANGE.sub('\\1\u2060–\u2060\\2', s)  # khoảng số "15–30": không xuống dòng ở dấu gạch
     return s
 
 
 RE_ATTR = re.compile(r'(data-(vi|en)(?:-[a-z-]+)?)="([^"]*)"')
+
+
+def no_widow(s):
+    """Bản EN: nối hai từ cuối bằng U+00A0 để dòng cuối không còn một chữ lẻ (câu ≥ 3 từ).
+    Từ cuối rất ngắn (số đếm, "it"…) thì nối thêm một từ nữa. Cụm không ngắt sau khi nối ≤ 20 ký tự (tính từng đoạn giữa các dấu gạch nối)."""
+    def strip(x):
+        return re.sub(r'&lt;.*?&gt;', '', x)
+    if len(strip(s).split()) < 3:
+        return s
+
+    def last_space(end):
+        i = s.rfind(' ', 0, end)
+        while i > 0 and s.count('&lt;', i, end) != s.count('&gt;', i, end):  # không chèn vào trong thẻ đã escape
+            i = s.rfind(' ', 0, i)
+        return i
+    i = last_space(len(s))
+    if i <= 0:
+        return s
+    cuts = [i]
+    if len(strip(s[i + 1:]).strip()) <= 3:
+        k = last_space(i)
+        if k > 0:
+            cuts.append(k)
+    j = last_space(min(cuts))
+    run = strip(s[j + 1:]).replace('&amp;', '&')
+    if max(len(x) for x in re.split(r'(?<=-)', run)) > 20:  # dấu gạch nối vẫn ngắt được
+        return s
+    total = len(strip(s[s.rfind('&gt;') + 4:] if '&gt;' in s else s).split())  # chỉ đếm đoạn chữ sau thẻ cuối (bỏ nhãn đi kèm)
+    if len(run.split()) > max(3, total - 2):  # không để cụm dính nuốt gần hết câu ("Content / for 3 landing pages")
+        return s
+    for c in cuts:
+        s = s[:c] + NBSP + s[c + 1:]
+    return s
 
 
 def process_html(markup):
@@ -68,8 +103,10 @@ def process_html(markup):
                 continue
             if name in ('style', 'script', 'svg') and not part.startswith('</') and not part.endswith('/>'):
                 skip = name
-            part = RE_ATTR.sub(lambda m: f'{m.group(1)}="{fix_text(m.group(3), VN if m.group(2) == "vi" else EN)}"'
-                               if not m.group(1).endswith('-href') else m.group(0), part)
+            part = RE_ATTR.sub(lambda m: m.group(0) if m.group(1).endswith('-href') else
+                               f'{m.group(1)}="{fix_text(m.group(3), VN)}"' if m.group(2) == 'vi' else
+                               f'{m.group(1)}="{no_widow(fix_text(m.group(3), EN)) if m.group(1) == "data-en" else fix_text(m.group(3), EN)}"',
+                               part)
             out.append(part)
         else:
             out.append(part if skip else fix_text(part, VN))

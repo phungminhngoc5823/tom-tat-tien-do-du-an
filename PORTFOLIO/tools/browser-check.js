@@ -88,7 +88,7 @@ async function breaksPage(page, w) {
         while ((m = re.exec(s))) {
           const range = document.createRange(); range.setStart(n, m.index); range.setEnd(n, m.index + m[0].length);
           const rects = [...range.getClientRects()]; if (!rects.length) continue;
-          words.push({ w: m[0], top: Math.round(rects[0].top), multi: rects.length > 1 });
+          words.push({ w: m[0], top: Math.round(rects[rects.length - 1].top), multi: rects.length > 1 }); // từ gập ở dấu gạch nối: tính theo dòng chứa phần cuối
         }
       });
       if (words.length < 2) return;

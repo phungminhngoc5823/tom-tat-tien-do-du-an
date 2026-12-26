@@ -1,1 +1,62 @@
-# Quy ước tương tự vn-compounds.txt cho bản EN (áp cho thuộc tính data-en). Điền khi có copy EN (bước L8).
+# Cụm từ tiếng Anh không được tách khi xuống dòng (áp cho data-en và data-en-*), cùng quy ước với vn-compounds.txt.
+# build.py nối các chữ trong cụm bằng U+00A0. Quy tắc số + chữ liền sau và "·" tự động như bản Việt.
+# Mỗi dòng một cụm, phân biệt hoa thường. Soạn theo phase-04-copy-en.md (26/12).
+# Tên riêng, sản phẩm
+Phùng Minh Ngọc
+Minh Ngọc
+Vincom Retail
+Vincom Center
+MyVincom App
+Zalo OA
+Xanh SM
+Dream Christmas
+Green Leadership
+AI Readiness Snapshot
+ICP Scoring Simulator
+ICP Scoring
+AI Readiness
+1AI Chatbot
+VNU Hanoi
+Almond Việt Nam
+Google Sheets
+Google Analytics
+Facebook Ads
+MOS Excel
+TOEIC 905
+Times City
+# Nhãn nghề nghiệp, thuật ngữ
+Product Marketing Executive
+Product Marketing
+Marketing Ops
+B2B SaaS
+Brand & CX
+Research & Strategy
+Growth & Analytics
+Social & Ads
+AI & No-code
+Digital Employee
+landing pages
+landing page
+master layouts
+master layout
+lead magnet
+lead gen
+L1 leads
+ABM email
+Labour Code
+key message
+pain points
+claim control
+# Nút, nhãn ngắn
+View projects
+View details
+View samples
+Open demo
+Try it
+Email me
+All projects
+Next project
+Back to home
+Coming soon
+In progress
+new opportunities
