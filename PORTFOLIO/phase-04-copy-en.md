@@ -1,6 +1,6 @@
 # Portfolio Website — PHASE 04: COPY BẢN EN (trang chủ + 4 trang case)
 
-**Ngày:** 26/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** **Ngọc duyệt nháp 26/12** ("Duyệt nháp EN"), **đã gắn vào trang** (L8, 26/12). Thay thế v0.1 nháp.
+**Ngày:** 26/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** **Ngọc duyệt nháp 26/12** ("Duyệt nháp EN"), **đã gắn vào trang** (L8, 26/12), **Ngọc duyệt bản EN trên trang 26/12**. Thay thế v0.1 nháp.
 **Gắn vào trang:** từ điển `src/en-dict.tsv` (VI ⇥ EN, soạn từ file này) + `python3 -I tools/i18n_en.py --write` ghi `data-en` / `data-en-{alt,aria-label,title}` vào `src/sections/*.html`. Sửa chữ EN: sửa ở đây, sửa dòng tương ứng trong `en-dict.tsv`, chạy lại công cụ rồi build.
 **Nguồn:** `phase-04-copy-vi.md` v4.1 (cùng thứ tự, cùng mã S/K). Bản EN bám sát nghĩa bản Việt: không thêm claim, không thêm số, không đổi cấu trúc.
 **Sau khi duyệt:** đổ vào `data-en` của từng section (bước L8 trong `prompts-claude-code.md`), rồi kiểm tra xuống dòng ở 6 cỡ với `?lang=en`.
