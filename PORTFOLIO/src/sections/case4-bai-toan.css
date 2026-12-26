@@ -1,0 +1,48 @@
+/* Case 4 · Bài toán & vai trò (từ wireframe) */
+[data-section="case4-bai-toan"] :where(p, h2, ol, ul, li) { margin: 0; }
+[data-section="case4-bai-toan"] :where(ol, ul) { list-style: none; padding: 0; }
+[data-section="case4-bai-toan"] { position: relative; padding-block: var(--section-y); }
+[data-section="case4-bai-toan"] img { display: block; max-width: 100%; height: auto; }
+[data-section="case4-bai-toan"] .s-case4-h2 { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-h2); line-height: var(--lh-head); letter-spacing: -.01em; color: var(--c-ink-900); }
+[data-section="case4-bai-toan"] .s-case4-k { font-size: var(--fs-label); font-weight: 600; letter-spacing: var(--track-eyebrow); text-transform: uppercase; color: var(--c-ink-600); }
+[data-section="case4-bai-toan"] .s-case4-ic { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--c-surface); box-shadow: inset 0 0 0 1px var(--c-line); color: var(--c-ink-800); }
+[data-section="case4-bai-toan"] .s-case4-ic .icon { width: 16px; height: 16px; stroke-width: 1.75; }
+[data-section="case4-bai-toan"] .s-case4-lead { margin-top: var(--sp-5) !important; font-size: var(--fs-lead); line-height: 1.6; color: var(--c-ink-800); text-wrap: pretty; }
+[data-section="case4-bai-toan"] .s-case4-co { display: flex; align-items: center; gap: var(--sp-3); margin-top: var(--sp-6) !important; font-size: var(--fs-small); color: var(--c-ink-800); }
+[data-section="case4-bai-toan"] .s-case4-co b { color: var(--c-ink-900); font-weight: 600; }
+[data-section="case4-bai-toan"] .s-case4-cp__g { display: inline-block; margin-top: var(--sp-2); padding: 3px 10px; border-radius: var(--r-pill); background: var(--n50, var(--c-alt)); box-shadow: inset 0 0 0 1px var(--nl, var(--c-line)); font-size: var(--fs-label); font-weight: 600; color: var(--nt, var(--c-ink-800)); }
+[data-section="case4-bai-toan"].s-case4-k2 { background: var(--c-bg); }
+[data-section="case4-bai-toan"] .s-case4-k2a { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: var(--sp-16); align-items: center; }
+[data-section="case4-bai-toan"] .s-case4-k2a__cps .s-case4-k { margin-bottom: var(--sp-4); }
+[data-section="case4-bai-toan"] .s-case4-cps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-4); }
+[data-section="case4-bai-toan"] .s-case4-cp { position: relative; display: flex; flex-direction: column; padding: var(--sp-3) var(--sp-3) var(--sp-5); border-radius: var(--r-lg); background: linear-gradient(165deg, var(--n50), #fff 70%); box-shadow: inset 0 0 0 1px var(--nl); }
+[data-section="case4-bai-toan"] .s-case4-cp__cv { display: grid; place-items: center; aspect-ratio: 4 / 5; border-radius: var(--r-md); background: #fff; overflow: hidden; padding: var(--sp-3); }
+[data-section="case4-bai-toan"] .s-case4-cp__cv img { width: auto; max-height: 100%; object-fit: contain; filter: drop-shadow(0 10px 18px rgba(18,21,43,.14)); }
+[data-section="case4-bai-toan"] .s-case4-cp__no { margin-top: var(--sp-4); font-family: var(--font-head); font-size: 1.25rem; line-height: 1; color: transparent; -webkit-text-stroke: 1px var(--n); }
+[data-section="case4-bai-toan"] .s-case4-cp__t { margin-top: var(--sp-2) !important; font-family: var(--font-head); font-size: 1.0625rem; line-height: 1.35; color: var(--c-ink-900); text-wrap: pretty; }
+[data-section="case4-bai-toan"] .s-case4-cp__g { align-self: flex-start; }
+[data-section="case4-bai-toan"] .is-fx .s-case4-cp { opacity: 0; transform: translateY(18px); }
+[data-section="case4-bai-toan"] [data-anim] .s-case4-cp { opacity: 1; transform: none; transition: opacity .55s var(--ease), transform .55s var(--ease); transition-delay: calc(var(--i) * 110ms); }
+@media (prefers-reduced-motion: reduce) {
+  [data-section="case4-bai-toan"] * { transition: none !important; }
+}
+@media (max-width: 1023px) {
+  [data-section="case4-bai-toan"] .s-case4-k2a { grid-template-columns: minmax(0, 1fr); gap: var(--sp-10); }
+}
+@media (max-width: 767px) {
+  [data-section="case4-bai-toan"] .s-case4-cps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-2); }
+  [data-section="case4-bai-toan"] .s-case4-cp { padding: var(--sp-2) var(--sp-2) var(--sp-3); }
+  [data-section="case4-bai-toan"] .s-case4-cp__t { font-size: .875rem; }
+  [data-section="case4-bai-toan"] .s-case4-cp__g { font-size: 11px; padding: 2px 7px; }
+}
+/* Ngắt dòng gọn (26/12) */
+[data-section="case4-bai-toan"] :where(.s-case4-cp__t, .s-case4-cp__g) { text-wrap: balance; }
+/* Điện thoại: 3 thẻ chiến dịch thành 3 hàng, bìa bên trái (26/12) */
+@media (max-width: 767px) {
+  [data-section="case4-bai-toan"] .s-case4-cps { grid-template-columns: minmax(0, 1fr); gap: var(--sp-3); }
+  [data-section="case4-bai-toan"] .s-case4-cp { display: grid; grid-template-columns: 84px minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: var(--sp-4); padding: var(--sp-3); align-items: start; }
+  [data-section="case4-bai-toan"] .s-case4-cp__cv { grid-row: 1 / 4; padding: var(--sp-2); }
+  [data-section="case4-bai-toan"] .s-case4-cp__no { margin-top: var(--sp-1); }
+  [data-section="case4-bai-toan"] .s-case4-cp__t { font-size: 1rem; }
+  [data-section="case4-bai-toan"] .s-case4-cp__g { justify-self: start; font-size: var(--fs-label); padding: 3px 10px; }
+}

@@ -1848,3 +1848,9 @@ Wireframe dựng bằng `gen/wf4.py` (scratchpad), ra `wireframe/case-4-a.html` 
 4. Chữ giao diện mới: nút "Xem mẫu ↓"; nhãn ảnh K1 A "Facebook Ads · Luật Lao động", "Landing page · Xây dựng", "Email ABM · Sản xuất"; nhãn đếm tab K4 "5 creative · 3 trang · 4 banner · 1 bài viết" (lấy từ ngoặc trong copy). Đồng ý không?
 5. Tag "Content" không thuộc nhóm N nào: để tag trung tính như "AI" ở case 3.
 6. Thẻ chiến dịch 3 (Luật Lao động) copy không ghi ngành trong ngoặc → wireframe không gắn nhãn ngành.
+
+**18b. Chọn + S-b (26/12):** Ngọc **chọn tất cả A**. Đã dựng 6 section `case4-{mo-dau,bai-toan,tiep-can,dau-ra,ket-qua,dieu-huong}` (tạo một lần bằng `gen/c4build.py` từ wireframe A; từ nay sửa tay trong `src`), thay 6 section `case2-*` của trang `/case/lead-gen-b2b-da-kenh` trong `sections.json` (tiêu đề + mô tả trang theo H1/Sub v4.1). File `case2-*` cũ chưa xoá, không còn trang nào dùng.
+- **JS:** K2, K3 hiệu ứng một lần; nút "Xem mẫu ↓" ở K3 phát sự kiện `case4:sample {k}`, K4 tự mở đúng tab rồi cuộn tới (giữ quy tắc JS chỉ chạy trong section của mình, như case 3).
+- **Sửa so với wireframe:** điện thoại · K2 thẻ chiến dịch thành 3 hàng (bìa trái, chữ phải); K3 mỗi thẻ gọn hơn (Vai trò và Tôi làm chia 2 cột, hàng CRM bỏ ô Thông điệp "—"); chữ trong bảng cân dòng (`text-wrap: balance`); thêm cụm "theo nguồn" vào `vn-compounds.txt`.
+- **Q-4 tạm theo khuyến nghị:** hàng CRM không có nút; nhãn đếm K4 "3 trang" giữ theo copy, ô landing page Luật Lao động vẫn chờ ảnh; chữ giao diện mới như mục 18.
+- **Kiểm tra:** QA case 4 6 cỡ × VI/EN 0 lỗi; breaks 0 trên cả 5 trang; 1440 / 390 / giảm chuyển động: không tràn, 0 lỗi console, hiệu ứng chạy xong không còn phần tử mờ, 4 nút "Xem mẫu ↓" mở đúng tab; bản xuất một file có đủ 5 trang.

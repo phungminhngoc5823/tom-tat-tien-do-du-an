@@ -187,42 +187,40 @@
     "case-lead-gen-b2b-da-kenh": {
       "out": "dist/case/lead-gen-b2b-da-kenh/index.html",
       "home": "../../index.html",
-      "title_vi": "Content funnel cho chuỗi ebook B2B, từ quảng cáo đến CRM · Phùng Minh Ngọc",
+      "title_vi": "Content đa kênh cho chiến dịch lead gen B2B, từ quảng cáo đến CRM · Phùng Minh Ngọc",
       "title_en": "",
-      "desc_vi": "Mỗi tháng một ebook về bài toán quản trị theo ngành; content cho Ads, landing page, email ABM và sàng lọc lead trên CRM.",
+      "desc_vi": "3 chiến dịch theo ngành, mỗi chiến dịch một lead magnet; một thông điệp chuyển thể qua Social & Ads, landing page, email ABM và SEO.",
       "desc_en": "",
       "header": "header",
       "footer": "footer",
       "sections": [
         {
-          "id": "case2-mo-dau",
+          "id": "case4-mo-dau",
           "label": "Mở đầu",
           "status": "built"
         },
         {
-          "id": "case2-bai-toan",
+          "id": "case4-bai-toan",
           "label": "Bài toán & vai trò",
-          "status": "built",
-          "bg": "alt"
-        },
-        {
-          "id": "case2-cach-lam",
-          "label": "Cách làm",
           "status": "built"
         },
         {
-          "id": "case2-dau-ra",
-          "label": "Sản phẩm đầu ra",
-          "status": "built",
-          "bg": "alt"
-        },
-        {
-          "id": "case2-bai-hoc",
-          "label": "Bài học",
+          "id": "case4-tiep-can",
+          "label": "Cách tiếp cận",
           "status": "built"
         },
         {
-          "id": "case2-dieu-huong",
+          "id": "case4-dau-ra",
+          "label": "Đầu ra",
+          "status": "built"
+        },
+        {
+          "id": "case4-ket-qua",
+          "label": "Kết quả & bài học",
+          "status": "built"
+        },
+        {
+          "id": "case4-dieu-huong",
           "label": "Điều hướng",
           "status": "built"
         }
