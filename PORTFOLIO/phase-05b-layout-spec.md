@@ -1765,3 +1765,9 @@ Không lặp hiệu ứng giữa 2 khối liền nhau.
 2. ICP dùng trọng số mẫu. Có được dùng số thật không (file ghi Internal)? Em khuyến nghị giữ số mẫu.
 3. Khảo sát giữ đủ 18 câu như bản thật (đã chọn sẵn đáp án). Giữ đủ hay rút gọn?
 4. Chatbot: nếu chị muốn khung chat giống hơn khi đang trả lời, gửi em 1–2 ảnh chụp đoạn hội thoại (không có tên/SĐT), hoặc cho phép host `home.1office.vn`.
+
+**Cập nhật 26/12:**
+- **Q-3c1 đóng:** Ngọc chọn **giữ màu cam + logo 1Office** bên trong cửa sổ demo (khung ngoài vẫn theo token portfolio).
+- Ngọc gửi file test nhúng widget `demo.1office.vn/embed/…/widget.js`. Đã tạo môi trường riêng `tom-tat-tien-do-du-an` (mở thêm `demo.1office.vn`, `home.1office.vn`). Kết quả: `demo.1office.vn` trả **404** cho đường dẫn widget (mã nhúng có thể chưa bật hoặc đã tắt). Widget trên 1office.vn mở được màn chào thật; câu trả lời cần thêm `115-ws.1office.vn` (kết nối chat trực tiếp) → **chưa mở**, vì sẽ gửi tin nhắn thật vào chatbot đang chạy (Q-3c5).
+- Chỉnh khung chat theo màn chào thật: nội dung dồn xuống đáy, chữ 15px, mỗi gạch đầu dòng một dòng, nút chủ đề thấp hơn, màu icon theo bản đang chạy (lịch xanh lá, biểu đồ đỏ, $ xanh ngọc, sơ đồ xanh dương), icon phóng to hướng ↖.
+- **Q-3c5 (mới):** Có cho em mở `115-ws.1office.vn` và gửi 2–3 tin thử (ví dụ bấm "Bảng giá", "HDSD phần mềm") vào 1AI thật để chụp màn trả lời không? Hoặc chị kiểm tra lại mã nhúng demo (đang 404) / gửi ảnh chụp đoạn hội thoại.

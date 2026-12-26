@@ -451,3 +451,4 @@ PORTFOLIO/
 - 25/12 · Case 3 AI · S-a: 2 phương án mỗi khối K1–K5 + K6 chung (mục 16). Ảnh AI/ICP ở src/img/ai (chưa lên repo).
 - 25/12 · Case 3 · S-c v2: chốt A·B·A·Lab·A; K4 = Marketing Lab cũ (3 module) nhúng srcdoc, đổi màu theo token; K1 dùng ảnh thật 1AI (mục 16b).
 - 25/12 · Case 3 · K4 dựng lại theo giao diện thật (khảo sát + báo cáo AI Readiness, form ICP live scoring, widget 1AI), mục 16c; chờ Q-3c.
+- 26/12 · Case 3 · giữ màu 1Office trong demo (Q-3c1 đóng); khung chat 1AI chỉnh theo widget thật; môi trường riêng tom-tat-tien-do-du-an (+demo/home.1office.vn); demo embed 404.
