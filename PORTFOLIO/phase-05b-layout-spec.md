@@ -1819,3 +1819,5 @@ Ngọc: "Dựng luôn bản interactive luôn đi" → dựng trang thật theo 
 - **Tắt panel** khi mở bằng `file://` và trong bản xuất một file (trang nằm trong khung) → link đi trang như cũ; bộ chuyển trang của bản xuất không đổi.
 - **Kiểm tra (qua máy chủ cục bộ):** 1440 / 375 / giảm chuyển động: mở từ thẻ S3 → URL `case/{slug}/`, header case ẩn, tiêu đề + màu thẻ đúng → "Dự án tiếp" đổi case trong panel → Back về case trước → "← Tất cả dự án" đóng, URL về trang chủ, vị trí cuộn giữ nguyên, focus về link → mở từ bảng S5 → Esc đóng; 0 lỗi console. Mở thẳng `case/ai-sales-marketing/` = trang riêng. QA trang chủ 6 cỡ × VI/EN 0 lỗi (sửa 1 lỗi: chữ lớp chờ để độ mờ 0,9), breaks 0; bản xuất một file vẫn chuyển trang đúng.
 - **Lưu ý triển khai:** link case trong các trang đang là đường dẫn tuyệt đối `/case/...` → site cần đặt `dist/` ở gốc tên miền (như hiện tại).
+
+**17c. Duyệt (26/12):** Ngọc **duyệt panel D** như đang dựng (giữ nút "Mở trang riêng ↗", nhãn "Đóng", footer trong panel; Q-P1–Q-P3 đóng theo bản dựng).
