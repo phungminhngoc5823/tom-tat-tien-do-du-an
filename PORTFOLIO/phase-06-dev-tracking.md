@@ -454,3 +454,4 @@ PORTFOLIO/
 - 26/12 · Case 3 · giữ màu 1Office trong demo (Q-3c1 đóng); khung chat 1AI chỉnh theo widget thật; môi trường riêng tom-tat-tien-do-du-an (+demo/home.1office.vn); demo embed 404.
 - 26/12 · Case 3 · **S-b đã dựng** `/case/ai-sales-marketing` 6 section (`src/sections/case3-*`), demo K4 tương tác (nguồn `src/demo/case3-lab/`, `tools/build_case3_demo.py`); QA 0, breaks 0 cả 5 trang; export 20261226.
 - 26/12 · Case 3 · K3 thay khung giữ chỗ bằng ảnh chụp thật từ demo (3 tab), bấm ảnh mở demo; QA 0, breaks 0.
+- 26/12 · Case 3 · **Ngọc duyệt trang case 3**.
