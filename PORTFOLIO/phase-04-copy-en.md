@@ -59,7 +59,7 @@
 - **Results:** 8 pages live · 10 pages in ~5 weeks · 4 shared master layouts
 - **Highlight:** Benchmarked 44 competitor landing pages before locking the framework for each category.
 
-### 2 · Vincom Retail communications
+### 2 · Communications for Vincom Retail
 - **Tag:** Brand & CX · Marketing Ops · B2C · 2025
 - **Problem:** A nationwide mall chain needs seasonal and campaign communications that stay consistent across the chain's channels and each mall's own fanpage.
 - **Role:** Owned media, brand proposals & decks, campaigns, social automation.
@@ -217,7 +217,7 @@ Phùng Minh Ngọc · phungminhngoc5823@gmail.com · © 2026
   - **Claim control is part of positioning.** In B2B SaaS, one figure without a clear source can weaken trust in the whole page.
 
 ### K6 · Điều hướng
-Next project: Vincom Retail communications → · All projects · ← Back to home · Email me
+Next project: Communications for Vincom Retail → · All projects · ← Back to home · Email me
 
 ---
 
@@ -371,7 +371,7 @@ Next project: 1Office landing page system → · All projects · ← Back to hom
 ## CÂU HỎI CHO NGỌC (Q-EN)
 > **26/12:** Ngọc duyệt cả nháp, không trả lời riêng từng câu → áp phương án trong nháp: Q-EN1 giữ 4 tên case · Q-EN2 VNU Hanoi / Brand Management · Q-EN3 How I work / Skills · Q-EN4 chữ trong ảnh + demo case 3 giữ tiếng Việt (alt ảnh có bản EN) · Q-EN5 **đã sửa bản Việt về đúng copy** (S4: 2 chỗ "ebook" → "chiến dịch"; S5 N3: bỏ "Phân tích hiệu quả video", thêm "Content 6 kênh cho lead gen" lên đầu, theo QC v4 H19/H20/H23) · Q-EN6 dùng chữ giao diện như nháp. Q-EN2 vẫn cần Ngọc xác nhận tên trên bằng.
 
-1. **Tên 4 case bằng tiếng Anh:** "1Office landing page system" · "Vincom Retail communications" · "AI for Sales & Marketing" · "Multi-channel B2B lead gen". Giữ hay đổi?
+1. **Tên 4 case bằng tiếng Anh:** "1Office landing page system" · "Vincom Retail communications" · "AI for Sales & Marketing" · "Multi-channel B2B lead gen". Giữ hay đổi? **→ 26/12: Ngọc đổi tên case Vincom thành "Communications for Vincom Retail"** (bản cũ hay rơi chữ "communications" xuống dòng cuối).
 2. **ĐHQGHN → "VNU Hanoi"** và "Quản trị Thương hiệu" → "Brand Management": đúng tên trên bằng của Ngọc chưa?
 3. **Menu:** "How I work" (Cách làm) và "Skills" (Năng lực): đồng ý không, hay muốn "Process" / "Capabilities"?
 4. **Chữ trong ảnh và 3 demo case 3** giữ tiếng Việt (giao diện sản phẩm thật). Đồng ý không?

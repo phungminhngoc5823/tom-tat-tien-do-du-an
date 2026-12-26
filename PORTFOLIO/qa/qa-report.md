@@ -1,5 +1,5 @@
 # QA report · dist/case/lead-gen-b2b-da-kenh/index.html
-**Chạy:** 26/12/2026 09:43 · cỡ 1440,1280,1024,768,375,320 · ngôn ngữ vi,en
+**Chạy:** 26/12/2026 10:19 · cỡ 1440,1280,1024,768,375,320 · ngôn ngữ vi,en
 
 | Ngôn ngữ | Cỡ | Tràn ngang | Anchor hỏng | Ảnh thiếu alt | id trùng | H1 | Nhảy cấp heading | Tương phản thấp | Vùng chạm < 24px |
 |---|---|---|---|---|---|---|---|---|---|
