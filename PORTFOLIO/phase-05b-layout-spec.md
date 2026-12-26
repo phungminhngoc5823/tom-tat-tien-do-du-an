@@ -1821,3 +1821,30 @@ Ngọc: "Dựng luôn bản interactive luôn đi" → dựng trang thật theo 
 - **Lưu ý triển khai:** link case trong các trang đang là đường dẫn tuyệt đối `/case/...` → site cần đặt `dist/` ở gốc tên miền (như hiện tại).
 
 **17c. Duyệt (26/12):** Ngọc **duyệt panel D** như đang dựng (giữ nút "Mở trang riêng ↗", nhãn "Đóng", footer trong panel; Q-P1–Q-P3 đóng theo bản dựng).
+
+## 18. Case 4 · Lead gen B2B đa kênh · S-a (26/12)
+
+Wireframe dựng bằng `gen/wf4.py` (scratchpad), ra `wireframe/case-4-a.html` (tất cả A, **khuyến nghị**) và `wireframe/case-4-b.html` (tất cả B). Chữ theo copy v4.1 CASE 4, không sửa chữ. Ảnh lấy từ `src/img/case2/`; thêm 3 ảnh bìa cắt từ ảnh thật đã có: `cv-xd.webp` (từ landing page Xây dựng), `cv-sx.webp` (từ landing page Sản xuất), `cv-lld.webp` (từ quảng cáo Facebook Luật Lao động).
+
+Đối chiếu bản đang chạy (dựng 24/12, khung cũ) với copy v4.1: K1 đổi chữ + bỏ câu "Lead không chỉ…" (chuyển vào K2); K2 bỏ khối "Phụ trách" (chuyển thành cột "Tôi làm" ở K3) và bìa giữ chỗ; **K3 thay hẳn "Cách làm 5 bước" bằng ma trận 5 kênh + "Chọn chủ đề"**; K4 đổi thứ tự tab; K5 thêm dòng Kết quả, bài học đổi chữ; K6 giữ (Dự án tiếp = Hệ thống landing page 1Office, 04 "Đang xem").
+
+| Khối | A (khuyến nghị) | B | Điểm màu |
+|---|---|---|---|
+| K1 Mở đầu | Khung K1 chung của case 1, Vincom, case 3: H1 giữa, 3 khung ảnh thật (quảng cáo Facebook Luật Lao động · landing page Xây dựng · email ABM Sản xuất, mỗi khung một chiến dịch), hàng thông số 5 ô, 3 ô số. Nhãn "Chiến dịch đã kết thúc" thành viên thuốc cạnh tag. Ref R1 + R3. | Giữ bố cục đã duyệt 24/12 (chữ trái, landing page + quảng cáo chồng nhau bên phải, dải 3 số), chỉ thay chữ. Ref R1 + R12. | A: 3 ô số tô 3 sắc n3 · n2 · n5 |
+| K2 Bài toán & vai trò | Đoạn bài toán bên trái; bên phải 3 thẻ chiến dịch có **bìa ebook thật**, số 01–03 viền chữ, nhãn ngành. Ref R1 biên tập + R14 cọc ảnh. Mượn: cách đặt ảnh thành cọc. Bỏ: ảnh lệch ngẫu nhiên. | **Đổi hình thức (P-1):** 3 bìa xếp quạt thành một hình bên trái; bên phải đoạn bài toán + danh sách 3 chiến dịch kẻ mảnh. Ref R14 + R13. | Bìa thật trên nền tint theo ngành |
+| K3 Cách tiếp cận | **Ma trận kẻ mảnh** 5 hàng × 4 cột (Kênh · Vai trò · Thông điệp · Tôi làm), cột Kênh có ảnh mẫu nhỏ, cột Thông điệp có vạch màu theo kênh; nút "Xem mẫu ↓" mở đúng tab K4. "Chọn chủ đề" là ô ghi chú dưới bảng. Điện thoại: mỗi hàng thành một thẻ có nhãn trường. Ref R4 Attio hairline + R13. Mượn: lưới kẻ mảnh. Bỏ: nền tối. | **Đổi hình thức (P-1):** 5 thẻ kênh nối bằng một đường thông điệp (5 chấm trên một vạch màu chữ ký), ảnh mẫu trên đầu thẻ, "Chọn chủ đề" đặt trước. Ref R3 bento + R9 node + R12. | Màu kênh dùng chung với tab K4 (Quảng cáo n2 · Landing page n1 · Email n4 · SEO n5 · CRM n3) |
+| K4 Đầu ra | Giữ khung tab đã duyệt 24/12. Đổi thứ tự tab theo copy: Quảng cáo · Landing page · Email ABM · SEO; tiêu đề "Đầu ra"; nhãn đếm "5 creative · 3 trang · 4 banner · 1 bài viết". | (một phương án) | |
+| K5 Kết quả & bài học | Khung chung Vincom + case 3: bài học trái (số viền chữ), kết quả bên lề. Ref R1. | Giữ thẻ giấy bài học đã duyệt 24/12, thêm dải Kết quả phía trên. Ref R15. | |
+| K6 Điều hướng | Khung chung (đang đúng nội dung). | | |
+
+**Hiệu ứng (một lần, có bản tĩnh khi giảm chuyển động; không lặp giữa 2 khối liền nhau):** K2 A thẻ hiện lần lượt / K2 B bìa xoè quạt · K3 A đường kẻ vẽ từ trái sang + chữ hiện theo hàng / K3 B vạch thông điệp vẽ ra + thẻ hiện lần lượt · K4 giữ hiệu ứng cũ (ô ảnh hiện dần) · K5 không thêm.
+
+**Kiểm tra wireframe:** 1440 và 390, cả A và B: không tràn ngang, 0 lỗi console; 4 nút "Xem mẫu ↓" mở đúng tab K4.
+
+**Q-4 (chờ Ngọc):**
+1. K3 copy ghi "mỗi hàng bấm vào hiện mẫu thật ở K4", nhưng hàng CRM không có tab ở K4 (và dữ liệu lead phải che theo D12). Wireframe để hàng CRM không có nút. Đồng ý không?
+2. K4 copy ghi "Landing page (3 trang)", nhưng hiện chỉ có ảnh 2 landing page (Xây dựng, Sản xuất); landing page Luật Lao động chưa có ảnh. Ngọc gửi ảnh, hay đổi nhãn đếm?
+3. K4 copy ghi "mẫu chuỗi email", hiện chỉ có 4 banner. Ngọc có ảnh chuỗi email (đã che tên, email người nhận) không?
+4. Chữ giao diện mới: nút "Xem mẫu ↓"; nhãn ảnh K1 A "Facebook Ads · Luật Lao động", "Landing page · Xây dựng", "Email ABM · Sản xuất"; nhãn đếm tab K4 "5 creative · 3 trang · 4 banner · 1 bài viết" (lấy từ ngoặc trong copy). Đồng ý không?
+5. Tag "Content" không thuộc nhóm N nào: để tag trung tính như "AI" ở case 3.
+6. Thẻ chiến dịch 3 (Luật Lao động) copy không ghi ngành trong ngoặc → wireframe không gắn nhãn ngành.

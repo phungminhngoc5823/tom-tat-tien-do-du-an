@@ -458,3 +458,4 @@ PORTFOLIO/
 - 26/12 · Bước 3 panel · S-a 3 phương án A ngăn kéo phải ★ / B tấm trượt lên / C mở rộng từ thẻ (`wireframe/panel-*.html`, `phase-05b` mục 17), chờ Ngọc chọn.
 - 26/12 · Bước 3 panel · Ngọc chọn D (thẻ nở thành tấm); **đã dựng** section `case-panel` trên trang chủ; QA 0, breaks 0; export OK.
 - 26/12 · Bước 3 panel · **Ngọc duyệt panel D**.
+- 26/12 · Case 4 · S-a: wireframe A/B (`wireframe/case-4-{a,b}.html`), khuyến nghị tất cả A; Q-4 1–6 (mục 18).
