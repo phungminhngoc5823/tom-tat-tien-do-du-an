@@ -1811,3 +1811,11 @@ Ngọc: "Dựng luôn bản interactive luôn đi" → dựng trang thật theo 
 **Thử:** `wireframe/panel-{a,b,c}.html` (cần mở qua máy chủ, không mở file trực tiếp). Đã kiểm 3 PA ở 1440: mở → URL đổi → dự án tiếp trong panel → Back về case trước → Esc đóng, URL về trang chủ, vị trí cuộn và focus đúng; 0 lỗi console.
 **S-b dự kiến:** thêm section `case-panel` (html/css/js) vào trang chủ, không đổi file global, không đổi trang case.
 **Q-P1** chữ giao diện mới ngoài copy: nút "Mở trang riêng ↗" và nhãn "Đóng" (đọc màn hình) · **Q-P2** áp panel cho mọi link case ở trang chủ (thẻ S3 + tiêu đề cột/việc tiêu biểu S5) hay chỉ "Xem chi tiết" ở S3 · **Q-P3** giữ footer trang case trong panel?
+
+**17b. Chốt + S-b (26/12):** Ngọc xem video A/B/C, phân vân B và C → thêm **D "thẻ nở thành tấm" (B + C)**: thẻ vừa bấm nở ra (C) rồi dừng thành tấm cách mép trên 36px, bo góc trên, có tay nắm, vẫn thấy trang chủ phía sau (B). **Ngọc chọn D.**
+- **Đã dựng:** section `case-panel` (`src/sections/case-panel.html|css|js`) thêm vào cuối trang chủ trong `sections.json`; không đổi file global, không đổi trang case. JS dời khối panel ra cuối `<body>` để đặt `inert` cho phần còn lại.
+- **Ngoại lệ quy tắc dev 3:** JS panel lắng nghe link `/case/` trên cả trang chủ (thẻ S3 + bảng S5), không chỉ trong `[data-section="case-panel"]` (Q-P2 theo khuyến nghị: mọi link case ở trang chủ).
+- **Chữ giao diện mới (Q-P1, chờ Ngọc):** "Mở trang riêng ↗" (mở tab mới), nhãn đọc màn hình "Đóng", tiêu đề iframe "Chi tiết dự án". Footer trang case vẫn giữ trong panel (Q-P3).
+- **Tắt panel** khi mở bằng `file://` và trong bản xuất một file (trang nằm trong khung) → link đi trang như cũ; bộ chuyển trang của bản xuất không đổi.
+- **Kiểm tra (qua máy chủ cục bộ):** 1440 / 375 / giảm chuyển động: mở từ thẻ S3 → URL `case/{slug}/`, header case ẩn, tiêu đề + màu thẻ đúng → "Dự án tiếp" đổi case trong panel → Back về case trước → "← Tất cả dự án" đóng, URL về trang chủ, vị trí cuộn giữ nguyên, focus về link → mở từ bảng S5 → Esc đóng; 0 lỗi console. Mở thẳng `case/ai-sales-marketing/` = trang riêng. QA trang chủ 6 cỡ × VI/EN 0 lỗi (sửa 1 lỗi: chữ lớp chờ để độ mờ 0,9), breaks 0; bản xuất một file vẫn chuyển trang đúng.
+- **Lưu ý triển khai:** link case trong các trang đang là đường dẫn tuyệt đối `/case/...` → site cần đặt `dist/` ở gốc tên miền (như hiện tại).

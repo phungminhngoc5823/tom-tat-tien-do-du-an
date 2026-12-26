@@ -1,0 +1,16 @@
+<!-- Bước 3 · Panel case trên trang chủ (D "thẻ nở thành tấm", duyệt 26/12, phase-05b mục 17b).
+     JS dời khối này ra cuối <body> để phần còn lại của trang có thể đặt inert khi panel mở. -->
+<div class="s-case-panel" data-section="case-panel" hidden>
+  <div class="s-case-panel__scrim" data-close></div>
+  <div class="s-case-panel__sheet" role="dialog" aria-modal="true" aria-labelledby="s-case-panel-t">
+    <div class="s-case-panel__bar">
+      <p class="s-case-panel__t" id="s-case-panel-t"></p>
+      <a class="s-case-panel__open" href="#" target="_blank" rel="noopener"><span data-vi="Mở trang riêng" data-en="">Mở trang riêng</span> <span aria-hidden="true">↗</span></a>
+      <button type="button" class="s-case-panel__x" data-close aria-label="Đóng"><span aria-hidden="true">×</span></button>
+    </div>
+    <div class="s-case-panel__body">
+      <div class="s-case-panel__ld" aria-hidden="true"><p></p><i></i></div>
+      <iframe class="s-case-panel__f" title="Chi tiết dự án"></iframe>
+    </div>
+  </div>
+</div>

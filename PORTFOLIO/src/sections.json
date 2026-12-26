@@ -41,6 +41,11 @@
           "id": "lien-he",
           "label": "S8 · Liên hệ",
           "status": "built"
+        },
+        {
+          "id": "case-panel",
+          "label": "Panel case (Bước 3)",
+          "status": "built"
         }
       ]
     },
