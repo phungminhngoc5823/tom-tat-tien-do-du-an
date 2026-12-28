@@ -21,5 +21,4 @@ node_modules/
 .env.*
 .DS_Store
 # 25/12: Ngọc duyệt đưa lên repo cả ảnh Zalo OA và slide đối chiếu Dream Christmas (đều đã che)
-# Ảnh case 3 (AI Readiness, ICP, dữ liệu giả định): chờ Ngọc duyệt đưa lên repo (25/12)
-PORTFOLIO/src/img/ai/
+# 28/12: Ngọc duyệt đưa ảnh case 3 (AI Readiness, ICP, dữ liệu giả định) lên repo
