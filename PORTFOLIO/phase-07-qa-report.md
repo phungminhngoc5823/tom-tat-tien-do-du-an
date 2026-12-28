@@ -38,10 +38,11 @@ Tiêu chí L9 ghi "vai trò, một con số, một nút", nhưng **tiêu chí "m
 | Cỡ màn (CSS px) | Vai trò | Nút "Xem dự án" / "View projects" |
 |---|---|---|
 | 412 × 915 · 390 × 844 · 375 × 667 · 360 × 800 | ✅ | ✅ đáy nút ở 641–652px |
-| 360 × 640 | ✅ | ❌ hụt 1px (VI) / 27px (EN) |
-| 320 × 568 | ✅ | ❌ hụt 118px |
+| 360 × 640 | ✅ | ~~❌ hụt 1px (VI) / 27px (EN)~~ → ✅ sau N-5 (đáy 527 / 551px) |
+| 320 × 568 | ✅ | ~~❌ hụt 118px~~ → ✅ sau N-5 (đáy 567px) |
+| 375 × 553 (iPhone SE, Safari hiện thanh địa chỉ) | ✅ | ✅ sau N-5 (đáy 530px; trước đó hụt 73px) |
 
-Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110px. Vì vậy một số iPhone đời SE (375 × 667) khi mở bằng Safari có thể không thấy nút → xem N-5.
+Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110px; trước N-5, iPhone SE (375 × 667) mở bằng Safari không thấy nút. **Đã sửa 28/12 (N-5).**
 
 ## 3. Đối chiếu chữ với `phase-04-copy-vi.md`
 
@@ -81,7 +82,7 @@ Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110
 | N-2 | Case 3 · K5 | Bài học vẫn mang cờ [XÁC NHẬN] trong copy | Ngọc xác nhận 3 câu bài học |
 | N-3 | S7 Về tôi | Ảnh đang trùng ảnh Hero | Ngọc gửi ảnh S7 |
 | N-4 | S7 (EN) | Q-EN2: "VNU Hanoi" / "Brand Management" | Ngọc xác nhận tên trên bằng |
-| N-5 | S1 Hero · điện thoại màn thấp | Nút "Xem dự án" nằm dưới màn đầu ở 360 × 640 và 320 × 568, và có thể ở iPhone SE khi Safari hiện thanh địa chỉ | Thu khoảng cách dọc của Hero khi màn thấp hơn khoảng 700px (chỉ sửa `hero.css`, không đổi token). Cần Ngọc duyệt vì Hero đã chốt |
+| N-5 ✅ | S1 Hero · điện thoại màn thấp | Nút "Xem dự án" nằm dưới màn đầu ở 360 × 640 và 320 × 568, và có thể ở iPhone SE khi Safari hiện thanh địa chỉ | **Đã sửa 28/12** (Ngọc duyệt): `hero.css` thêm `@media (max-width: 767px) and (max-height: 740px)` thu khoảng cách dọc + giãn dòng đoạn giới thiệu 1,65 → 1,5; không đổi chữ, cỡ chữ, màu, token. Đáy nút: 567px ở 320 × 568, 551px ở 360 × 640 (EN), 530px ở 375 × 553 và 375 × 667. Màn cao hơn 740px không đổi. QA trang chủ 0 lỗi, ngắt dòng 0 |
 | N-6 | Cả site · khi đưa lên mạng | Link giữa các trang viết dạng `/case/…`, chỉ chạy đúng khi web đặt ở **gốc tên miền** (ví dụ `tenmien.com/` hoặc `ten.github.io/`), không chạy nếu đặt trong thư mục con. Bản 1 file (`export/`) đã tự đổi link nên không bị | Chốt nơi đặt web ở bước L10 |
 
 ### Tuỳ chọn
@@ -90,4 +91,4 @@ Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110
 - **T-3:** Nút tải CV: đã chốt không có. Chỉ thêm nếu Ngọc đổi ý (cần copy + file PDF).
 
 ## 6. Bước tiếp theo
-Xử lý P-3, P-4 và N-1 → N-6 theo quyết định của Ngọc; thay P-1, P-2 khi có ảnh và số; chạy lại qa/breaks; rồi sang **L10 · Review & phát hành** (đọc như nhà tuyển dụng 60 giây, `phase-08-release-notes.md`).
+Xử lý P-3, P-4, N-1 → N-4 và N-6 theo quyết định của Ngọc; thay P-1, P-2 khi có ảnh và số; chạy lại qa/breaks; rồi sang **L10 · Review & phát hành** (đọc như nhà tuyển dụng 60 giây, `phase-08-release-notes.md`).
