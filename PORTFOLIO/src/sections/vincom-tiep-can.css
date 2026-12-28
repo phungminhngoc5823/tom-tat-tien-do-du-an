@@ -41,3 +41,13 @@ ol) { list-style: none; padding: 0; }
 .s-vincom-tiep-can__hl__r p { grid-column: 2; }
 .s-vincom-tiep-can__auto { padding: var(--sp-4); }
 }
+
+/* 28/12 · P-3: demo Social automation (src/demo/vincom-auto, tools/build_vincom_demo.py). Nút "Mở demo ↓" thay dòng "Sắp có"; khung demo mở ngay dưới lưới ④. */
+.s-vincom-tiep-can__auto__go { margin-top: var(--sp-3) !important; }
+.s-vincom-tiep-can__demo { margin-top: var(--sp-6); }
+.s-vincom-tiep-can__demo[hidden] { display: none; }
+.s-vincom-tiep-can__demo__f { display: block; width: 100%; height: 760px; border: 0; background: transparent; color-scheme: light; }
+.s-vincom-tiep-can__demo__note { margin: var(--sp-2) 0 0; font-size: var(--fs-label); color: var(--c-ink-600); }
+html:not([lang="en"]) .s-vincom-tiep-can__demo__note { display: none; }
+.s-vincom-tiep-can__flow.is-ping { box-shadow: 0 0 0 2px var(--n4-mid), 0 24px 50px -34px rgba(18, 21, 43, .4); transition: box-shadow .3s; }
+@media (max-width: 767px) { .s-vincom-tiep-can__demo { margin-inline: calc(var(--sp-2) * -1); } }

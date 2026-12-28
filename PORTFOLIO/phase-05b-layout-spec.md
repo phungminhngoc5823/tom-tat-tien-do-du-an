@@ -1856,3 +1856,11 @@ Wireframe dựng bằng `gen/wf4.py` (scratchpad), ra `wireframe/case-4-a.html` 
 - **Kiểm tra:** QA case 4 6 cỡ × VI/EN 0 lỗi; breaks 0 trên cả 5 trang; 1440 / 390 / giảm chuyển động: không tràn, 0 lỗi console, hiệu ứng chạy xong không còn phần tử mờ, 4 nút "Xem mẫu ↓" mở đúng tab; bản xuất một file có đủ 5 trang.
 
 **18c. Duyệt (26/12):** Ngọc **duyệt trang case 4** `/case/lead-gen-b2b-da-kenh`. Còn mở: Q-4 2–3 (ảnh landing page Luật Lao động, ảnh chuỗi email); 18 file `case2-*` cũ **đã xoá** (26/12, Ngọc đồng ý; lấy lại được từ lịch sử git).
+
+## 19. Case Vincom · K3 ④ Social automation · demo (28/12, P-3)
+- **Nguồn:** module 02 "Marketing Automation" của port cũ (`my-portfolio/public/marketing-lab`), dựng lại theo cách của demo case 3: iframe `srcdoc`, màu theo token (họ N4 của khối ④ + mực), không màu cam 1Office, font của trang chép vào iframe.
+- **Bố cục:** giữ nguyên khối ④ đã duyệt (Bài toán · Thử ngay · Logic phía sau · Phần tôi làm + tab 3 ảnh Make.com). Dòng "Sắp có" → nút "Mở demo ↓" (`aria-expanded`); khung demo mở dưới lưới ④, rộng cả khối.
+- **Demo 3 bước:** ① order mẫu FILA · Vincom Mega Mall Times City (đối tượng gửi, TTTM, tenant, nhóm nội dung, thời hạn, hình thức, nội dung, top comment, ảnh) → ② nội dung Facebook / TikTok / Zalo OA (tab, top comment, "Khác nhau theo kênh") → ③ 3 cột = 3 luồng Make.com, mỗi cột 2 bước, nút "Xem luồng thật ↑" đổi tab ảnh scenario thật phía trên và cuộn tới.
+- **Hiệu ứng chính duy nhất:** ở ③, 6 bước lần lượt chuyển sang ✓ (một lần mỗi lần vào bước). Giảm chuyển động: ✓ hiện ngay, bỏ trạng thái "AI đang viết…".
+- **EN:** demo giữ tiếng Việt (nội dung là bài đăng tiếng Việt); bản EN hiện thêm dòng "The demo is in Vietnamese and uses a real tenant order."
+- **Trạng thái:** đã dựng, chờ Ngọc duyệt.

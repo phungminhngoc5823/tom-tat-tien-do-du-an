@@ -50,8 +50,8 @@ Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110
   - **Nhãn giao diện:** Bỏ qua tới nội dung · Bước 01–05 · Mở trang riêng · Mở demo ↓ · Xem mẫu ↓ · tên tab ảnh như "Bài đăng Facebook", "Form khảo sát", "Bảng theo dõi", "Luồng tạo nội dung"…
   - **Chú thích ảnh lấy từ dòng [ẢNH]:** ví dụ "Hệ nhân vật Nhân sự số: 4 vai trò × 4 phong cách."
   - **Câu tách khối theo layout đã duyệt:** Vincom K2 tách tại dấu ";" thành 2 khối; case 3 K3 bỏ phần "· Nút:".
-  - **Chưa duyệt, đã ghi ở mục 5:** "Sắp có · bản dùng thử ở giai đoạn demo" (P-3); "2880 × 1800 px · chụp 1440 × 900 rồi ×2" (P-1).
-- Chữ **bên trong 3 demo tương tác case 3** (chatbot, khảo sát AI Readiness, chấm điểm ICP) lấy từ file demo Ngọc gửi, không có trong copy nên không đối chiếu được.
+  - **Chưa duyệt, đã ghi ở mục 5:** "2880 × 1800 px · chụp 1440 × 900 rồi ×2" (P-1). ("Sắp có" của P-3 đã bỏ 28/12.)
+- Chữ **bên trong demo tương tác** (3 demo case 3; demo Social automation case Vincom, 28/12) (chatbot, khảo sát AI Readiness, chấm điểm ICP) lấy từ file demo Ngọc gửi / module Marketing Automation của port cũ, không có trong copy nên không đối chiếu được.
 - **Q-EN5 đã áp (26/12):** S4 "chiến dịch" (2 chỗ), S5 N3 đúng copy.
 - **Số liệu:** 30 con số khác nhau, **tất cả có trong copy**. 6 số ngoài copy: số thứ tự bìa ebook, số đếm ảnh trong dải ảnh, và kích thước trong ô chờ ảnh case 4 (P-1).
 - **Nhãn nguồn:** có ở đúng các chỗ copy ghi: 🟢 ở Kết quả case 1 (chấm xanh, aria "Đo được"), 🔵 + "Kết quả chung (không tính là cá nhân)" ở Kết quả case Vincom (V-Creator 2,4 tỷ+ views, 40.000+ video, giải AREA). Các số còn lại là số mô tả phạm vi công việc (44 landing page benchmark, 91 fanpage, 14 TTTM, 6 kênh…), copy không gắn nhãn.
@@ -72,7 +72,7 @@ Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110
 |---|---|---|---|
 | P-1 | Case 4 · K4 Đầu ra, tab Landing page | Ô chờ ảnh LP Luật Lao động hiện chữ kỹ thuật "Landing page · màn đầu / 2880 × 1800 px · chụp 1440 × 900 rồi ×2" | ⏳ Chờ ảnh (Q-4 2) |
 | P-2 | Case 1 · K5 Kết quả theo trang | Thẻ nét đứt "Conversion sau go-live · CHỜ" hiện trên trang | ⏳ Chờ số liệu |
-| P-3 | Case Vincom · K3 ④ Social automation + thẻ S3 trang chủ | Copy ghi [DEMO] "Thử ngay", thẻ S3 ghi "có bản demo dùng thử", nhưng trang đang hiện "Sắp có · bản dùng thử ở giai đoạn demo". Trang chủ nói có demo mà bấm vào chưa thử được | Chọn: dựng demo Marketing Automation (module cũ của port, copy mục 0 dòng 25) **hoặc** đề xuất sửa copy |
+| P-3 ✅ | Case Vincom · K3 ④ Social automation + thẻ S3 trang chủ | Copy ghi [DEMO] "Thử ngay", thẻ S3 ghi "có bản demo dùng thử", nhưng trang đang hiện "Sắp có" | **Ngọc chọn dựng demo (28/12) → đã dựng:** nút "Mở demo ↓" thay dòng "Sắp có"; demo 3 bước (order mẫu FILA → nội dung Facebook / TikTok / Zalo OA → 3 luồng Make.com, nút "Xem luồng thật ↑" mở ảnh scenario thật ngay trên). Nguồn `src/demo/vincom-auto/` + `tools/build_vincom_demo.py`. QA trang Vincom 0 lỗi, ngắt dòng không đổi. **Chờ Ngọc duyệt** |
 | P-4 | Repo · case 3 | 15 ảnh `src/img/ai/` chưa lên repo (chờ duyệt), nên repo công khai không dựng lại được case 3 | Duyệt đưa lên (ảnh dữ liệu giả định) hoặc giữ ngoài repo |
 
 ### Nên sửa / xác nhận
@@ -91,4 +91,4 @@ Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110
 - **T-3:** Nút tải CV: đã chốt không có. Chỉ thêm nếu Ngọc đổi ý (cần copy + file PDF).
 
 ## 6. Bước tiếp theo
-Xử lý P-3, P-4, N-1 → N-4 và N-6 theo quyết định của Ngọc; thay P-1, P-2 khi có ảnh và số; chạy lại qa/breaks; rồi sang **L10 · Review & phát hành** (đọc như nhà tuyển dụng 60 giây, `phase-08-release-notes.md`).
+Duyệt demo P-3; xử lý P-4, N-1 → N-4 và N-6 theo quyết định của Ngọc; thay P-1, P-2 khi có ảnh và số; chạy lại qa/breaks; rồi sang **L10 · Review & phát hành** (đọc như nhà tuyển dụng 60 giây, `phase-08-release-notes.md`).

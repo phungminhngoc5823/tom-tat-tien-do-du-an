@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo Social automation · Vincom</title>
+<style>__CSS__</style>
+</head>
+<body>
+<div class="ax">
+  <div class="ax-meta"><span class="ax-meta__tag">Dựa trên workflow thật · order mẫu</span><span>Order thật của khách thuê, nội dung 3 kênh là bản AI tạo lại để demo</span></div>
+  <div class="win">
+    <div class="win__bar"><i></i><i></i><i></i><span>Automation Workspace · Vincom Retail</span></div>
+    <ol class="ax-steps" aria-label="3 bước demo">
+      <li><button type="button" data-go="0" aria-current="step"><b>1</b><span>Tạo yêu cầu</span></button></li>
+      <li><button type="button" data-go="1" disabled><b>2</b><span>Nội dung 3 kênh</span></button></li>
+      <li><button type="button" data-go="2" disabled><b>3</b><span>Đăng tải &amp; sau đăng</span></button></li>
+    </ol>
+
+    <!-- Bước 1 · Order -->
+    <section class="ax-p" id="p0" aria-labelledby="h0">
+      <div class="ax-p__h"><h3 id="h0">Tạo yêu cầu truyền thông</h3><p>Order mẫu của khách thuê tại Vincom Mega Mall Times City.</p></div>
+      <div class="of">
+        <div class="of__c">
+          <div class="fd"><span class="fd__l" id="l-sender">Đối tượng gửi</span>
+            <div class="seg" role="radiogroup" aria-labelledby="l-sender">
+              <button type="button" role="radio" aria-checked="false" data-sender="bql">Ban quản lý</button>
+              <button type="button" role="radio" aria-checked="true" data-sender="tenant">Khách thuê (tenant)</button>
+            </div></div>
+          <div class="fd"><label class="fd__l" for="fT">Trung tâm thương mại <i>*</i></label><select id="fT"><option>Vincom Mega Mall Times City</option></select></div>
+          <div class="fd" id="fdTenant"><label class="fd__l" for="fN">Tên tenant <i>*</i></label><input id="fN" value="FILA" readonly></div>
+          <div class="fd"><label class="fd__l" for="fC">Nhóm nội dung <i>*</i></label><select id="fC"><option selected>Ưu đãi</option><option>Sự kiện</option><option>Tin tức</option></select></div>
+          <div class="fd"><span class="fd__l">Thời hạn <i>*</i></span><div class="dr"><input aria-label="Từ ngày" value="03/09/2025" readonly><span aria-hidden="true">→</span><input aria-label="Đến ngày" value="17/09/2025" readonly></div></div>
+          <div class="fd"><span class="fd__l" id="l-fmt">Hình thức <i>*</i></span>
+            <div class="seg" role="radiogroup" aria-labelledby="l-fmt"><button type="button" role="radio" aria-checked="true">Ảnh</button><button type="button" role="radio" aria-checked="false" disabled title="Order mẫu là ảnh">Video</button></div></div>
+        </div>
+        <div class="of__c">
+          <div class="fd"><label class="fd__l" for="fB">Nội dung order <i>*</i></label><textarea id="fB" rows="9" readonly></textarea></div>
+          <div class="fd"><label class="fd__l" for="fK">Top comment (nếu có)</label><textarea id="fK" rows="3" readonly></textarea></div>
+          <div class="fd"><span class="fd__l">Media đính kèm</span><div class="md"><img src="__IMG__" width="480" height="480" alt="Ảnh order: FILA Back To School, tặng túi đựng giày khi mua BST Echappe, 03–17/09/2025"><div><b>FILA · Back To School</b><span>Ảnh · BST Echappe · 03–17/09/2025</span></div></div></div>
+        </div>
+      </div>
+      <div class="ax-p__f"><span class="hint">Order mẫu đã điền sẵn.</span><button type="button" class="b b--pri" id="gen">Tạo nội dung 3 kênh →</button></div>
+    </section>
+
+    <!-- Bước 2 · Nội dung 3 kênh -->
+    <section class="ax-p" id="p1" aria-labelledby="h1" hidden>
+      <div class="ax-p__h"><h3 id="h1">Nội dung theo từng kênh</h3><p class="ctx"><span>FILA</span><span>Vincom Mega Mall Times City</span><span>Ưu đãi</span><span>Ảnh</span></p></div>
+      <div class="ld" id="ld" aria-live="polite" hidden><span class="ld__d" aria-hidden="true"><i></i><i></i><i></i></span><span>AI đang viết nội dung cho Facebook, TikTok, Zalo OA…</span></div>
+      <div class="ch" id="ch">
+        <div class="ch__tabs" role="tablist" aria-label="Kênh">
+          <button type="button" role="tab" aria-selected="true" data-ch="facebook" id="t-fb" aria-controls="chO">Facebook</button>
+          <button type="button" role="tab" aria-selected="false" data-ch="tiktok" id="t-tt" aria-controls="chO" tabindex="-1">TikTok</button>
+          <button type="button" role="tab" aria-selected="false" data-ch="zalo" id="t-zl" aria-controls="chO" tabindex="-1">Zalo OA</button>
+        </div>
+        <div class="ch__body">
+          <div class="post" id="chO" role="tabpanel" aria-labelledby="t-fb" tabindex="0"></div>
+          <aside class="ch__side">
+            <div class="cm"><b>Top comment</b><p id="cmT"></p></div>
+            <div class="why"><b>Khác nhau theo kênh</b><ul>
+              <li><span>Facebook</span> bài dài, có hashtag chuỗi + TTTM, câu hỏi kéo bình luận</li>
+              <li><span>TikTok</span> caption ngắn, mở bằng câu hỏi, hashtag xu hướng</li>
+              <li><span>Zalo OA</span> tách tiêu đề, mô tả ngắn, 2 phần nội dung theo khuôn broadcast</li>
+            </ul></div>
+          </aside>
+        </div>
+        <p class="fine">Nội dung tạo từ order mẫu, không phải bài đã đăng.</p>
+      </div>
+      <div class="ax-p__f"><button type="button" class="b" data-go="0">← Xem order</button><button type="button" class="b b--pri" data-go="2">Xem quy trình đăng tải →</button></div>
+    </section>
+
+    <!-- Bước 3 · Đăng tải & sau đăng -->
+    <section class="ax-p" id="p2" aria-labelledby="h2" hidden>
+      <div class="ax-p__h"><h3 id="h2">Đăng tải &amp; xử lý sau đăng</h3><p>Order đi qua 3 luồng Make.com. Bấm "Xem luồng thật" để mở ảnh scenario tương ứng ở khung bên trên.</p></div>
+      <div class="pl" id="pl">
+        <div class="pg"><p class="pg__h">Luồng tạo nội dung</p><ol>
+          <li data-f="0"><span class="pl__k">01</span><div><b>Nhận order</b><p>Order ghi vào Google Sheets; workflow tìm record mới.</p></div></li>
+          <li data-f="0"><span class="pl__k">02</span><div><b>AI tạo nội dung theo kênh</b><p>Router chia nhánh → AI viết nội dung → Parse JSON → ghi lại vào record.</p></div></li>
+        </ol><button type="button" class="fl__b" data-flow="0">Xem luồng thật ↑</button></div>
+        <div class="pg"><p class="pg__h">Luồng đăng bài cho khách thuê</p><ol>
+          <li data-f="1"><span class="pl__k">03</span><div><b>Chia theo điểm đến</b><p>Chọn nhánh theo TTTM, tenant và kênh (fanpage TTTM, TikTok, Zalo OA).</p></div></li>
+          <li data-f="1"><span class="pl__k">04</span><div><b>Đăng bài</b><p>Đăng kèm ảnh order lên đúng kênh; phạm vi triển khai 91 fanpage.</p></div></li>
+        </ol><button type="button" class="fl__b" data-flow="1">Xem luồng thật ↑</button></div>
+        <div class="pg"><p class="pg__h">Luồng sửa, xoá bài &amp; thêm top comment</p><ol>
+          <li data-f="2"><span class="pl__k">05</span><div><b>Sau đăng</b><p>Sửa bài, xoá bài hoặc thêm top comment khi có yêu cầu.</p></div></li>
+          <li data-f="2"><span class="pl__k">06</span><div><b>Cập nhật trạng thái</b><p>Ghi kết quả và trạng thái về record.</p></div></li>
+        </ol><button type="button" class="fl__b" data-flow="2">Xem luồng thật ↑</button></div>
+      </div>
+      <div class="ax-p__f"><button type="button" class="b" data-go="1">← Xem nội dung 3 kênh</button><button type="button" class="b" id="again">Làm lại từ đầu</button></div>
+    </section>
+  </div>
+</div>
+<script>const D=__DATA__;</script>
+<script>__JS__</script>
+</body>
+</html>
