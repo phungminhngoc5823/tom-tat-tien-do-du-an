@@ -78,7 +78,7 @@ Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110
 ### Nên sửa / xác nhận
 | Mã | Trang · khối | Vấn đề | Đề xuất |
 |---|---|---|---|
-| N-1 | Case 3 · K4 Đầu ra | Nhãn dải ảnh "Ảnh từ dự án thật", trong khi 2 bảng theo dõi lead, ICP Research, ICP guideline và báo cáo AI Readiness dùng **dữ liệu giả định**. Ghi chú chỉ nằm trong alt, người xem không thấy, dễ hiểu là số thật | **Đề xuất sửa copy:** thêm "· dữ liệu giả định" vào chú thích các ảnh đó (EN: "· hypothetical data"). Chờ Ngọc duyệt chữ |
+| N-1 ⏹ | Case 3 · K4 Đầu ra | Nhãn dải ảnh "Ảnh từ dự án thật", trong khi 2 bảng theo dõi lead, ICP Research, ICP guideline và báo cáo AI Readiness dùng **dữ liệu giả định**. Ghi chú chỉ nằm trong alt, người xem không thấy, dễ hiểu là số thật | **Đề xuất sửa copy:** thêm "· dữ liệu giả định" vào chú thích các ảnh đó (EN: "· hypothetical data"). Chờ Ngọc duyệt chữ · **28/12 Ngọc chọn giữ như hiện tại** (không thêm chú thích; ghi chú "dữ liệu giả định" vẫn nằm trong alt ảnh) |
 | N-2 | Case 3 · K5 | Bài học vẫn mang cờ [XÁC NHẬN] trong copy | Ngọc xác nhận 3 câu bài học |
 | N-3 | S7 Về tôi | Ảnh đang trùng ảnh Hero | Ngọc gửi ảnh S7 |
 | N-4 | S7 (EN) | Q-EN2: "VNU Hanoi" / "Brand Management" | Ngọc xác nhận tên trên bằng |
@@ -91,4 +91,4 @@ Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110
 - **T-3:** Nút tải CV: đã chốt không có. Chỉ thêm nếu Ngọc đổi ý (cần copy + file PDF).
 
 ## 6. Bước tiếp theo
-Xử lý N-1 → N-4 và N-6 theo quyết định của Ngọc; thay P-1, P-2 khi có ảnh và số; chạy lại qa/breaks; rồi sang **L10 · Review & phát hành** (đọc như nhà tuyển dụng 60 giây, `phase-08-release-notes.md`).
+Xử lý N-2 → N-4 và N-6 theo quyết định của Ngọc; thay P-1, P-2 khi có ảnh và số; chạy lại qa/breaks; rồi sang **L10 · Review & phát hành** (đọc như nhà tuyển dụng 60 giây, `phase-08-release-notes.md`).
