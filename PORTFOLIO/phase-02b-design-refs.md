@@ -21,6 +21,7 @@
 | R11 | Lenis · lenis.dev | Chuyển động (thêm 18/12) | `crawl-1812/R11-*.jpg` | Cuộn mượt, tiêu đề ghim, cuộn dọc → trượt ngang. Nền đen | Xem `phase-02c` mục 9 |
 | R12–R16 | tabOS · Compositor · quynh.moe · Sweet House · Yogi Suria | Bổ sung (18/12) | `crawl-1812/R12…R16-*.jpg` | Viền gradient quanh mock; danh sách kẻ mảnh; cọc ảnh; thẻ giấy; bộ đếm chương | Xem `phase-02c` mục 9 |
 | R17 | Mai La · mailawork.com | Vật thể tương tác + hai chế độ đọc (thêm 28/12) | `mailawork/*.png` | Mỗi trang một vật thể: thẻ dây đeo kéo được, sách 3D, tủ sách, thẻ liên hệ lật; "Bản tủ sách / Bản xem nhanh"; tiêu đề sans đậm + serif nghiêng; 3–4 màu bão hoà | Phân tích + đối chiếu: `phase-02d-ref-mailawork.md` |
+| R18 | Huỳnh Mai Trân · port Digital Marketing (file zip, 28/12) | Nhịp màu theo dự án + tương tác gắn thương hiệu | `mai-tran/*.png` | Một trang dài 3 chương, bìa chương chữ lớn; mỗi dự án đổi nền theo màu thương hiệu; mỗi dự án một món tương tác (hái cà phê, xếp gạch, viết lên bánh); dải số lớn + ảnh chụp số liệu. Không mượn: font tròn, nhân vật vẽ tay, trò chơi trang trí, số không nguồn. Phân tích: `phase-02e` |
 
 ## Quy tắc dùng ref trong vòng S (Ngọc chốt 17/12)
 1. Trước khi vẽ phương án: đọc file này và xem ảnh trong `refs/` (bắt đầu từ `ref-board.png`).

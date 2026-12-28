@@ -61,5 +61,5 @@ Toàn site: **mỗi trang vừa một màn hình** (cao 900px), chuyển trang c
 
 ## 4. Câu hỏi mở
 - **Q-R17-1:** Chọn mức M1 / M2 / M3?
-- **Q-R17-2:** Artifact thứ hai: chị mở artifact, chọn chia sẻ rồi gửi lại link, hoặc gửi ảnh chụp / file HTML để em phân tích tiếp.
+- **Q-R17-2:** ✅ đóng 28/12: ref thứ hai là file zip port Huỳnh Mai Trân, phân tích ở `phase-02e-ref-mai-tran.md` (R18, thêm mức M2+). ~~Artifact thứ hai: chị mở artifact, chọn chia sẻ rồi gửi lại link, hoặc gửi ảnh chụp / file HTML để em phân tích tiếp.~~
 - **Q-R17-3:** (nếu M1/M2) Đồng ý cắt Bài toán / Vai trò khỏi thẻ trang chủ (vẫn còn trong trang case)?
