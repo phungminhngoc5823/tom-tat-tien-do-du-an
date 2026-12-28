@@ -20,6 +20,7 @@
 | R10 | Feral · feralui.dev/gradients | Phối màu (thêm 18/12) | `crawl-1812/R10-*.jpg` | Bảng 4 điểm màu: gần trắng → nhạt → vừa (+ neo đậm), sắc liền kề, mesh có hạt nhiễu | Xem `phase-02c` mục 9 |
 | R11 | Lenis · lenis.dev | Chuyển động (thêm 18/12) | `crawl-1812/R11-*.jpg` | Cuộn mượt, tiêu đề ghim, cuộn dọc → trượt ngang. Nền đen | Xem `phase-02c` mục 9 |
 | R12–R16 | tabOS · Compositor · quynh.moe · Sweet House · Yogi Suria | Bổ sung (18/12) | `crawl-1812/R12…R16-*.jpg` | Viền gradient quanh mock; danh sách kẻ mảnh; cọc ảnh; thẻ giấy; bộ đếm chương | Xem `phase-02c` mục 9 |
+| R17 | Mai La · mailawork.com | Vật thể tương tác + hai chế độ đọc (thêm 28/12) | `mailawork/*.png` | Mỗi trang một vật thể: thẻ dây đeo kéo được, sách 3D, tủ sách, thẻ liên hệ lật; "Bản tủ sách / Bản xem nhanh"; tiêu đề sans đậm + serif nghiêng; 3–4 màu bão hoà | Phân tích + đối chiếu: `phase-02d-ref-mailawork.md` |
 
 ## Quy tắc dùng ref trong vòng S (Ngọc chốt 17/12)
 1. Trước khi vẽ phương án: đọc file này và xem ảnh trong `refs/` (bắt đầu từ `ref-board.png`).
