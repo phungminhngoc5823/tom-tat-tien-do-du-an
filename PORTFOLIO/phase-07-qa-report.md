@@ -82,7 +82,7 @@ Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110
 | N-2 | Case 3 · K5 | Bài học vẫn mang cờ [XÁC NHẬN] trong copy | Ngọc xác nhận 3 câu bài học |
 | N-3 | S7 Về tôi | Ảnh đang trùng ảnh Hero | Ngọc gửi ảnh S7 |
 | N-4 | S7 (EN) | Q-EN2: "VNU Hanoi" / "Brand Management" | Ngọc xác nhận tên trên bằng |
-| N-5 ✅ | S1 Hero · điện thoại màn thấp | Nút "Xem dự án" nằm dưới màn đầu ở 360 × 640 và 320 × 568, và có thể ở iPhone SE khi Safari hiện thanh địa chỉ | **Đã sửa 28/12** (Ngọc duyệt): `hero.css` thêm `@media (max-width: 767px) and (max-height: 740px)` thu khoảng cách dọc + giãn dòng đoạn giới thiệu 1,65 → 1,5; không đổi chữ, cỡ chữ, màu, token. Đáy nút: 567px ở 320 × 568, 551px ở 360 × 640 (EN), 530px ở 375 × 553 và 375 × 667. Màn cao hơn 740px không đổi. QA trang chủ 0 lỗi, ngắt dòng 0 |
+| N-5 ✅ | S1 Hero · điện thoại màn thấp | Nút "Xem dự án" nằm dưới màn đầu ở 360 × 640 và 320 × 568, và có thể ở iPhone SE khi Safari hiện thanh địa chỉ | **Đã sửa và Ngọc duyệt 28/12**: `hero.css` thêm `@media (max-width: 767px) and (max-height: 740px)` thu khoảng cách dọc + giãn dòng đoạn giới thiệu 1,65 → 1,5; không đổi chữ, cỡ chữ, màu, token. Đáy nút: 567px ở 320 × 568, 551px ở 360 × 640 (EN), 530px ở 375 × 553 và 375 × 667. Màn cao hơn 740px không đổi. QA trang chủ 0 lỗi, ngắt dòng 0 |
 | N-6 | Cả site · khi đưa lên mạng | Link giữa các trang viết dạng `/case/…`, chỉ chạy đúng khi web đặt ở **gốc tên miền** (ví dụ `tenmien.com/` hoặc `ten.github.io/`), không chạy nếu đặt trong thư mục con. Bản 1 file (`export/`) đã tự đổi link nên không bị | Chốt nơi đặt web ở bước L10 |
 
 ### Tuỳ chọn

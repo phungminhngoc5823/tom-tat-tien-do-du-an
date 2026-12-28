@@ -473,3 +473,4 @@ PORTFOLIO/
 - 26/12 · L9 · Ngọc chọn **chờ ảnh LP Luật Lao động (P-1) và số Conversion case 1 (P-2)**, không ẩn tạm. Còn chờ quyết P-3, P-4, N-1–N-4.
 - 28/12 · **L9 chạy lại** → `phase-07-qa-report.md` v1.1: máy vẫn 0 lỗi (5 trang × 6 cỡ × VI/EN, tương tác 177/177), link nội bộ 199/0 hỏng, 8 link 1office.vn = 200. Thêm N-5 (nút Hero hụt màn đầu ở 360×640, 320×568) và N-6 (link `/case/…` cần đặt web ở gốc tên miền); tiêu chí "một con số" đã bỏ theo Q-I4.
 - 28/12 · **N-5 Hero màn thấp ✅** (Ngọc duyệt): `src/sections/hero.css` thêm `@media (max-width: 767px) and (max-height: 740px)`: đệm trên 16px, badge 28px, các khoảng cách 8–16px, ảnh tròn 36px, giãn dòng đoạn giới thiệu 1,5. Nút "Xem dự án" vào màn đầu ở 320×568, 360×640, 375×553 (VI/EN); màn > 740px không đổi. QA trang chủ 0 lỗi, breaks 0.
+- 28/12 · **Ngọc duyệt Hero mới trên điện thoại màn thấp (N-5).**
