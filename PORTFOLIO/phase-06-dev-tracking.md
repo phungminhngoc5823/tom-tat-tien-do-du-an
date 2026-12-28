@@ -482,3 +482,4 @@ PORTFOLIO/
 - 28/12 · N-4 ✅ Ngọc xác nhận "Bachelor of Brand Management · VNU Hanoi" đúng tên trên bằng → Q-EN2 đóng (`phase-04-copy-en.md`). Trang không đổi.
 - 28/12 · **L10 phần 1 · review 60 giây** → `phase-08a-review-60s.md`: 3 điều hiểu ngay / 3 điều bỏ lỡ / 3 sửa đổi ưu tiên (#1 lấp 3 chỗ trống, #2 nút "Thử demo →" thẻ AI theo copy, #3 thống nhất "10 trang" vs "10 bản demo" case 1). Sửa N-3 ở phase-07: khung ảnh S7 đang trống, không phải trùng Hero.
 - 28/12 · **L10 #2 + #3 (Ngọc duyệt):** thẻ AI thêm nút phụ "Thử demo →" (`du-an`, link `#dau-ra`), `case-panel.js` hỗ trợ link có mục (cuộn sau khi panel hiện; "Xem chi tiết" cùng case về đầu trang); thẻ case 1 "10 bản demo trong ~5 tuần" (copy VI/EN + dict). QA index 0/0, case 3 0/0; export làm lại.
+- 28/12 · Ngọc duyệt nút "Thử demo"; chốt **chờ đủ ảnh và số** (S7, Conversion case 1, LP Luật Lao động case 4) rồi mới làm L10 phần 2, không ẩn tạm.

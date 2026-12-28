@@ -1,6 +1,6 @@
 # Portfolio Website — PHASE 08a: REVIEW 60 GIÂY (L10, phần 1)
 
-**Ngày:** 28/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** v1.1 — **Ngọc duyệt 3 sửa đổi (28/12)**; #2 ✅ #3 ✅ đã dựng; #1 chờ ảnh/số (hoặc ẩn tạm trước ngày gửi link). Sau khi duyệt và có đủ ảnh/số → build bản cuối + `phase-08-release-notes.md` (L10, phần 2).
+**Ngày:** 28/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** v1.1 — **Ngọc duyệt 3 sửa đổi (28/12)**; #2 ✅ #3 ✅ đã dựng, nút "Thử demo" Ngọc duyệt 28/12; #1 **chờ ảnh và số** (Ngọc chốt 28/12: không ẩn tạm, phát hành khi đủ). Sau khi duyệt và có đủ ảnh/số → build bản cuối + `phase-08-release-notes.md` (L10, phần 2).
 **Cách đọc:** đóng vai nhà tuyển dụng vị trí Product / Brand / Growth / Strategy, có 60 giây: màn đầu trang chủ → cuộn nhanh 4 thẻ dự án → lướt Cách làm, Năng lực, Về tôi → mở 1–2 trang case, xem đầu trang và Kết quả. Bản dựng 28/12 (commit `4a0abf4`), máy tính 1440 và điện thoại 390.
 
 ## 1. Ba điều họ hiểu ngay
