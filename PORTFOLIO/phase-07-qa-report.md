@@ -39,6 +39,8 @@
 ## 4. Phân loại
 
 ### Phải sửa (trước khi gửi nhà tuyển dụng)
+> **26/12 · Ngọc chọn chờ ảnh và số liệu cho P-1, P-2** (không ẩn tạm). Hai ô vẫn hiện như hiện tại cho tới khi có ảnh LP Luật Lao động và số Conversion.
+
 | Mã | Trang · khối | Vấn đề | Cần Ngọc |
 |---|---|---|---|
 | P-1 | Case 4 · K4 Đầu ra, tab Landing page | Ô chờ ảnh LP Luật Lao động hiện chữ kỹ thuật "Landing page · màn đầu / 2880 × 1800 px · chụp 1440 × 900 rồi ×2" | Gửi ảnh (Q-4 2), hoặc cho ẩn ô này |
