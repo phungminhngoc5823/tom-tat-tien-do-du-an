@@ -81,7 +81,7 @@ Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110
 | N-1 ⏹ | Case 3 · K4 Đầu ra | Nhãn dải ảnh "Ảnh từ dự án thật", trong khi 2 bảng theo dõi lead, ICP Research, ICP guideline và báo cáo AI Readiness dùng **dữ liệu giả định**. Ghi chú chỉ nằm trong alt, người xem không thấy, dễ hiểu là số thật | **Đề xuất sửa copy:** thêm "· dữ liệu giả định" vào chú thích các ảnh đó (EN: "· hypothetical data"). Chờ Ngọc duyệt chữ · **28/12 Ngọc chọn giữ như hiện tại** (không thêm chú thích; ghi chú "dữ liệu giả định" vẫn nằm trong alt ảnh) |
 | N-2 ✅ | Case 3 · K5 | Bài học vẫn mang cờ [XÁC NHẬN] trong copy | Ngọc xác nhận 3 câu bài học · **Ngọc xác nhận 28/12**, đã bỏ cờ trong copy VI + EN (trang không đổi) |
 | N-3 | S7 Về tôi | Ảnh đang trùng ảnh Hero | Ngọc gửi ảnh S7 |
-| N-4 | S7 (EN) | Q-EN2: "VNU Hanoi" / "Brand Management" | Ngọc xác nhận tên trên bằng |
+| N-4 ✅ | S7 (EN) | Q-EN2: "VNU Hanoi" / "Brand Management" | Ngọc xác nhận tên trên bằng · **Ngọc xác nhận đúng tên trên bằng 28/12** (Q-EN2 đóng) |
 | N-5 ✅ | S1 Hero · điện thoại màn thấp | Nút "Xem dự án" nằm dưới màn đầu ở 360 × 640 và 320 × 568, và có thể ở iPhone SE khi Safari hiện thanh địa chỉ | **Đã sửa và Ngọc duyệt 28/12**: `hero.css` thêm `@media (max-width: 767px) and (max-height: 740px)` thu khoảng cách dọc + giãn dòng đoạn giới thiệu 1,65 → 1,5; không đổi chữ, cỡ chữ, màu, token. Đáy nút: 567px ở 320 × 568, 551px ở 360 × 640 (EN), 530px ở 375 × 553 và 375 × 667. Màn cao hơn 740px không đổi. QA trang chủ 0 lỗi, ngắt dòng 0 |
 | N-6 | Cả site · khi đưa lên mạng | Link giữa các trang viết dạng `/case/…`, chỉ chạy đúng khi web đặt ở **gốc tên miền** (ví dụ `tenmien.com/` hoặc `ten.github.io/`), không chạy nếu đặt trong thư mục con. Bản 1 file (`export/`) đã tự đổi link nên không bị | Chốt nơi đặt web ở bước L10 |
 
@@ -91,4 +91,4 @@ Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110
 - **T-3:** Nút tải CV: đã chốt không có. Chỉ thêm nếu Ngọc đổi ý (cần copy + file PDF).
 
 ## 6. Bước tiếp theo
-Xử lý N-3, N-4 và N-6 theo quyết định của Ngọc; thay P-1, P-2 khi có ảnh và số; chạy lại qa/breaks; rồi sang **L10 · Review & phát hành** (đọc như nhà tuyển dụng 60 giây, `phase-08-release-notes.md`).
+Chờ ảnh N-3; chốt N-6 ở L10 theo quyết định của Ngọc; thay P-1, P-2 khi có ảnh và số; chạy lại qa/breaks; rồi sang **L10 · Review & phát hành** (đọc như nhà tuyển dụng 60 giây, `phase-08-release-notes.md`).

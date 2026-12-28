@@ -8,7 +8,7 @@
 ## 0. Quy ước dịch
 
 **Giữ nguyên tiếng Anh như bản Việt:** positioning, messaging, key message, landing page, master layout, use case, segment, benchmark, ICP, pain point, insight, lead, lead magnet, nurture, ABM, CRM, SEO, KPI, QA, demo, deck, proposal, owned media, campaign, fanpage, tenant, knowledge base, workflow.
-**Tên riêng giữ nguyên:** 1Office, 1CRM, 1WORK, 1SIGN, 1AI, Vincom Retail, MyVincom App, Xanh SM, V-Creator, AREA Green Leadership 2025, Dream Christmas, Almond Việt Nam, ĐHQGHN → **VNU Hanoi** (xem Q-EN2).
+**Tên riêng giữ nguyên:** 1Office, 1CRM, 1WORK, 1SIGN, 1AI, Vincom Retail, MyVincom App, Xanh SM, V-Creator, AREA Green Leadership 2025, Dream Christmas, Almond Việt Nam, ĐHQGHN → **VNU Hanoi** (Q-EN2 đóng 28/12: đúng tên trên bằng).
 
 | Bản Việt | Bản EN | Ghi chú |
 |---|---|---|
@@ -372,7 +372,7 @@ Next project: 1Office landing page system → · All projects · ← Back to hom
 > **26/12:** Ngọc duyệt cả nháp, không trả lời riêng từng câu → áp phương án trong nháp: Q-EN1 giữ 4 tên case · Q-EN2 VNU Hanoi / Brand Management · Q-EN3 How I work / Skills · Q-EN4 chữ trong ảnh + demo case 3 giữ tiếng Việt (alt ảnh có bản EN) · Q-EN5 **đã sửa bản Việt về đúng copy** (S4: 2 chỗ "ebook" → "chiến dịch"; S5 N3: bỏ "Phân tích hiệu quả video", thêm "Content 6 kênh cho lead gen" lên đầu, theo QC v4 H19/H20/H23) · Q-EN6 dùng chữ giao diện như nháp. Q-EN2 vẫn cần Ngọc xác nhận tên trên bằng.
 
 1. **Tên 4 case bằng tiếng Anh:** "1Office landing page system" · "Vincom Retail communications" · "AI for Sales & Marketing" · "Multi-channel B2B lead gen". Giữ hay đổi? **→ 26/12: Ngọc đổi tên case Vincom thành "Communications for Vincom Retail"** (bản cũ hay rơi chữ "communications" xuống dòng cuối).
-2. **ĐHQGHN → "VNU Hanoi"** và "Quản trị Thương hiệu" → "Brand Management": đúng tên trên bằng của Ngọc chưa?
+2. **ĐHQGHN → "VNU Hanoi"** và "Quản trị Thương hiệu" → "Brand Management": đúng tên trên bằng của Ngọc chưa? → **Đóng 28/12: Ngọc xác nhận đúng tên trên bằng.**
 3. **Menu:** "How I work" (Cách làm) và "Skills" (Năng lực): đồng ý không, hay muốn "Process" / "Capabilities"?
 4. **Chữ trong ảnh và 3 demo case 3** giữ tiếng Việt (giao diện sản phẩm thật). Đồng ý không?
 5. **Bản Việt đang dựng lệch copy ở trang chủ S4** (phát hiện khi soạn EN): ví dụ bước 1 đang ghi "KPI lead đúng ICP cho từng **ebook**" và bước 3 "Chủ đề **ebook** theo thay đổi Luật Lao động", trong khi copy v4.1 ghi "chiến dịch". S5 có thêm "Phân tích hiệu quả video" không có trong copy. Em sửa bản Việt về đúng copy khi gắn EN nhé?
