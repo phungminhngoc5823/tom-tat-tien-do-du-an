@@ -312,7 +312,7 @@ Next project: AI for Sales & Marketing → · All projects · Email me
 
 ### K5 · Kết quả & bài học
 - **Results:** 1AI chatbot live on the website · AI Readiness fully handed over · ICP Scoring in use since 07/2026.
-- **Lessons:** [XÁC NHẬN theo bản Việt]
+- **Lessons:** *(Ngọc xác nhận bản Việt 28/12)*
   - **A chatbot is only as good as its knowledge base.** Rewrite documents around customer questions, one idea per entry, with product limits stated clearly, and the chatbot answers correctly. At heart it is still positioning and messaging; the first reader just happens to be AI.
   - **A lead magnet has to give value first.** Companies take the survey to get an assessment of themselves; the data for 1Office comes along with it.
   - **A scoring model only matters if sales trusts and uses it.** Criteria need updating with real data and must be simple enough for sales to check against.

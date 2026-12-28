@@ -478,3 +478,4 @@ PORTFOLIO/
 - 28/12 · **Ngọc duyệt demo Social automation case Vincom (P-3)**, gồm chữ trong demo.
 - 28/12 · **P-4 ✅ Ngọc duyệt đưa ảnh case 3 lên repo:** bỏ `PORTFOLIO/src/img/ai/` khỏi `.gitignore`, đưa 15 ảnh đang dùng; soát lại D12 (dữ liệu giả định, công ty mẫu Hồng Hà; `k3-icp.webp` là trọng số mẫu khớp `lab.js`). `icp-tracking-2.webp` không dùng → `assets/case3-khong-dung/` (ngoài repo).
 - 28/12 · N-1: Ngọc chọn **giữ như hiện tại** (không thêm "· dữ liệu giả định" vào chú thích ảnh case 3).
+- 28/12 · N-2 ✅ Ngọc xác nhận 3 câu bài học case 3; bỏ cờ [XÁC NHẬN] ở `phase-04-copy-vi.md` dòng 328 và `phase-04-copy-en.md` dòng 315. Trang không đổi.

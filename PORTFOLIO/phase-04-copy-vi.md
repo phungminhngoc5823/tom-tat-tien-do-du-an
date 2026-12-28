@@ -325,7 +325,7 @@ Dự án tiếp: Ứng dụng AI cho Sales & Marketing → · Danh sách 4 dự 
 
 ### K5 · Kết quả & bài học
 - **Kết quả:** chatbot 1AI hoạt động trên website · AI Readiness bàn giao trọn vẹn · ICP Scoring áp dụng từ 07/2026.
-- **Bài học:** [XÁC NHẬN]
+- **Bài học:** *(Ngọc xác nhận 28/12)*
   - **Chatbot chỉ tốt bằng knowledge base.** Viết lại tài liệu theo câu hỏi của khách, mỗi mục một ý và ghi rõ giới hạn của sản phẩm thì chatbot mới trả lời đúng. Về bản chất vẫn là positioning và messaging, chỉ khác người đọc đầu tiên là AI.
   - **Lead magnet phải trao giá trị trước.** Doanh nghiệp làm khảo sát để nhận đánh giá về chính mình; dữ liệu cho 1Office là phần đi kèm.
   - **Mô hình chấm điểm chỉ có giá trị khi sales tin và sử dụng.** Tiêu chí cần cập nhật theo dữ liệu thực tế và đủ dễ hiểu để sales đối chiếu.
