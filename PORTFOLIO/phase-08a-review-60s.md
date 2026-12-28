@@ -1,6 +1,6 @@
 # Portfolio Website — PHASE 08a: REVIEW 60 GIÂY (L10, phần 1)
 
-**Ngày:** 28/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** chờ Ngọc duyệt 3 sửa đổi ưu tiên. Sau khi duyệt và có đủ ảnh/số → build bản cuối + `phase-08-release-notes.md` (L10, phần 2).
+**Ngày:** 28/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** v1.1 — **Ngọc duyệt 3 sửa đổi (28/12)**; #2 ✅ #3 ✅ đã dựng; #1 chờ ảnh/số (hoặc ẩn tạm trước ngày gửi link). Sau khi duyệt và có đủ ảnh/số → build bản cuối + `phase-08-release-notes.md` (L10, phần 2).
 **Cách đọc:** đóng vai nhà tuyển dụng vị trí Product / Brand / Growth / Strategy, có 60 giây: màn đầu trang chủ → cuộn nhanh 4 thẻ dự án → lướt Cách làm, Năng lực, Về tôi → mở 1–2 trang case, xem đầu trang và Kết quả. Bản dựng 28/12 (commit `4a0abf4`), máy tính 1440 và điện thoại 390.
 
 ## 1. Ba điều họ hiểu ngay
@@ -28,3 +28,12 @@ Ghi nhận thêm, không ưu tiên: không có nút tải CV (đã chốt trong 
 
 ## 4. Bước tiếp theo
 Ngọc duyệt 3 sửa đổi → em làm #2, #3 (và #1 khi có ảnh/số hoặc khi Ngọc cho ẩn tạm) → chạy lại qa/breaks → build bản cuối → `phase-08-release-notes.md` (phiên bản, thay đổi, việc còn lại, cách thêm case mới) + chốt nơi đặt web (N-6).
+
+## 5. Đã làm sau khi duyệt (28/12)
+| # | Kết quả |
+|---|---|
+| 1 | ⏳ Chờ ảnh S7, số Conversion case 1, ảnh LP Luật Lao động case 4. Trước ngày gửi link chưa có thì ẩn tạm (thẻ CHỜ, ô chờ ảnh) + khung S7 dùng tạm ảnh Hero |
+| 2 | ✅ Thẻ AI có nút phụ **"Thử demo →"** / "Try the demo →" cạnh "Xem chi tiết" (`du-an.html|css`), link `/case/ai-sales-marketing#dau-ra`. `case-panel.js`: link có `#mục` → panel mở case và cuộn tới mục; mở lại cùng case bằng "Xem chi tiết" → về đầu trang; URL `case/ai-sales-marketing/#dau-ra`, Back/Forward giữ mục. Đã thử: máy tính 1440 + điện thoại 390, EN, mở thẳng URL, bản xuất một file; console 0 |
+| 3 | ✅ Thẻ S3 case 1: "10 trang trong ~5 tuần" → **"10 bản demo trong ~5 tuần"** (copy VI dòng 64 + nhật ký, EN dòng 59, `du-an.html`, `en-dict.tsv`) |
+
+QA sau sửa: trang chủ qa 0 / breaks 0; case 3 qa 0 / breaks 0. Bản xuất `export/portfolio-standalone-20261228.html` đã làm lại.

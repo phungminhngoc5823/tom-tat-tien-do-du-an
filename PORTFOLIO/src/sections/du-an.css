@@ -101,3 +101,11 @@
   .s-du-an__card, .s-du-an__mob, .s-du-an__desk { transition: none; }
   .s-du-an__card:hover { transform: none; }
 }
+
+/* L10 #2 (28/12): nút phụ "Thử demo" ở thẻ AI, nằm cạnh "Xem chi tiết"; đè lên lớp phủ của link chính */
+.s-du-an__acts { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--sp-6); margin-top: auto; align-self: end; justify-self: start; }
+.s-du-an__acts .s-du-an__go { margin-top: 0; }
+.s-du-an__demo { position: relative; z-index: 8; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 500; font-size: var(--fs-small); color: var(--c-ink-800); }
+.s-du-an__demo .icon { transition: transform var(--motion-fast) var(--ease); }
+@media (hover: hover) { .s-du-an__demo:hover { color: var(--c-ink-900); } .s-du-an__demo:hover .icon { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .s-du-an__demo .icon { transition: none; } }

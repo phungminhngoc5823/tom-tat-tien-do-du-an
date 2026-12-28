@@ -56,7 +56,7 @@
 - **Tag:** Product Marketing · Research & Strategy · B2B · 2026
 - **Problem:** A multi-product platform needs a dedicated page that answers each customer group's specific questions.
 - **Role:** Research, positioning & messaging, master layout, copywriting, HTML demo.
-- **Results:** 8 pages live · 10 pages in ~5 weeks · 4 shared master layouts
+- **Results:** 8 pages live · 10 demos in ~5 weeks · 4 shared master layouts
 - **Highlight:** Benchmarked 44 competitor landing pages before locking the framework for each category.
 
 ### 2 · Communications for Vincom Retail

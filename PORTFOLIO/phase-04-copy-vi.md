@@ -7,6 +7,7 @@
 
 **Lịch sử thay đổi**
 - **25/12 (Ngọc, Bước 2b):** tag card chỉ dùng tên 5 nhóm năng lực N1–N5 + B2B/B2C + năm. Card AI: "AI" → Research & Strategy (khớp S5). Card Lead gen: bỏ "Content", chỉ giữ Growth & Analytics (khớp S5, Ngọc chốt 25/12).
+- **28/12 (L10, Ngọc duyệt `phase-08a` #3):** thẻ S3 case 1 "10 trang trong ~5 tuần" → "10 bản demo trong ~5 tuần" cho khớp K1 trang case.
 - **24/12 (v4.1, Claude Code, Ngọc duyệt QC `phase-07a`):**
   - Giữ các quyết định bỏ trước đó: không nút Tải CV (header, Hero, S8); "Liên hệ" là nút, không nằm trong menu; không accordion "Về số liệu"; footer không có dòng "Tự viết…"; S5 không ghi số 91; dòng ★ mở rộng chỉ có Bài toán + Cách định vị (chốt 22/12).
   - Tên case 4: **Lead gen B2B đa kênh**.
@@ -61,7 +62,7 @@
 - **Tag:** Product Marketing · Research & Strategy · B2B · 2026
 - **Bài toán:** Website của một nền tảng nhiều sản phẩm cần trang riêng trả lời đúng câu hỏi của từng nhóm khách hàng.
 - **Vai trò:** Research, positioning & messaging, master layout, copywriting, demo HTML.
-- **Kết quả:** 8 trang live · 10 trang trong ~5 tuần · 4 master layout dùng chung
+- **Kết quả:** 8 trang live · 10 bản demo trong ~5 tuần · 4 master layout dùng chung
 - **Điểm nhấn:** Benchmark 44 landing page đối thủ trước khi chốt khung cho từng category.
 - **Nút:** Xem chi tiết →
 - [ẢNH] Landing page live · desktop + mobile
