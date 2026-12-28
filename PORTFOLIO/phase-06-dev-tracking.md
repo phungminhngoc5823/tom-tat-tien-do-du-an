@@ -480,3 +480,4 @@ PORTFOLIO/
 - 28/12 · N-1: Ngọc chọn **giữ như hiện tại** (không thêm "· dữ liệu giả định" vào chú thích ảnh case 3).
 - 28/12 · N-2 ✅ Ngọc xác nhận 3 câu bài học case 3; bỏ cờ [XÁC NHẬN] ở `phase-04-copy-vi.md` dòng 328 và `phase-04-copy-en.md` dòng 315. Trang không đổi.
 - 28/12 · N-4 ✅ Ngọc xác nhận "Bachelor of Brand Management · VNU Hanoi" đúng tên trên bằng → Q-EN2 đóng (`phase-04-copy-en.md`). Trang không đổi.
+- 28/12 · **L10 phần 1 · review 60 giây** → `phase-08a-review-60s.md`: 3 điều hiểu ngay / 3 điều bỏ lỡ / 3 sửa đổi ưu tiên (#1 lấp 3 chỗ trống, #2 nút "Thử demo →" thẻ AI theo copy, #3 thống nhất "10 trang" vs "10 bản demo" case 1). Sửa N-3 ở phase-07: khung ảnh S7 đang trống, không phải trùng Hero.
