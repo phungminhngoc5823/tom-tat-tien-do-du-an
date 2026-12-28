@@ -72,7 +72,7 @@ Trên máy thật, thanh địa chỉ của trình duyệt còn chiếm 60–110
 |---|---|---|---|
 | P-1 | Case 4 · K4 Đầu ra, tab Landing page | Ô chờ ảnh LP Luật Lao động hiện chữ kỹ thuật "Landing page · màn đầu / 2880 × 1800 px · chụp 1440 × 900 rồi ×2" | ⏳ Chờ ảnh (Q-4 2) |
 | P-2 | Case 1 · K5 Kết quả theo trang | Thẻ nét đứt "Conversion sau go-live · CHỜ" hiện trên trang | ⏳ Chờ số liệu |
-| P-3 ✅ | Case Vincom · K3 ④ Social automation + thẻ S3 trang chủ | Copy ghi [DEMO] "Thử ngay", thẻ S3 ghi "có bản demo dùng thử", nhưng trang đang hiện "Sắp có" | **Ngọc chọn dựng demo (28/12) → đã dựng:** nút "Mở demo ↓" thay dòng "Sắp có"; demo 3 bước (order mẫu FILA → nội dung Facebook / TikTok / Zalo OA → 3 luồng Make.com, nút "Xem luồng thật ↑" mở ảnh scenario thật ngay trên). Nguồn `src/demo/vincom-auto/` + `tools/build_vincom_demo.py`. QA trang Vincom 0 lỗi, ngắt dòng không đổi. **Chờ Ngọc duyệt** |
+| P-3 ✅ | Case Vincom · K3 ④ Social automation + thẻ S3 trang chủ | Copy ghi [DEMO] "Thử ngay", thẻ S3 ghi "có bản demo dùng thử", nhưng trang đang hiện "Sắp có" | **Ngọc chọn dựng demo (28/12) → đã dựng:** nút "Mở demo ↓" thay dòng "Sắp có"; demo 3 bước (order mẫu FILA → nội dung Facebook / TikTok / Zalo OA → 3 luồng Make.com, nút "Xem luồng thật ↑" mở ảnh scenario thật ngay trên). Nguồn `src/demo/vincom-auto/` + `tools/build_vincom_demo.py`. QA trang Vincom 0 lỗi, ngắt dòng không đổi. **Ngọc duyệt 28/12** (cả chữ trong demo) |
 | P-4 | Repo · case 3 | 15 ảnh `src/img/ai/` chưa lên repo (chờ duyệt), nên repo công khai không dựng lại được case 3 | Duyệt đưa lên (ảnh dữ liệu giả định) hoặc giữ ngoài repo |
 
 ### Nên sửa / xác nhận

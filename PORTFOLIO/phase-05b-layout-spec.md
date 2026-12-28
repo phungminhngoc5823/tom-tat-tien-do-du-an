@@ -1863,4 +1863,4 @@ Wireframe dựng bằng `gen/wf4.py` (scratchpad), ra `wireframe/case-4-a.html` 
 - **Demo 3 bước:** ① order mẫu FILA · Vincom Mega Mall Times City (đối tượng gửi, TTTM, tenant, nhóm nội dung, thời hạn, hình thức, nội dung, top comment, ảnh) → ② nội dung Facebook / TikTok / Zalo OA (tab, top comment, "Khác nhau theo kênh") → ③ 3 cột = 3 luồng Make.com, mỗi cột 2 bước, nút "Xem luồng thật ↑" đổi tab ảnh scenario thật phía trên và cuộn tới.
 - **Hiệu ứng chính duy nhất:** ở ③, 6 bước lần lượt chuyển sang ✓ (một lần mỗi lần vào bước). Giảm chuyển động: ✓ hiện ngay, bỏ trạng thái "AI đang viết…".
 - **EN:** demo giữ tiếng Việt (nội dung là bài đăng tiếng Việt); bản EN hiện thêm dòng "The demo is in Vietnamese and uses a real tenant order."
-- **Trạng thái:** đã dựng, chờ Ngọc duyệt.
+- **Trạng thái:** đã dựng, **Ngọc duyệt 28/12** (gồm chữ trong demo, 1 order mẫu FILA, ảnh FILA lên repo).
