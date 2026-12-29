@@ -114,3 +114,13 @@
   .s-hero__body { gap: var(--sp-4); }
   .s-hero__intro { line-height: 1.5; }
 }
+
+/* 29/12 · bỏ avatar (Ngọc): dòng vai trò nằm cột trái của hàng dưới, ngang hàng đoạn giới thiệu; < 1024 xếp chồng như cũ */
+.s-hero__row .s-hero__roles { grid-column: 1; grid-row: 1; align-self: start; margin: 0; }
+.s-hero__row { margin-top: var(--sp-6); }
+@media (max-width: 1023px) {
+  .s-hero__row { row-gap: var(--sp-6); }
+  .s-hero__row .s-hero__roles, .s-hero__body { grid-column: 1; grid-row: auto; }
+}
+@media (max-width: 767px) { .s-hero__row { margin-top: var(--sp-4); row-gap: var(--sp-5); } }
+@media (max-width: 767px) and (max-height: 740px) { .s-hero__row { margin-top: var(--sp-3); row-gap: var(--sp-4); } }

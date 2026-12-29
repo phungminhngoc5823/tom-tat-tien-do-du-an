@@ -109,3 +109,37 @@
 .s-du-an__demo .icon { transition: transform var(--motion-fast) var(--ease); }
 @media (hover: hover) { .s-du-an__demo:hover { color: var(--c-ink-900); } .s-du-an__demo:hover .icon { transform: translateX(3px); } }
 @media (prefers-reduced-motion: reduce) { .s-du-an__demo .icon { transition: none; } }
+
+/* 29/12 · nút "Xem chi tiết" nổi hơn (Ngọc): viên đặc màu mực thay cho link chữ; "Thử demo" giữ link chữ (phụ).
+   Lớp phủ cả thẻ (::after) vẫn bám vào thẻ vì nút không đặt position. */
+.s-du-an__go.link { min-height: 44px; padding: 0 var(--sp-5); border-radius: var(--r-pill); background: var(--c-accent); color: var(--c-on-accent); text-decoration: none; gap: var(--sp-2); transition: background-color var(--motion-fast) var(--ease); }
+.s-du-an__go.link .icon { color: currentColor; }
+@media (hover: hover) { .s-du-an__card:hover .s-du-an__go.link { background: var(--c-accent-hover); } }
+@media (max-width: 767px) { .s-du-an__go.link { min-height: 48px; } }
+
+/* 29/12 · bộ lọc nhóm năng lực: hàng nút viên trên lưới; < 768 cuộn ngang 1 hàng */
+.s-du-an__filter { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: 0 0 var(--sp-6); }
+.s-du-an__filter[hidden] { display: none; }
+.s-du-an__chip { display: inline-flex; align-items: center; gap: var(--sp-2); min-height: 40px; padding: 0 var(--sp-4); border: 0; border-radius: var(--r-pill); background: var(--c-surface); box-shadow: inset 0 0 0 1px var(--c-line); font: 500 var(--fs-small)/1 var(--font-body); color: var(--c-ink-800); cursor: pointer; transition: background-color var(--motion-fast) var(--ease), box-shadow var(--motion-fast) var(--ease), color var(--motion-fast) var(--ease); }
+.s-du-an__chip .tag { color: inherit; }
+.s-du-an__cnt { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--c-ink-600); }
+.s-du-an__chip:focus-visible { box-shadow: inset 0 0 0 1px var(--c-line), var(--ring-focus); }
+@media (hover: hover) { .s-du-an__chip:hover { box-shadow: inset 0 0 0 1px var(--c-ink-600); } }
+.s-du-an__chip[aria-pressed="true"] { background: var(--c-accent); color: var(--c-on-accent); box-shadow: none; }
+.s-du-an__chip[aria-pressed="true"] .s-du-an__cnt { color: inherit; opacity: .75; }
+.s-du-an__chip[data-f="1"][aria-pressed="true"] { background: var(--n1-50); color: var(--n1-text); box-shadow: inset 0 0 0 1.5px var(--n1-mid); }
+.s-du-an__chip[data-f="2"][aria-pressed="true"] { background: var(--n2-50); color: var(--n2-text); box-shadow: inset 0 0 0 1.5px var(--n2-mid); }
+.s-du-an__chip[data-f="3"][aria-pressed="true"] { background: var(--n3-50); color: var(--n3-text); box-shadow: inset 0 0 0 1.5px var(--n3-mid); }
+.s-du-an__chip[data-f="4"][aria-pressed="true"] { background: var(--n4-50); color: var(--n4-text); box-shadow: inset 0 0 0 1.5px var(--n4-mid); }
+.s-du-an__chip[data-f="5"][aria-pressed="true"] { background: var(--n5-50); color: var(--n5-text); box-shadow: inset 0 0 0 1.5px var(--n5-mid); }
+.s-du-an__card[hidden] { display: none !important; }
+.s-du-an__card.is-in { animation: s-du-an-in 260ms var(--ease) both; }
+@keyframes s-du-an-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (max-width: 767px) {
+  .s-du-an__filter { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(var(--gutter) * -1); padding: 2px var(--gutter); scrollbar-width: none; }
+  .s-du-an__filter::-webkit-scrollbar { display: none; }
+  .s-du-an__chip { flex: none; }
+}
+@media (prefers-reduced-motion: reduce) { .s-du-an__card.is-in { animation: none; } .s-du-an__chip { transition: none; } }
+.s-du-an__head:has(+ .s-du-an__filter) { margin-bottom: var(--sp-8); }
+@media (max-width: 1023px) { .s-du-an__head:has(+ .s-du-an__filter) { margin-bottom: var(--sp-6); } }

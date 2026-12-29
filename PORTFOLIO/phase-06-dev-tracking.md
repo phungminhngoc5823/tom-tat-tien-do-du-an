@@ -516,3 +516,10 @@ PORTFOLIO/
 - **GitHub Pages:** `publish_pages.py` tách ảnh base64 ra `site/img/<băm>.webp` → mỗi trang ~0,5–0,7 MB (trước 1,6–6,9 MB).
 - QA: `qa.py` 5 trang 0 lỗi.
 
+### 29/12 · Hero bỏ avatar · nút "Xem chi tiết" · bộ lọc Dự án (Ngọc yêu cầu)
+- **Hero:** bỏ cả 2 ảnh avatar (lớn ở desktop, tròn nhỏ ở điện thoại). Dòng vai trò "Product · Brand · Growth · Strategy" chuyển vào cột trái của hàng dưới, ngang đoạn giới thiệu (≥ 1024); < 1024 xếp chồng như cũ. `src/img/avatar.webp` vẫn giữ trong repo.
+- **S3 "Xem chi tiết":** từ link chữ gạch chân → nút viên đặc màu mực (`--c-accent`), mũi tên trắng; rê thẻ → nền `--c-accent-hover` + mũi tên trượt. "Thử demo" (thẻ AI) giữ link chữ làm nút phụ. Lớp phủ cả thẻ giữ nguyên.
+- **S3 bộ lọc:** hàng nút viên trên lưới: Tất cả (4) · Product Marketing (2) · Research & Strategy (2) · Growth & Analytics (1) · Brand & CX (1) · Marketing Ops (1) — đúng 5 nhóm năng lực và tag trên thẻ. Nút đang chọn tô màu nhóm (N1–N5 50/mid/text), "Tất cả" màu mực. Lọc theo tag `data-n` của thẻ; thẻ hiện lại có fade 260 ms (tắt khi giảm chuyển động). `aria-pressed`, nhãn nhóm `aria-label` 2 ngôn ngữ, `aria-live` báo số thẻ. Không JS → hàng lọc ẩn, 4 thẻ hiện đủ. < 768: cuộn ngang 1 hàng.
+- **Chữ mới [PROPOSED]:** "Tất cả / All"; aria "Lọc dự án theo nhóm năng lực / Filter projects by capability"; thông báo "Đang hiện {n} dự án / Showing {n} projects".
+- QA trang chủ 0 lỗi; breaks 5 (không đổi).
+
