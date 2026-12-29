@@ -662,11 +662,17 @@ section[id], [data-section] { scroll-margin-top: calc(var(--header-h) + 16px); }
 @media (hover: hover) { .s-du-an__demo:hover { color: var(--c-ink-900); } .s-du-an__demo:hover .icon { transform: translateX(3px); } }
 @media (prefers-reduced-motion: reduce) { .s-du-an__demo .icon { transition: none; } }
 
-/* 29/12 · nút "Xem chi tiết" nổi hơn (Ngọc): viên đặc màu mực thay cho link chữ; "Thử demo" giữ link chữ (phụ).
-   Lớp phủ cả thẻ (::after) vẫn bám vào thẻ vì nút không đặt position. */
-.s-du-an__go.link { min-height: 44px; padding: 0 var(--sp-5); border-radius: var(--r-pill); background: var(--c-accent); color: var(--c-on-accent); text-decoration: none; gap: var(--sp-2); transition: background-color var(--motion-fast) var(--ease); }
+/* 29/12 · nút "Xem chi tiết" nổi hơn (Ngọc): nút viên pastel theo nhóm năng lực đầu tiên của thẻ (Ngọc chọn B, thay bản nút đen);
+   "Thử demo" giữ link chữ (phụ). Lớp phủ cả thẻ (::after) vẫn bám vào thẻ vì nút không đặt position. */
+.s-du-an__card { --go-50: var(--c-alt); --go-line: var(--c-line); --go-text: var(--c-ink-900); }
+.s-du-an__card:has(:is(.s-du-an__tag > .tag:first-child, .s-du-an__tag > .tags__end:first-child > .tag:first-child)[data-n="1"]) { --go-50: var(--n1-50); --go-line: var(--n1-line); --go-text: var(--n1-text); }
+.s-du-an__card:has(:is(.s-du-an__tag > .tag:first-child, .s-du-an__tag > .tags__end:first-child > .tag:first-child)[data-n="2"]) { --go-50: var(--n2-50); --go-line: var(--n2-line); --go-text: var(--n2-text); }
+.s-du-an__card:has(:is(.s-du-an__tag > .tag:first-child, .s-du-an__tag > .tags__end:first-child > .tag:first-child)[data-n="3"]) { --go-50: var(--n3-50); --go-line: var(--n3-line); --go-text: var(--n3-text); }
+.s-du-an__card:has(:is(.s-du-an__tag > .tag:first-child, .s-du-an__tag > .tags__end:first-child > .tag:first-child)[data-n="4"]) { --go-50: var(--n4-50); --go-line: var(--n4-line); --go-text: var(--n4-text); }
+.s-du-an__card:has(:is(.s-du-an__tag > .tag:first-child, .s-du-an__tag > .tags__end:first-child > .tag:first-child)[data-n="5"]) { --go-50: var(--n5-50); --go-line: var(--n5-line); --go-text: var(--n5-text); }
+.s-du-an__go.link { min-height: 44px; padding: 0 var(--sp-5); border-radius: var(--r-pill); background: var(--go-50); color: var(--go-text); box-shadow: inset 0 0 0 1px var(--go-line); text-decoration: none; gap: var(--sp-2); transition: box-shadow var(--motion-fast) var(--ease); }
 .s-du-an__go.link .icon { color: currentColor; }
-@media (hover: hover) { .s-du-an__card:hover .s-du-an__go.link { background: var(--c-accent-hover); } }
+@media (hover: hover) { .s-du-an__card:hover .s-du-an__go.link { box-shadow: inset 0 0 0 1.5px var(--go-text); } }
 @media (max-width: 767px) { .s-du-an__go.link { min-height: 48px; } }
 
 /* 29/12 · bộ lọc nhóm năng lực: hàng nút viên trên lưới; < 768 cuộn ngang 1 hàng */
