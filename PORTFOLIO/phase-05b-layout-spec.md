@@ -1909,3 +1909,7 @@ Wireframe dựng bằng `gen/wf4.py` (scratchpad), ra `wireframe/case-4-a.html` 
 - **Cần sửa thêm khi go-live [NEED CONFIRMATION]:** số "8 trang go-live / 8 trang live" (case 1 + thẻ S3 trang chủ) → 10; link Live cho 3 trang; `qa.py` cập nhật mục đếm tab/ảnh (Đầu ra 6 tab, Ba nhóm 11 ảnh); điện thoại 375: hàng tab Đầu ra cuộn ngang.
 
 - **29/12 (sau):** Ngọc nhắn "Chưa thấy ảnh template DE và no-code" → đã gắn vào trang (Ba nhóm + Đầu ra) với trạng thái theo copy, không ghi Live, số 8 trang live giữ nguyên. Tên tab Đầu ra "DE · Hub page" · "DE · Sub page" · "No-code" là [PROPOSED]. Ảnh làm lại nét hơn (`tools/make_images.py`, nguồn `assets/de-nocode-cho-golive/cap/`). 8 ảnh: **Ngọc cho công khai 29/12**, đã lên repo + GitHub Pages.
+
+## 23. Ref Lula Sites · Gói A · đã thử, giữ bản cũ (29/12)
+
+Gói A (① ảnh tự cuộn thẻ S3 · ② câu dẫn S4 sáng theo cuộn · ④ dải tên S8) dựng thử ở nhánh `thu-goi-a-lulasites`. **Ngọc chọn giữ bản cũ 29/12**: main không đổi, S3 / S4 / S8 giữ như đã duyệt (số đếm và chấm chạy giữ nguyên). Xem `phase-02g-ref-lulasites.md` mục 6.

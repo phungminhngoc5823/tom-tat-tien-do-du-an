@@ -62,3 +62,8 @@ Mỗi section vẫn **tối đa 1 hiệu ứng chính**, có bản tĩnh khi b�
 - **Q-LS3 (④):** Dải tên chạy dùng tên VI "Phùng Minh Ngọc" cho cả 2 ngôn ngữ, hay EN dùng "Minh Ngoc Phung"?
 - **Lưu ý đã chốt:** dải **số liệu** chạy ngang (kiểu R19-1 với số) **không** đề xuất vì trùng "Proof strip" đã bỏ (CLAUDE.md, cấu trúc trang chủ).
 - ① cần ảnh chụp **toàn trang** của các LP (đã có cho LP 1Office, case 3, case 4; Vincom dùng ảnh tài liệu, sẽ cuộn ảnh dài nếu có).
+
+## 6. Kết quả (29/12)
+
+- Ngọc chọn **"Dựng thử Gói A"** → đã dựng ở nhánh `thu-goi-a-lulasites` (commit `728a846`: ảnh tự cuộn trên 4 thẻ S3, câu dẫn S4 sáng theo cuộn, dải tên chạy ở S8; QA 0 lỗi). Chi tiết bản thử nằm ở nhánh đó.
+- **Ngọc chọn giữ bản cũ (29/12).** Main giữ nguyên, không gộp, link GitHub Pages không đổi. Q-LS1–3 đóng. Không làm lại Gói A / Gói B trừ khi Ngọc yêu cầu; nhánh thử giữ để tham khảo.
