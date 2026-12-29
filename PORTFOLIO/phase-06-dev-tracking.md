@@ -499,3 +499,9 @@ PORTFOLIO/
 - 29/12 · **Chuốt bản EN (Humanizer):** soát ≈ 470 mục EN, đề xuất 22 câu → `phase-04c-en-humanizer.md`, chờ Ngọc duyệt; chưa áp vào trang.
 - 29/12 · **DE Templates + No-code:** Ngọc gửi 3 template đã duyệt; chốt gắn vào thẻ AI & No-code + Đầu ra case 1, **chờ go-live** mới đưa lên. Ảnh, section sửa sẵn và bản xem trước nằm ngoài repo (`assets/de-nocode-cho-golive/`, `wireframe/case1-de-nocode-golive.html`); spec `phase-05b` mục 22.
 - 29/12 · **Ngọc duyệt cả 22 câu EN** → đã áp (`phase-04-copy-en.md` v1.1, `en-dict.tsv`, 15 section qua `i18n_en.py --write`; chỉ đổi `data-en`). QA 5 trang 0 lỗi; breaks EN chỉ còn 6 chỗ cột hẹp đã chốt giữ 26/12.
+
+### 29/12 · GitHub Pages (N-6)
+- Ngọc yêu cầu "update github và tạo link". `tools/publish_pages.py`: dist/ → site/ (gitignored), đổi 39 link "/case/x" sang đường dẫn tương đối (giữ chuỗi "/case/" cho case-panel), thêm `.nojekyll`. Thử ở thư mục con giả lập: panel, link giữa các case, link về trang chủ đều chạy, không lỗi 404.
+- Đã đẩy nhánh `gh-pages` (chỉ chứa 6 file HTML đã build, commit `1a4b82f`). Bật Pages qua API bị proxy chặn → Ngọc bật ở Settings → Pages (Deploy from a branch · `gh-pages` · `/ (root)`). Link: https://phungminhngoc5823.github.io/tom-tat-tien-do-du-an/
+- Cập nhật lần sau: build.py → publish_pages.py → chép site/ vào worktree nhánh gh-pages → commit → push.
+

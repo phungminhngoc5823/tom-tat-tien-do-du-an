@@ -1,5 +1,6 @@
 # Bản build (tạo lại bằng tools/build.py và tools/export_standalone.py)
 PORTFOLIO/dist/
+PORTFOLIO/site/
 PORTFOLIO/export/
 
 # Không đưa lên repo công khai (Ngọc chọn 25/12): ảnh gốc nội bộ chưa che (D12), wireframe các vòng S-a, ảnh ref website khác
