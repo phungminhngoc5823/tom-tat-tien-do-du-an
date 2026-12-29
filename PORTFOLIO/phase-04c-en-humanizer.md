@@ -1,6 +1,6 @@
 # Portfolio Website — PHASE 04c: CHUỐT VĂN PHONG BẢN EN (Humanizer)
 
-**Ngày:** 29/12/2026 · **Phiên bản:** v0.1 · **Trạng thái:** `[PROPOSED]` chờ Ngọc duyệt. Chưa áp vào trang (bản vá để sẵn ngoài repo).
+**Ngày:** 29/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** **Ngọc duyệt cả 22 câu (29/12), đã áp** vào `phase-04-copy-en.md` v1.1 + `en-dict.tsv` + 5 trang. QA 5 trang 0 lỗi; breaks EN: trang chủ, case LP, case AI 0; case Vincom 5 + case Lead gen 1 là 6 chỗ cột hẹp đã chốt giữ nguyên (26/12), không do lần sửa này.
 **Phạm vi:** soát toàn bộ cột EN của `src/en-dict.tsv` (≈ 470 mục, 5 trang) theo skill Humanizer. Chỉ sửa văn phong; giữ nguyên số liệu, tên riêng, claim, nhãn, alt ảnh. Không đổi bản Việt.
 **Kết quả:** 22 câu đề xuất sửa; các mục còn lại giữ nguyên (nhãn, tiêu đề ngắn, alt ảnh đã ổn).
 **Sau khi duyệt:** áp vào `phase-04-copy-en.md` + `en-dict.tsv` → `tools/i18n_en.py --write` → build → QA `?lang=en`.

@@ -498,3 +498,4 @@ PORTFOLIO/
 - 29/12 · Ngọc chọn **quay về bản cũ**, không dựng H2. Main không đổi code.
 - 29/12 · **Chuốt bản EN (Humanizer):** soát ≈ 470 mục EN, đề xuất 22 câu → `phase-04c-en-humanizer.md`, chờ Ngọc duyệt; chưa áp vào trang.
 - 29/12 · **DE Templates + No-code:** Ngọc gửi 3 template đã duyệt; chốt gắn vào thẻ AI & No-code + Đầu ra case 1, **chờ go-live** mới đưa lên. Ảnh, section sửa sẵn và bản xem trước nằm ngoài repo (`assets/de-nocode-cho-golive/`, `wireframe/case1-de-nocode-golive.html`); spec `phase-05b` mục 22.
+- 29/12 · **Ngọc duyệt cả 22 câu EN** → đã áp (`phase-04-copy-en.md` v1.1, `en-dict.tsv`, 15 section qua `i18n_en.py --write`; chỉ đổi `data-en`). QA 5 trang 0 lỗi; breaks EN chỉ còn 6 chỗ cột hẹp đã chốt giữ 26/12.

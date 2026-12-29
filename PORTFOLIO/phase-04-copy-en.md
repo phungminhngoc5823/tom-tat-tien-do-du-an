@@ -1,6 +1,6 @@
 # Portfolio Website — PHASE 04: COPY BẢN EN (trang chủ + 4 trang case)
 
-**Ngày:** 26/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** **Ngọc duyệt nháp 26/12** ("Duyệt nháp EN"), **đã gắn vào trang** (L8, 26/12), **Ngọc duyệt bản EN trên trang 26/12**. Thay thế v0.1 nháp.
+**Ngày:** 26/12/2026 · **Phiên bản:** v1.1 (29/12: chuốt 22 câu theo Humanizer, Ngọc duyệt, chi tiết `phase-04c-en-humanizer.md`) · **Trạng thái:** **Ngọc duyệt nháp 26/12** ("Duyệt nháp EN"), **đã gắn vào trang** (L8, 26/12), **Ngọc duyệt bản EN trên trang 26/12**. Thay thế v0.1 nháp.
 **Gắn vào trang:** từ điển `src/en-dict.tsv` (VI ⇥ EN, soạn từ file này) + `python3 -I tools/i18n_en.py --write` ghi `data-en` / `data-en-{alt,aria-label,title}` vào `src/sections/*.html`. Sửa chữ EN: sửa ở đây, sửa dòng tương ứng trong `en-dict.tsv`, chạy lại công cụ rồi build.
 **Nguồn:** `phase-04-copy-vi.md` v4.1 (cùng thứ tự, cùng mã S/K). Bản EN bám sát nghĩa bản Việt: không thêm claim, không thêm số, không đổi cấu trúc.
 **Sau khi duyệt:** đổ vào `data-en` của từng section (bước L8 trong `prompts-claude-code.md`), rồi kiểm tra xuống dòng ở 6 cỡ với `?lang=en`.
@@ -43,7 +43,7 @@
 - Chữ lớn: **Marketing**
 - Dòng vai trò: Product · Brand · Growth · Strategy
 - Đoạn giới thiệu:
-  > I currently work in Product Marketing at 1Office. Before that, I handled brand communication and social media for the Vincom Retail mall chain. In both B2B and B2C, my goal is the same: get the message across so customers see clearly which of their problems the product solves.
+  > I currently work in Product Marketing at 1Office. Before that, I handled brand communication and social media for the Vincom Retail mall chain. B2B or B2C, my goal is the same: a message clear enough that customers see which of their problems the product solves.
 - Nút: View projects
 
 ## S3 · DỰ ÁN
@@ -54,7 +54,7 @@
 
 ### ★ 1 · 1Office landing page system
 - **Tag:** Product Marketing · Research & Strategy · B2B · 2026
-- **Problem:** A multi-product platform needs a dedicated page that answers each customer group's specific questions.
+- **Problem:** A multi-product platform needs a page for each customer group that answers that group's own questions.
 - **Role:** Research, positioning & messaging, master layout, copywriting, HTML demo.
 - **Results:** 8 pages live · 10 demos in ~5 weeks · 4 shared master layouts
 - **Highlight:** Benchmarked 44 competitor landing pages before locking the framework for each category.
@@ -71,7 +71,7 @@
 
 ### 3 · AI for Sales & Marketing
 - **Tag:** Product Marketing · Research & Strategy · B2B · 2026
-- **Problem:** Shorten the path from prospect to sales: automated product advice, a new lead channel, and the right customers prioritised.
+- **Problem:** Shorten the path from prospect to sales: automated product advice, a new lead channel, and a way to put the right customers first.
 - **Role:** Chatbot knowledge base, survey content, lead scoring criteria.
 - **Results:** 1AI chatbot advising visitors on the website · AI Readiness survey from questionnaire to report · ICP Scoring in use since 07/2026
 - **Highlight:** 3 demos you can try right inside the case.
@@ -81,11 +81,11 @@
 - **Problem:** One message has to travel through 6 channels, each with its own format, and still bring in leads that fit the ICP.
 - **Role:** Social & Ads content, landing pages, ABM email sequences, SEO, lead screening in the CRM.
 - **Results:** An average of **358** L1 leads per campaign · **3** industry campaigns · **6** content channels
-- **Highlight:** ABM email sequences built end to end, from the confirmation email to nurture by customer group.
+- **Highlight:** ABM email sequences built end to end, from the confirmation email to nurture emails for each customer group.
 
 ## S4 · CÁCH LÀM
 - **H2:** How I run a project
-- **Sub:** Landing page, campaign or content project, I follow the same 5 steps.
+- **Sub:** Whether it's a landing page, a campaign or a content project, I follow the same 5 steps.
 - *(Nhãn bước)* Step 01 … Step 05
 
 | # | Bước | Nội dung | Ví dụ |
@@ -93,8 +93,8 @@
 | 1 | Goals & inputs | Clarify goals, KPIs, audience and resources; lock the scope before execution. | KPI: ICP-fit leads for each campaign |
 | 2 | Research | ICP, pain points, customer insight and competitive benchmark. | **44** competitor landing pages · **6** pain points shared by ≥ 3 ICPs |
 | 3 | Strategy | Positioning, key message, and channel and format choices for each customer group. | **4** master layouts by category · Campaign topics based on Labour Code changes |
-| 4 | Execution | Deliver content, landing pages and campaigns; use AI and automation to save time. | Demo on the same day as the input · Auto-post for **91** fanpages |
-| 5 | QA & optimize | Check quality, handle feedback, track results and adjust for the next round. | **29** pieces of feedback in one round · Monthly creator report |
+| 4 | Execution | Deliver content, landing pages and campaigns; use AI and automation to save time. | Demo ready the day the input arrives · Auto-post for **91** fanpages |
+| 5 | QA & optimize | Check quality, handle feedback, track results and adjust for the next round. | **29** feedback items in one round · Monthly creator report |
 
 ## S5 · NĂNG LỰC
 - **H2:** What I do well
@@ -105,7 +105,7 @@
 |---|---|---|---|
 | N1 | Research & Strategy | ICP research, pain point mapping, competitive analysis. | ICP research guideline · Pain points synthesised from sales materials · Benchmark of **44** landing pages |
 | N2 | Product Marketing | Positioning, messaging and claim control for B2B SaaS products. | Positioning for **11** landing pages · Claim and data source control · 1AI chatbot knowledge base |
-| N3 | Growth & Analytics | Lead generation, tracking and data-driven optimisation. | 6-channel content for lead gen · Lead tracking by source · Monthly creator report |
+| N3 | Growth & Analytics | Lead generation, tracking and optimisation based on data. | 6-channel content for lead gen · Lead tracking by source · Monthly creator report |
 | N4 | Brand & Customer Experience | Cross-channel brand consistency, customer journey. | Customer journey for malls · AREA 2025 proposal & deck · Digital Employee character set |
 | N5 | Marketing Ops & Automation | Workflow automation, standardised operating processes. | Make.com for fanpages · Mall implementation deck · Landing page review process |
 
@@ -115,7 +115,7 @@
 - **H2:** About me
 - **Sub:** Background, principles and experience.
 - **Giới thiệu:**
-  > I graduated in Brand Management from VNU Hanoi. Most recently, I have been a Product Marketing Executive at 1Office, responsible for positioning and messaging for B2B SaaS products, and from there building landing pages, lead generation content and AI tools that support sales. Before that, I spent a year on brand communication and social media for the Vincom Retail mall chain, managing everything from owned media and campaigns to the content operations process.
+  > I graduated in Brand Management from VNU Hanoi. I'm now a Product Marketing Executive at 1Office, where I handle positioning and messaging for B2B SaaS products and build the landing pages, lead generation content and AI tools that help sales. Before that, I spent a year on brand communication and social media for the Vincom Retail mall chain, covering owned media, campaigns and the content operations process.
 
 **Working principles**
 
@@ -123,7 +123,7 @@
 |---|---|---|
 | 01 | Professional | Agree on the brief, deadline and scope clearly, and flag issues early so we can adjust in time. |
 | 02 | Clear communication | Keep conversations short and focused, and always end with a clearly agreed output. |
-| 03 | Win-win collaboration | Clarify each side's goals to find the most effective way of working together. |
+| 03 | Win-win collaboration | Clarify what each side needs, then agree on a way of working that suits both. |
 | 04 | Standardised processes | Template and automate repetitive work to save time and raise output. |
 
 **Education:** Bachelor of Brand Management · VNU Hanoi · GPA 3.6 · 09/2021 – 07/2025
@@ -166,7 +166,7 @@ Phùng Minh Ngọc · phungminhngoc5823@gmail.com · © 2026
 - **3 số:** **11** landing pages · 3 groups: Product, Solution, AI & No-code | **4** master layouts · Product, Use case, Solution, Capability | **8** pages live · 10 demos in ~5 weeks
 
 ### K2 · Bài toán & vai trò
-> 1Office is a business management platform with many modules, serving many company sizes and industries, but the old pages spoke in general terms and did not answer each ICP's specific questions. During the website restructure, each page had to answer one question for one group of readers, keep positioning consistent across the system and lead to a demo sign-up.
+> 1Office is a business management platform with many modules, used by companies of many sizes and industries. The old pages spoke in general terms and didn't answer the questions each ICP actually asks. In the website restructure, each page had to answer one question for one group of readers, stay consistent with the positioning across the system and lead to a demo sign-up.
 - **My role:** research · positioning & messaging · master layout · copywriting · HTML demo · QA before handover
 - **Worked with:** PMM manager reviewed positioning and content · product development team published to the website
 
@@ -212,8 +212,8 @@ Phùng Minh Ngọc · phungminhngoc5823@gmail.com · © 2026
 ### K5 · Kết quả & bài học
 - **Results by page:** 1CRM: the reference page for later Product pages, internal QA 77 → 86/100 🟢 · 1SIGN: first demo on the same day as the input 🟢 · SME: Hero rewritten from 6 pain points shared by ≥ 3 ICPs 🟢 · Conversion after go-live [PENDING]
 - **Lessons:**
-  - **Positioning first, layout second.** A page that tries to cover many problems gets thin in the middle. Each page should answer one question for one group of readers.
-  - **Standardise the framework to spend time on messaging.** With a master layout per category, each new page only has to solve positioning, not redesign the structure.
+  - **Positioning first, layout second.** A page that tries to cover many problems ends up thin on all of them. Each page should answer one question for one group of readers.
+  - **Standardise the framework so the time goes into messaging.** With a master layout per category, each new page only has to solve positioning, not redesign the structure.
   - **Claim control is part of positioning.** In B2B SaaS, one figure without a clear source can weaken trust in the whole page.
 
 ### K6 · Điều hướng
@@ -246,7 +246,7 @@ Client proposals, partnership proposals, and the presentation deck for the AREA 
 Customer journey · an operating flow with a check step where PG staff hand over to mall management · training script · an implementation deck shared by 14 malls.
 
 **④ Social automation** [DEMO]
-- **Problem:** Posting one update to 91 fanpages took about half a day, with each mall having its own tenants and schedule.
+- **Problem:** Posting one update to 91 fanpages took about half a day, since each mall has its own tenants and schedule.
 - **Try it:** Pick a sample brief (tenant, programme, channel) → see AI write a caption for each channel → see the posting and post-publish workflow.
 - **Logic behind it:** A Make.com + AI workflow: write captions, post, edit and pin comments for each mall and tenant.
 - **My part:** Built the multi-channel content logic and the automated flow for posting, editing and pinning comments.
@@ -262,9 +262,9 @@ Customer journey · an operating flow with a check step where PG staff hand over
 |---|---|
 | Shared results (not personal) | V-Creator 2.4 billion+ views, 40,000+ videos 🔵 · Vincom Retail won the AREA Green Leadership 2025 award 🔵 |
 - **Lessons:**
-  - **At chain scale, a standard process is what lets content travel.** Automate the repeatable parts and the team has time for the creative parts, while 91 fanpages stay in sync.
+  - **At chain scale, content needs a standard process to reach every mall.** Automate the repeatable parts and the team has time for the creative parts, while 91 fanpages stay in sync.
   - **Multi-site campaigns succeed or fail at handover.** Operating materials must be clear enough for 14 locations to do the same thing without asking again.
-  - **Proposals and decks are brand communication too.** Writing for a partner or an awards jury needs the same thinking: what does the reader need to make a decision.
+  - **Proposals and decks are brand communication too.** Writing for a partner or an awards jury comes down to the same question: what does the reader need to make a decision?
 
 ### K6 · Điều hướng
 Next project: AI for Sales & Marketing → · All projects · Email me
@@ -294,10 +294,10 @@ Next project: AI for Sales & Marketing → · All projects · Email me
 - **My part:** Designed prompts, compiled product documents into a knowledge base and built conversation flows for 1AI.
 
 **02 · AI Readiness Snapshot** [DEMO]
-- **Problem:** A new lead magnet was needed that could also measure a company's AI readiness.
+- **Problem:** The team needed a new lead magnet that could also measure a company's AI readiness.
 - **Try it:** Answer a short 4-step survey → get a snapshot of AI readiness · Nút: View sample report.
 - **Logic behind it:** Answers are combined into an AI maturity level, a capability overview and suggested next steps.
-- **My part:** Involved from the questionnaire and report visualisation to preparing handover and distribution content.
+- **My part:** Worked on everything from the questionnaire and report visuals to the handover and distribution content.
 
 **03 · ICP Scoring Simulator** [DEMO]
 - **Problem:** Sales needs to know which customers to prioritise.
@@ -313,8 +313,8 @@ Next project: AI for Sales & Marketing → · All projects · Email me
 ### K5 · Kết quả & bài học
 - **Results:** 1AI chatbot live on the website · AI Readiness fully handed over · ICP Scoring in use since 07/2026.
 - **Lessons:** *(Ngọc xác nhận bản Việt 28/12)*
-  - **A chatbot is only as good as its knowledge base.** Rewrite documents around customer questions, one idea per entry, with product limits stated clearly, and the chatbot answers correctly. At heart it is still positioning and messaging; the first reader just happens to be AI.
-  - **A lead magnet has to give value first.** Companies take the survey to get an assessment of themselves; the data for 1Office comes along with it.
+  - **A chatbot is only as good as its knowledge base.** Rewrite documents around customer questions, one idea per entry, with product limits stated clearly, and the chatbot answers correctly. It is still positioning and messaging work; the first reader just happens to be an AI.
+  - **A lead magnet has to give value first.** Companies take the survey to get an assessment of themselves, and 1Office gets the data along the way.
   - **A scoring model only matters if sales trusts and uses it.** Criteria need updating with real data and must be simple enough for sales to check against.
 
 ### K6 · Điều hướng
@@ -333,7 +333,7 @@ Next project: Multi-channel B2B lead gen → · All projects · ← Back to home
 - *(Chú thích ảnh)* Facebook Ads · Labour Code · Landing page · Construction · ABM email · Manufacturing
 
 ### K2 · Bài toán & vai trò
-> The Marketing team runs a lead gen campaign every month, each using an industry ebook as the lead magnet. Leads need to be not just enough in number but a fit for the ICP; the hardest part is keeping one message consistent across many channels, each with its own format and level of interest.
+> The Marketing team runs a lead gen campaign every month, each using an industry ebook as the lead magnet. Leads have to fit the ICP, not just hit a number. The hardest part is keeping one message consistent across many channels, each with its own format and its own level of reader interest.
 - **3 campaigns I wrote content for:** Controlling progress and costs in construction projects (Construction – Contracting) · Workforce Management Playbook – Managing factory staff (Manufacturing) · Labour Code 2026 compliance review
 - **Worked with:** Digital team ran the ads · Sales took over screened leads
 
@@ -349,7 +349,7 @@ Next project: Multi-channel B2B lead gen → · All projects · ← Back to home
 | **SEO** | Bring long-term traffic | Answer what readers are searching for | SEO articles on the campaign topic |
 | **CRM** | Screen before handing to sales | — | Lead qualification by ICP criteria, lead tracking by source |
 
-**Choosing the topic:** campaign topics tie to ICP industries, best-selling modules and legal changes. For example, the Labour Code campaign tied to HRM (the best-selling module) and the labour regulations changing in 2026.
+**Choosing the topic:** campaign topics tie to ICP industries, best-selling modules and legal changes. For example, the Labour Code campaign was built around HRM (the best-selling module) and the labour rules changing in 2026.
 - *(Giao diện)* View samples ↓
 
 ### K4 · Đầu ra
