@@ -488,3 +488,6 @@ PORTFOLIO/
 
 ### 29/12 · M2+ → quay về bản cũ
 - Ngọc xem M2+ (nhánh `m2plus`, commit `e922355`) và chọn quay về bản cũ. Main không đổi code; build lại từ main: trang chủ qa 0 / breaks 0. Bản xuất 1 file từ main: `export/portfolio-standalone-20261229.html` (`portfolio-standalone-20261228.html` đã chép lại từ bản sao lưu trước M2+).
+
+### 29/12 · Audit 3 skill
+- `phase-02f-audit-3-skill.md`: scrollshot 11 mốc (không lỗi chặn, 8,2 màn hình), audit giao diện, soát copy; đề xuất H1 / H2 ⭐ / H3, chờ Ngọc chọn. Chưa đổi code.
