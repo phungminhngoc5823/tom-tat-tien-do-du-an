@@ -485,3 +485,6 @@ PORTFOLIO/
 - 28/12 · Ngọc duyệt nút "Thử demo"; chốt **chờ đủ ảnh và số** (S7, Conversion case 1, LP Luật Lao động case 4) rồi mới làm L10 phần 2, không ẩn tạm.
 - 28/12 · **Ref R17 mailawork.com:** Ngọc thấy port hiện tại nhàm, nhiều chữ. Mở host mailawork.com (Ngọc duyệt), chụp 5 trang + tương tác → `phase-02d-ref-mailawork.md` (phân tích, đối chiếu: trang chủ 1.116 chữ / 8,2 màn so với ref 40–140 chữ / 1 màn; đề xuất M1 gọn chữ + giọng chữ · M2 ⭐ thêm vật thể riêng ở Hero / Dự án / Liên hệ · M3 đổi cấu trúc). Artifact ref thứ hai: "not found", chờ Ngọc chia sẻ lại.
 - 28/12 · **Ref R18 (port Huỳnh Mai Trân, file zip):** giải nén vào scratchpad, chụp 1440/390, đo chữ: trang chủ Ngọc 135 chữ/màn, ảnh 7%; R18 39 chữ/màn, ảnh 31%. → `phase-02e-ref-mai-tran.md`, đóng Q-R17-2, thêm mức M2+ (nền theo màu dự án + tương tác nghề trên thẻ S3). Chờ Ngọc chọn M1/M2/M2+/M3.
+
+### 29/12 · M2+ → quay về bản cũ
+- Ngọc xem M2+ (nhánh `m2plus`, commit `e922355`) và chọn quay về bản cũ. Main không đổi code; build lại từ main: trang chủ qa 0 / breaks 0. Bản xuất 1 file từ main: `export/portfolio-standalone-20261229.html` (`portfolio-standalone-20261228.html` đã chép lại từ bản sao lưu trước M2+).

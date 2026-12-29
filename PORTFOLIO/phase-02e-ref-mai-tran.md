@@ -1,6 +1,6 @@
 # Portfolio Website — PHASE 02e: REF THỨ HAI (PORT HUỲNH MAI TRÂN) & KẾT LUẬN CHUNG 2 REF
 
-**Ngày:** 28/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** chờ Ngọc chọn mức thay đổi (M1 / M2 / **M2+** / M3)
+**Ngày:** 28/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** đã thử M2+ ở nhánh `m2plus` (28/12) → **Ngọc chọn quay về bản cũ (29/12)**; main giữ nguyên
 **Nối tiếp:** `phase-02d-ref-mailawork.md` (R17, đã phân tích mailawork.com và đề xuất M1 / M2 / M3). Tài liệu này trả lời Q-R17-2: ref thứ hai là file zip Ngọc gửi 28/12 ("Portfolio Huỳnh Mai Trân · Digital Marketing (Copy)", một trang HTML + 66 ảnh).
 **Mã ref:** R18 (thêm vào bảng `phase-02b`). **Ảnh:** `refs/mai-tran/` (1440, cắt 6 đoạn) · ảnh chụp thêm mailawork (bản xem nhanh, tủ mở, sách mở, thẻ lật): `refs/mailawork/them-2812/`. Hai thư mục không lên repo.
 **Cách xem:** file zip giải nén vào scratchpad, chỉ mở trong trình duyệt không mạng ngoài (trừ font Google). Không chép thông tin liên hệ cá nhân của chủ port vào tài liệu.
@@ -86,4 +86,5 @@ Không mượn: nhân vật vẽ tay, font tròn có bóng, trồng hoa / cho s�
 - **Q-R17-1 (cập nhật):** Chọn M1 / M2 / **M2+** / M3?
 - **Q-R17-2:** ✅ đóng 28/12, ref thứ hai là file zip (R18).
 - **Q-R17-3:** (nếu M1 trở lên) Đồng ý cắt Bài toán / Vai trò khỏi thẻ trang chủ (vẫn còn trong trang case)?
-- **Q-R18-1:** (nếu M2+) Đồng ý cho nền khối S3 đổi theo họ pastel của dự án (đổi cách dùng token)?
+- **Kết quả 29/12:** M2+ đã dựng thử ở nhánh `m2plus` (commit `e922355`: tiêu đề trộn nghiêng, thẻ brief Hero, S3 4 hồ sơ có tương tác, tem chép email; spec ghi trong nhánh đó, `phase-05b` mục 20). Ngọc xem và **chọn quay về bản cũ**. Q-R17-1, Q-R18-1 đóng (không áp). Nhánh `m2plus` giữ lại để tham khảo, không gộp vào main.
+- **Q-R18-1 (đóng 29/12, không áp):** (nếu M2+) Đồng ý cho nền khối S3 đổi theo họ pastel của dự án (đổi cách dùng token)?

@@ -1,6 +1,6 @@
 # Portfolio Website — PHASE 02d: REF MAILAWORK & ĐỐI CHIẾU BẢN HIỆN TẠI
 
-**Ngày:** 28/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** chờ Ngọc chọn mức thay đổi (M1 / M2 / M3)
+**Ngày:** 28/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** đóng 29/12: đã thử M2+ (xem `phase-02e`), Ngọc chọn quay về bản cũ
 **Nguồn:** Ngọc gửi 28/12 hai portfolio tham khảo: `mailawork.com` (đã phân tích) và một artifact claude.ai (**chưa mở được**: công cụ báo "not found", có thể artifact chưa chia sẻ với tài khoản này).
 **Ảnh:** `refs/mailawork/` (chụp 1440 × 900 và điện thoại 390; thư mục không lên repo). Ảnh đặt cạnh nhau: `refs/mailawork/so-sanh.png`.
 **Mã ref:** R17 (thêm vào bảng `phase-02b`).

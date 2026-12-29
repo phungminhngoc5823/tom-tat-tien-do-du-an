@@ -1,5 +1,5 @@
-# Breaks report · dist/case/ai-sales-marketing/index.html
-**Chạy:** 28/12/2026 03:02 · cỡ 1440,1280,1024,768,375,320 · ngôn ngữ vi,en
+# Breaks report · dist/index.html
+**Chạy:** 29/12/2026 07:16 · cỡ 1440,1280,1024,768,375,320 · ngôn ngữ vi,en
 
 | Ngôn ngữ | Cỡ | Loại | Phần tử | Chữ | Chi tiết |
 |---|---|---|---|---|---|
