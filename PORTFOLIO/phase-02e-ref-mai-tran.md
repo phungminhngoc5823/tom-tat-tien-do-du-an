@@ -86,5 +86,5 @@ Không mượn: nhân vật vẽ tay, font tròn có bóng, trồng hoa / cho s�
 - **Q-R17-1 (cập nhật):** Chọn M1 / M2 / **M2+** / M3?
 - **Q-R17-2:** ✅ đóng 28/12, ref thứ hai là file zip (R18).
 - **Q-R17-3:** (nếu M1 trở lên) Đồng ý cắt Bài toán / Vai trò khỏi thẻ trang chủ (vẫn còn trong trang case)?
-- **Kết quả 29/12:** M2+ đã dựng thử ở nhánh `m2plus` (commit `e922355`: tiêu đề trộn nghiêng, thẻ brief Hero, S3 4 hồ sơ có tương tác, tem chép email; spec ghi trong nhánh đó, `phase-05b` mục 20). Ngọc xem và **chọn quay về bản cũ**. Q-R17-1, Q-R18-1 đóng (không áp). Nhánh `m2plus` giữ lại để tham khảo, không gộp vào main.
+- **Kết quả 29/12:** M2+ đã dựng thử ở nhánh `m2plus` (commit `e922355`: tiêu đề trộn nghiêng, thẻ brief Hero, S3 4 hồ sơ có tương tác, tem chép email; spec ghi trong nhánh đó, `phase-05b` mục 20). Ngọc xem và **chọn quay về bản cũ**. Q-R17-1, Q-R18-1 đóng (không áp). Nhánh `m2plus`: Ngọc yêu cầu xoá 29/12.
 - **Q-R18-1 (đóng 29/12, không áp):** (nếu M2+) Đồng ý cho nền khối S3 đổi theo họ pastel của dự án (đổi cách dùng token)?

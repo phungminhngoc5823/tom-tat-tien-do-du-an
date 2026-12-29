@@ -1867,4 +1867,4 @@ Wireframe dựng bằng `gen/wf4.py` (scratchpad), ra `wireframe/case-4-a.html` 
 
 ## 20. M2+ · đã thử, quay về bản cũ (28–29/12)
 - 28/12 dựng thử M2+ (`phase-02e`) ở nhánh `m2plus` (commit `e922355`; spec chi tiết nằm ở mục 20 trong nhánh đó; ảnh so sánh `qa/m2plus-truoc-sau.png`, bản xuất `export/portfolio-M2plus-20261228.html`, cả hai không lên repo).
-- **29/12 Ngọc chọn "Quay về bản cũ".** Main giữ nguyên như commit `1f63c60` (= nhánh `ban-truoc-m2plus-2812`); không đổi token, font, section nào. Nhánh `m2plus` giữ để tham khảo, không gộp.
+- **29/12 Ngọc chọn "Quay về bản cũ".** Main giữ nguyên như commit `1f63c60` (= nhánh `ban-truoc-m2plus-2812`); không đổi token, font, section nào. Nhánh `m2plus`: Ngọc yêu cầu xoá (29/12); đã xoá ở máy, xoá trên GitHub chờ Ngọc cho phép.
