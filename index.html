@@ -540,6 +540,16 @@ section[id], [data-section] { scroll-margin-top: calc(var(--header-h) + 16px); }
   .s-hero__intro { line-height: 1.5; }
 }
 
+/* 29/12 · bỏ avatar (Ngọc): dòng vai trò nằm cột trái của hàng dưới, ngang hàng đoạn giới thiệu; < 1024 xếp chồng như cũ */
+.s-hero__row .s-hero__roles { grid-column: 1; grid-row: 1; align-self: start; margin: 0; }
+.s-hero__row { margin-top: var(--sp-6); }
+@media (max-width: 1023px) {
+  .s-hero__row { row-gap: var(--sp-6); }
+  .s-hero__row .s-hero__roles, .s-hero__body { grid-column: 1; grid-row: auto; }
+}
+@media (max-width: 767px) { .s-hero__row { margin-top: var(--sp-4); row-gap: var(--sp-5); } }
+@media (max-width: 767px) and (max-height: 740px) { .s-hero__row { margin-top: var(--sp-3); row-gap: var(--sp-4); } }
+
 /* S3 · Dự án · Bước 2b (25/12, Ngọc chọn C): lưới 2 × 2 đều, 4 thẻ cùng 7 trường. Chỉ dùng token L4.
    Màu thương hiệu dự án chỉ nằm trong vùng ảnh (1Office cam–đào · 1AI xanh–tím · Lead gen xanh 1Office · Vincom hồng N4);
    chữ, tag, nút giữ màu mực. Thẻ ★ có thêm nền cam–trắng cho cả thẻ. Spec: phase-05b mục 13. */
@@ -651,6 +661,40 @@ section[id], [data-section] { scroll-margin-top: calc(var(--header-h) + 16px); }
 .s-du-an__demo .icon { transition: transform var(--motion-fast) var(--ease); }
 @media (hover: hover) { .s-du-an__demo:hover { color: var(--c-ink-900); } .s-du-an__demo:hover .icon { transform: translateX(3px); } }
 @media (prefers-reduced-motion: reduce) { .s-du-an__demo .icon { transition: none; } }
+
+/* 29/12 · nút "Xem chi tiết" nổi hơn (Ngọc): viên đặc màu mực thay cho link chữ; "Thử demo" giữ link chữ (phụ).
+   Lớp phủ cả thẻ (::after) vẫn bám vào thẻ vì nút không đặt position. */
+.s-du-an__go.link { min-height: 44px; padding: 0 var(--sp-5); border-radius: var(--r-pill); background: var(--c-accent); color: var(--c-on-accent); text-decoration: none; gap: var(--sp-2); transition: background-color var(--motion-fast) var(--ease); }
+.s-du-an__go.link .icon { color: currentColor; }
+@media (hover: hover) { .s-du-an__card:hover .s-du-an__go.link { background: var(--c-accent-hover); } }
+@media (max-width: 767px) { .s-du-an__go.link { min-height: 48px; } }
+
+/* 29/12 · bộ lọc nhóm năng lực: hàng nút viên trên lưới; < 768 cuộn ngang 1 hàng */
+.s-du-an__filter { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: 0 0 var(--sp-6); }
+.s-du-an__filter[hidden] { display: none; }
+.s-du-an__chip { display: inline-flex; align-items: center; gap: var(--sp-2); min-height: 40px; padding: 0 var(--sp-4); border: 0; border-radius: var(--r-pill); background: var(--c-surface); box-shadow: inset 0 0 0 1px var(--c-line); font: 500 var(--fs-small)/1 var(--font-body); color: var(--c-ink-800); cursor: pointer; transition: background-color var(--motion-fast) var(--ease), box-shadow var(--motion-fast) var(--ease), color var(--motion-fast) var(--ease); }
+.s-du-an__chip .tag { color: inherit; }
+.s-du-an__cnt { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--c-ink-600); }
+.s-du-an__chip:focus-visible { box-shadow: inset 0 0 0 1px var(--c-line), var(--ring-focus); }
+@media (hover: hover) { .s-du-an__chip:hover { box-shadow: inset 0 0 0 1px var(--c-ink-600); } }
+.s-du-an__chip[aria-pressed="true"] { background: var(--c-accent); color: var(--c-on-accent); box-shadow: none; }
+.s-du-an__chip[aria-pressed="true"] .s-du-an__cnt { color: inherit; opacity: .75; }
+.s-du-an__chip[data-f="1"][aria-pressed="true"] { background: var(--n1-50); color: var(--n1-text); box-shadow: inset 0 0 0 1.5px var(--n1-mid); }
+.s-du-an__chip[data-f="2"][aria-pressed="true"] { background: var(--n2-50); color: var(--n2-text); box-shadow: inset 0 0 0 1.5px var(--n2-mid); }
+.s-du-an__chip[data-f="3"][aria-pressed="true"] { background: var(--n3-50); color: var(--n3-text); box-shadow: inset 0 0 0 1.5px var(--n3-mid); }
+.s-du-an__chip[data-f="4"][aria-pressed="true"] { background: var(--n4-50); color: var(--n4-text); box-shadow: inset 0 0 0 1.5px var(--n4-mid); }
+.s-du-an__chip[data-f="5"][aria-pressed="true"] { background: var(--n5-50); color: var(--n5-text); box-shadow: inset 0 0 0 1.5px var(--n5-mid); }
+.s-du-an__card[hidden] { display: none !important; }
+.s-du-an__card.is-in { animation: s-du-an-in 260ms var(--ease) both; }
+@keyframes s-du-an-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (max-width: 767px) {
+  .s-du-an__filter { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(var(--gutter) * -1); padding: 2px var(--gutter); scrollbar-width: none; }
+  .s-du-an__filter::-webkit-scrollbar { display: none; }
+  .s-du-an__chip { flex: none; }
+}
+@media (prefers-reduced-motion: reduce) { .s-du-an__card.is-in { animation: none; } .s-du-an__chip { transition: none; } }
+.s-du-an__head:has(+ .s-du-an__filter) { margin-bottom: var(--sp-8); }
+@media (max-width: 1023px) { .s-du-an__head:has(+ .s-du-an__filter) { margin-bottom: var(--sp-6); } }
 
 /* S4 · Cách làm · A4 "Canvas nối bước + màu/decor" (Ngọc chọn 18/12; phase-05b mục 7g, 7h).
    Dùng component DS v1.4: .canvas, .node, .wire, .out, .pill, .eyebrow (02-components.css).
@@ -1024,8 +1068,8 @@ html.s-case-panel-lock, html.s-case-panel-lock body { overflow: hidden; }
 </header>
 
 <main id="main" tabindex="-1">
-<!-- 24/12: avatar dùng ảnh tạm avatar.jpg Ngọc gửi (Ảnh_Port.zip); ảnh trang trí nên alt rỗng, tên đã có ở lời chào. -->
-<!-- S1 · Hero · bố cục A1p (chốt 17/12): chữ "Marketing" lấp ngang + dòng vai trò; ảnh chân dung nằm ở ô bên trái đoạn giới thiệu (desktop) / ảnh tròn nhỏ cạnh lời chào (< 1024).
+<!-- 29/12: Ngọc yêu cầu bỏ ảnh avatar ở Hero. Dòng vai trò chuyển vào hàng dưới (cột trái), đoạn giới thiệu + nút ở cột phải. -->
+<!-- S1 · Hero · bố cục A1p (chốt 17/12): chữ "Marketing" lấp ngang + dòng vai trò; (ảnh chân dung đã bỏ 29/12).
      Chữ nguyên văn phase-04-copy-vi.md mục S1. Hiệu ứng (hero.js): chỉ chạy khi có JS và không bật giảm chuyển động; ?fx=0 để tắt khi so sánh. "Marketing" và dòng vai trò là chữ tiếng Anh dùng chung cho cả 2 bản, không gắn data-vi/data-en. -->
 <section class="s-hero" id="hero" data-section="hero" aria-labelledby="s-hero-title">
   <div class="s-hero__aura" aria-hidden="true"></div>
@@ -1034,16 +1078,14 @@ html.s-case-panel-lock, html.s-case-panel-lock body { overflow: hidden; }
 
     <h1 class="s-hero__title" id="s-hero-title">
       <span class="s-hero__hello" data-fx style="--d:80ms">
-        <span class="s-hero__avatar s-hero__avatar--sm" aria-hidden="true"><img class="s-hero__pic" src="img/e45d87e6dd70.webp" width="600" height="600" alt="" decoding="async"></span>
         <span data-vi="Xin chào, tôi là &lt;b&gt;Minh Ngọc&lt;/b&gt;" data-en="Hi, I&#x27;m &lt;b&gt;Minh Ngọc&lt;/b&gt;" data-i18n-html>Xin chào, tôi là <b>Minh Ngọc</b></span>
       </span>
       <span class="s-hero__display" lang="en">Marketing</span>
     </h1>
     <div class="s-hero__line" aria-hidden="true"></div>
-    <p class="s-hero__roles" lang="en"><span class="s-hero__role" data-n="2" style="--i:0">Product</span><span class="s-hero__sep" aria-hidden="true"> · </span><span class="s-hero__role" data-n="4" style="--i:1">Brand</span><span class="s-hero__sep" aria-hidden="true"> · </span><span class="s-hero__role" data-n="3" style="--i:2">Growth</span><span class="s-hero__sep" aria-hidden="true"> · </span><span class="s-hero__role" data-n="1" style="--i:3">Strategy</span></p>
 
     <div class="s-hero__row">
-      <div class="s-hero__avatar s-hero__avatar--lg" aria-hidden="true" data-fx style="--d:1150ms"><img class="s-hero__pic" src="img/e45d87e6dd70.webp" width="600" height="600" alt="" decoding="async"></div>
+      <p class="s-hero__roles" lang="en"><span class="s-hero__role" data-n="2" style="--i:0">Product</span><span class="s-hero__sep" aria-hidden="true"> · </span><span class="s-hero__role" data-n="4" style="--i:1">Brand</span><span class="s-hero__sep" aria-hidden="true"> · </span><span class="s-hero__role" data-n="3" style="--i:2">Growth</span><span class="s-hero__sep" aria-hidden="true"> · </span><span class="s-hero__role" data-n="1" style="--i:3">Strategy</span></p>
       <div class="s-hero__body" data-fx style="--d:1250ms">
         <p class="s-hero__intro" data-vi="Hiện tôi đang làm Product Marketing tại 1Office, trước đó phụ trách truyền thông thương hiệu và social media cho chuỗi Vincom Retail. Với cả B2B và B2C, mục tiêu của tôi đều là truyền tải thông điệp để khách hàng thấy rõ sản phẩm giải quyết được vấn đề gì của họ." data-en="I currently work in Product Marketing at 1Office. Before that, I handled brand communication and social media for the Vincom Retail mall chain. B2B or B2C, my goal is the same: a message clear enough that customers see which of their problems the product solves.">Hiện tôi đang làm Product Marketing tại 1Office, trước đó phụ trách truyền thông thương hiệu và social media cho chuỗi Vincom Retail. Với cả B2B và B2C, mục tiêu của tôi đều là truyền tải thông điệp để khách hàng thấy rõ sản phẩm giải quyết được vấn đề gì của họ.</p>
         <a class="btn btn--primary" href="#du-an"><span data-vi="Xem dự án" data-en="View projects">Xem dự án</span></a>
@@ -1064,6 +1106,9 @@ html.s-case-panel-lock, html.s-case-panel-lock body { overflow: hidden; }
       <h2 id="s-du-an-title" data-vi="Những dự án tôi làm gần đây" data-en="Recent projects">Những dự án tôi làm gần đây</h2>
       <p class="s-du-an__sub" data-vi="Mỗi dự án đều bắt đầu từ insight khách hàng, rồi mới đến thông điệp và kênh triển khai." data-en="Every project starts with customer insight, then the message, then the channels.">Mỗi dự án đều bắt đầu từ insight khách hàng, rồi mới đến thông điệp và kênh triển khai.</p>
     </header>
+    <!-- 29/12 · bộ lọc theo 5 nhóm năng lực (Ngọc yêu cầu). Ẩn khi không có JS (cả 4 thẻ luôn hiện). Nhãn "Tất cả / All" [PROPOSED]. -->
+    <div class="s-du-an__filter" role="group" data-i18n-attr="aria-label" data-vi-aria-label="Lọc dự án theo nhóm năng lực" data-en-aria-label="Filter projects by capability" aria-label="Lọc dự án theo nhóm năng lực" hidden><button type="button" class="s-du-an__chip" data-f="all" aria-pressed="true"><span data-vi="Tất cả" data-en="All">Tất cả</span><span class="s-du-an__cnt">4</span></button><button type="button" class="s-du-an__chip" data-f="2" aria-pressed="false"><span class="tag" data-n="2" lang="en">Product Marketing</span><span class="s-du-an__cnt">2</span></button><button type="button" class="s-du-an__chip" data-f="1" aria-pressed="false"><span class="tag" data-n="1" lang="en">Research &amp; Strategy</span><span class="s-du-an__cnt">2</span></button><button type="button" class="s-du-an__chip" data-f="3" aria-pressed="false"><span class="tag" data-n="3" lang="en">Growth &amp; Analytics</span><span class="s-du-an__cnt">1</span></button><button type="button" class="s-du-an__chip" data-f="4" aria-pressed="false"><span class="tag" data-n="4" lang="en">Brand &amp; CX</span><span class="s-du-an__cnt">1</span></button><button type="button" class="s-du-an__chip" data-f="5" aria-pressed="false"><span class="tag" data-n="5" lang="en">Marketing Ops</span><span class="s-du-an__cnt">1</span></button></div>
+    <p class="visually-hidden" aria-live="polite" data-s-du-an-live data-vi-t="Đang hiện {n} dự án" data-en-t="Showing {n} projects" data-en-t1="Showing 1 project"></p>
     <div class="s-du-an__grid">
       <article class="s-du-an__card s-du-an__card--feat" data-brand="1office"><div class="s-du-an__media"><div class="s-du-an__m s-du-an__m--lp"><span class="s-du-an__desk"><img src="img/7be94fdc240b.webp" width="1440" height="900" alt="" decoding="async"></span><span class="s-du-an__mob"><img src="img/7a90e2bcf30d.webp" width="600" height="1298" alt="" decoding="async"></span></div></div><div class="s-du-an__body"><p class="tags s-du-an__tag" lang="en"><span class="tag" data-n="2">Product Marketing</span><span class="tags__end"><span class="tag" data-n="1">Research &amp; Strategy</span><span class="s-du-an__pl">B2B</span><span class="tags__year">2026</span></span></p><h3 class="s-du-an__title" id="s-du-an-t-lp" data-vi="Hệ thống landing page 1Office" data-en="1Office landing page system">Hệ thống landing page 1Office</h3><div class="s-du-an__f s-du-an__f--bt"><p class="field-label" data-vi="Bài toán" data-en="Problem">Bài toán</p><p class="s-du-an__txt" data-vi="Website của một nền tảng nhiều sản phẩm cần trang riêng trả lời đúng câu hỏi của từng nhóm khách hàng." data-en="A multi-product platform needs a page for each customer group that answers that group&#x27;s own questions.">Website của một nền tảng nhiều sản phẩm cần trang riêng trả lời đúng câu hỏi của từng nhóm khách hàng.</p></div><div class="s-du-an__f s-du-an__f--vt"><p class="field-label" data-vi="Vai trò" data-en="Role">Vai trò</p><p class="s-du-an__txt" data-vi="Research, positioning &amp; messaging, master layout, copywriting, demo HTML." data-en="Research, positioning &amp; messaging, master layout, copywriting, HTML demo.">Research, positioning &amp; messaging, master layout, copywriting, demo HTML.</p></div><div class="s-du-an__f s-du-an__f--kq"><p class="field-label" data-vi="Kết quả" data-en="Results">Kết quả</p><ul class="stats s-du-an__stats" role="list"><li class="stat"><b class="stat__num" data-count="8">8</b><span class="stat__cap" data-vi="trang live" data-en="pages live">trang live</span></li><li class="stat"><b class="stat__num" data-count="10">10</b><span class="stat__cap" data-vi="bản demo trong ~5 tuần" data-en="demos in ~5 weeks">bản demo trong ~5 tuần</span></li><li class="stat"><b class="stat__num" data-count="4">4</b><span class="stat__cap" data-vi="master layout dùng chung" data-en="shared master layouts">master layout dùng chung</span></li></ul></div><div class="s-du-an__f s-du-an__f--dn"><p class="field-label" data-vi="Điểm nhấn" data-en="Highlight">Điểm nhấn</p><p class="s-du-an__dn"><span class="s-du-an__star" aria-hidden="true"></span><span data-vi="Benchmark 44 landing page đối thủ trước khi chốt khung cho từng category." data-en="Benchmarked 44 competitor landing pages before locking the framework for each category.">Benchmark 44 landing page đối thủ trước khi chốt khung cho từng category.</span></p></div><a class="link s-du-an__go" href="./case/landing-page-1office/" aria-describedby="s-du-an-t-lp"><span data-vi="Xem chi tiết" data-en="View details">Xem chi tiết</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></div></article>
       <article class="s-du-an__card" data-brand="vincom"><div class="s-du-an__media"><div class="s-du-an__m s-du-an__m--vin"><img src="img/e267cd0f58a3.webp" width="1400" height="787" alt="" decoding="async"></div></div><div class="s-du-an__body"><p class="tags s-du-an__tag" lang="en"><span class="tag" data-n="4">Brand &amp; CX</span><span class="tags__end"><span class="tag" data-n="5">Marketing Ops</span><span class="s-du-an__pl">B2C</span><span class="tags__year">2025</span></span></p><h3 class="s-du-an__title" id="s-du-an-t-vin" data-vi="Truyền thông Vincom Retail" data-en="Communications for Vincom Retail">Truyền thông Vincom Retail</h3><div class="s-du-an__f s-du-an__f--bt"><p class="field-label" data-vi="Bài toán" data-en="Problem">Bài toán</p><p class="s-du-an__txt" data-vi="Chuỗi TTTM toàn quốc cần truyền thông mùa lễ hội và chiến dịch đồng bộ trên kênh chuỗi lẫn fanpage từng trung tâm." data-en="A nationwide mall chain needs seasonal and campaign communications that stay consistent across the chain&#x27;s channels and each mall&#x27;s own fanpage.">Chuỗi TTTM toàn quốc cần truyền thông mùa lễ hội và chiến dịch đồng bộ trên kênh chuỗi lẫn fanpage từng trung tâm.</p></div><div class="s-du-an__f s-du-an__f--vt"><p class="field-label" data-vi="Vai trò" data-en="Role">Vai trò</p><p class="s-du-an__txt" data-vi="Owned media, proposal &amp; deck thương hiệu, campaign, social automation." data-en="Owned media, brand proposals &amp; decks, campaigns, social automation.">Owned media, proposal &amp; deck thương hiệu, campaign, social automation.</p></div><div class="s-du-an__f s-du-an__f--kq"><p class="field-label" data-vi="Kết quả" data-en="Results">Kết quả</p><ul class="s-du-an__list" role="list"><li data-vi="Trực tiếp quản lý Facebook, Threads, Zalo OA, Website và MyVincom App" data-en="Directly managed Facebook, Threads, Zalo OA, the website and MyVincom App">Trực tiếp quản lý Facebook, Threads, Zalo OA, Website và MyVincom App</li><li data-vi="Dream Christmas triển khai tại &lt;b&gt;14&lt;/b&gt; TTTM trong 18 ngày" data-en="Dream Christmas rolled out at &lt;b&gt;14&lt;/b&gt; malls in 18 days" data-i18n-html>Dream Christmas triển khai tại <b>14</b> TTTM trong 18 ngày</li><li data-vi="&lt;b&gt;91&lt;/b&gt; fanpage, thời gian đăng bài giảm từ nửa ngày còn 15⁠–⁠30 phút" data-en="&lt;b&gt;91&lt;/b&gt; fanpages, posting time cut from half a day to 15⁠–⁠30 minutes" data-i18n-html><b>91</b> fanpage, thời gian đăng bài giảm từ nửa ngày còn 15⁠–⁠30 phút</li></ul></div><div class="s-du-an__f s-du-an__f--dn"><p class="field-label" data-vi="Điểm nhấn" data-en="Highlight">Điểm nhấn</p><p class="s-du-an__dn"><span class="s-du-an__star" aria-hidden="true"></span><span data-vi="Workflow tự động hoá đăng bài cho cả chuỗi, có bản demo dùng thử." data-en="An automated posting workflow for the whole chain, with a demo you can try.">Workflow tự động hoá đăng bài cho cả chuỗi, có bản demo dùng thử.</span></p></div><a class="link s-du-an__go" href="./case/vincom-retail/" aria-describedby="s-du-an-t-vin"><span data-vi="Xem chi tiết" data-en="View details">Xem chi tiết</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></div></article>
@@ -1627,6 +1672,38 @@ html.s-case-panel-lock, html.s-case-panel-lock body { overflow: hidden; }
     });
   }, { threshold: 0.6 });
   nums.forEach(function (el) { io.observe(el); });
+})();
+
+/* 29/12 · bộ lọc theo nhóm năng lực: thẻ có tag data-n trùng nhóm thì hiện; "Tất cả" hiện cả 4.
+   Không JS → hàng lọc ẩn, 4 thẻ hiện đủ. Thông báo số thẻ cho trình đọc màn hình (aria-live). */
+(function () {
+  var root = document.querySelector('[data-section="du-an"]');
+  if (!root) { return; }
+  var bar = root.querySelector('.s-du-an__filter'), live = root.querySelector('[data-s-du-an-live]');
+  if (!bar) { return; }
+  var chips = [].slice.call(bar.querySelectorAll('.s-du-an__chip'));
+  var cards = [].slice.call(root.querySelectorAll('.s-du-an__card'));
+  cards.forEach(function (c) {
+    c._n = [].map.call(c.querySelectorAll('.s-du-an__tag .tag[data-n]'), function (t) { return t.getAttribute('data-n'); });
+  });
+  bar.hidden = false;
+  function say(n) {
+    if (!live) { return; }
+    var lang = document.documentElement.lang === 'en' ? 'en' : 'vi';
+    live.textContent = ((n === 1 && live.getAttribute('data-' + lang + '-t1')) || live.getAttribute('data-' + lang + '-t') || '').replace('{n}', n);
+  }
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('.s-du-an__chip');
+    if (!b || b.getAttribute('aria-pressed') === 'true') { return; }
+    var f = b.getAttribute('data-f'), n = 0;
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c === b)); });
+    cards.forEach(function (c) {
+      var on = f === 'all' || c._n.indexOf(f) > -1;
+      c.classList.remove('is-in');
+      if (on) { n++; if (c.hidden) { c.hidden = false; void c.offsetWidth; c.classList.add('is-in'); } } else { c.hidden = true; }
+    });
+    say(n);
+  });
 })();
 
 /* S4 · Cách làm (A4, Ngọc chọn 18/12). Chỉ chạy trong [data-section="cach-lam"].
