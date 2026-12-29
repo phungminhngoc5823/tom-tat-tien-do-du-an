@@ -1868,3 +1868,23 @@ Wireframe dựng bằng `gen/wf4.py` (scratchpad), ra `wireframe/case-4-a.html` 
 ## 20. M2+ · đã thử, quay về bản cũ (28–29/12)
 - 28/12 dựng thử M2+ (`phase-02e`) ở nhánh `m2plus` (commit `e922355`; spec chi tiết nằm ở mục 20 trong nhánh đó; ảnh so sánh `qa/m2plus-truoc-sau.png`, bản xuất `export/portfolio-M2plus-20261228.html`, cả hai không lên repo).
 - **29/12 Ngọc chọn "Quay về bản cũ".** Main giữ nguyên như commit `1f63c60` (= nhánh `ban-truoc-m2plus-2812`); không đổi token, font, section nào. Nhánh `m2plus`: Ngọc yêu cầu xoá (29/12); đã xoá ở máy, xoá trên GitHub chờ Ngọc cho phép.
+
+## 21. H2 · "5 bước qua 4 dự án" · S-a v1 wireframe (29/12)
+- **Nguồn:** `phase-02f-audit-3-skill.md` hướng H2 ⭐. Ngọc yêu cầu "Làm wireframe H2" (29/12). Chưa đụng `src/`, chưa đổi token: mọi thay đổi nằm trong file wireframe.
+- **File:** `wireframe/h2-v1.html` (mở qua http để panel case chạy; bản `dist/wf-h2.html` cùng nội dung), bộ sinh `wireframe/gen_h2.py` + `h2.css` + `h2.js`. Ảnh: `qa/h2-truoc-sau.png`, `qa/h2-san-khau.png`, `qa/h2-scrollshot.png` (11 mốc), `qa/h2-mobile.png`. Cả thư mục `wireframe/` và ảnh `qa/` không lên repo.
+- **Thứ tự mới:** Hero (giữ nguyên) → **Sân khấu 5 bước** (gộp S4 + S5) → **4 dự án ảnh lớn** (S3) → Về tôi (S7, bỏ khung) → **Dải kết** (gộp S8 + S9).
+
+| Khối | Ref | Mượn | Bỏ | Vì sao hợp | Điểm màu |
+|---|---|---|---|---|---|
+| Sân khấu 5 bước | R19 Scrolltide `drawn.md` + engine (ghim, 1 vòng rAF) | đường vẽ theo cuộn, con trỏ đi theo, bước đổi khi qua mốc | Lenis, phim/WebGL | 5 bước là chuỗi có thứ tự → hợp đường đi; mỗi bước có bằng chứng thật từ dự án | số bước serif lớn 01–05 + con trỏ "Minh Ngọc" chạy dọc đường |
+| 4 dự án | R17 mailawork (ảnh lớn, ít chữ) + R18 (ảnh chiếm chỗ) | ảnh to trên nền pastel của dự án, 1 số lớn, 1 câu bài toán | Vai trò / Kết quả / Điểm nhấn trên thẻ (vẫn còn trong trang case) | khách xem 60 giây cần thấy sản phẩm và một con số | số lớn serif cạnh caption |
+| Dải kết | R19 `type.md` (chữ vừa bề ngang) | tên "Phùng Minh Ngọc" đo vừa container | phong bì + tem (S8 D), footer riêng | khép trang bằng tên, CTA vẫn là "Gửi email cho tôi" | wordmark tên cỡ lớn |
+
+- **Hiệu ứng chính duy nhất:** sân khấu ghim 460svh. Tiến trình p chia đều 5 bước (0,03–0,97); đường mực vẽ tới nút bước đang mở; nhóm năng lực của bước sáng lên ở hàng chip N1–N5. Đổi DOM chỉ khi đổi bước. Các khối khác không có hiệu ứng cuộn (chỉ ảnh dự án nhích lên khi rê chuột).
+- **Bản tĩnh:** < 1024 px, màn thấp < 680 px, bật giảm chuyển động hoặc không JS → danh sách 5 bước xếp dọc, đủ chữ và ảnh. Đã thử: 1440 có sân khấu; 1440 + giảm chuyển động và 390 hiện đủ 5 bước; không tràn ngang; không lỗi console; panel case mở được từ thẻ (Vincom); scrollshot "nothing blocking".
+- **Chữ:** nguyên văn S3, S4 (bước, nội dung, ví dụ), tên 5 nhóm năng lực + dòng Công cụ của S5, S8, S9. Chữ trên trang (bản tĩnh, 1440): 1.087 → 812 (−25%). Cao trang: bản tĩnh 7,9 màn (trước 8,2); bản sân khấu 10 màn vì khối ghim dài 4,6 màn.
+- **Bị bỏ khỏi trang chủ (chờ Ngọc xác nhận):** H2 + sub S5 "Những việc tôi làm tốt", mô tả từng nhóm năng lực, cột "Việc tiêu biểu" và ma trận chấm dự án × năng lực; sub S7; câu sub S3 cũ giữ nguyên.
+- **[PROPOSED]:** gắn ví dụ ↔ dự án ↔ ảnh bằng chứng và bước ↔ nhóm năng lực (B1 N3 · B2 N1 · B3 N2 + N4 · B4 N5 · B5 N3 + N5); nền giấy `#F7F5F0` thay `--c-bg` trắng và `--c-alt` (đề xuất token, Q-F3); tiêu đề thẻ dự án "Hệ thống landing page 1Office" / "Truyền thông Vincom Retail" / … lấy từ copy S3.
+- **[NEED CONFIRMATION]:** "29 feedback trong một vòng" thuộc dự án nào (wireframe tạm gắn Landing page 1Office, ảnh `tab-duyet`); ảnh B1 dùng LP ebook Xây dựng làm bằng chứng cho "KPI lead đúng ICP" (ảnh không chứa KPI).
+- **Chưa làm:** bản EN; Hero chưa đổi theo nền giấy (chỉ giảm aura); thứ tự nav vẫn Dự án → Cách làm dù khối Cách làm nay đứng trước; Q-F2, Q-F4, Q-F5 (copy HU), Q-F6 chưa có câu trả lời, wireframe dùng mặc định.
+- **Trạng thái:** S-a v1, chờ Ngọc xem.

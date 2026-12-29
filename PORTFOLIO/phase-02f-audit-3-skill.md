@@ -1,6 +1,6 @@
 # Portfolio Website — PHASE 02f: AUDIT BẰNG 3 SKILL + ĐỀ XUẤT CẢI THIỆN
 
-**Ngày:** 29/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** `[PROPOSED]` chờ Ngọc chọn hướng (H1 / H2 ⭐ / H3) và trả lời Q-F1…Q-F5. Chưa sửa code, chưa sửa copy.
+**Ngày:** 29/12/2026 · **Phiên bản:** v1.0 · **Trạng thái:** `[PROPOSED]`. 29/12 Ngọc yêu cầu wireframe H2 → đã làm `wireframe/h2-v1.html` (`phase-05b` mục 21), chờ Ngọc xem. Q-F2…Q-F6 chưa trả lời. Chưa sửa `src/`, chưa sửa copy.
 **Yêu cầu (29/12):** "Sử dụng skill open design lite, scrolltide ai studio và humanizer để phân tích và đề xuất cải thiện cho bản portfolio hiện tại. Cho phép phá vỡ cấu trúc nếu cần thiết."
 **Bối cảnh:** M2+ (`phase-02e`, bớt chữ + 4 tương tác trên thẻ S3) đã dựng thử 28/12 và Ngọc chọn quay về bản cũ 29/12. Đề xuất ở đây đi theo hướng khác M2+: **một khoảnh khắc cuộn duy nhất** thay vì nhiều tương tác nhỏ.
 

@@ -491,3 +491,6 @@ PORTFOLIO/
 
 ### 29/12 · Audit 3 skill
 - `phase-02f-audit-3-skill.md`: scrollshot 11 mốc (không lỗi chặn, 8,2 màn hình), audit giao diện, soát copy; đề xuất H1 / H2 ⭐ / H3, chờ Ngọc chọn. Chưa đổi code.
+
+### 29/12 · Wireframe H2
+- `wireframe/h2-v1.html` (gitignored) + spec `phase-05b` mục 21: sân khấu ghim 5 bước (gộp S4 + S5) → 4 dự án ảnh lớn → Về tôi bỏ khung → dải kết tên lớn. Không đổi `src/`. Kiểm: scrollshot 11 mốc không lỗi chặn; 1440 / 1440 giảm chuyển động / 390 không tràn ngang, không lỗi console, panel mở được. Chữ trang chủ 1.087 → 812. Chờ Ngọc xem.
