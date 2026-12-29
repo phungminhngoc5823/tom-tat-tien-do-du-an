@@ -495,3 +495,6 @@ PORTFOLIO/
 ### 29/12 · Wireframe H2
 - `wireframe/h2-v1.html` (gitignored) + spec `phase-05b` mục 21: sân khấu ghim 5 bước (gộp S4 + S5) → 4 dự án ảnh lớn → Về tôi bỏ khung → dải kết tên lớn. Không đổi `src/`. Kiểm: scrollshot 11 mốc không lỗi chặn; 1440 / 1440 giảm chuyển động / 390 không tràn ngang, không lỗi console, panel mở được. Chữ trang chủ 1.087 → 812. Chờ Ngọc xem.
 - 29/12 · Ngọc thấy H2 v1 xấu hơn bản cũ → **H2 v2** (`wireframe/h2-v2.html`, `phase-05b` mục 21b): giữ nguyên trang, chỉ S4 canvas thành khối ghim (thẻ sáng + nét tự vẽ theo cuộn, ô thứ 6 hiện ảnh bước). Kiểm 8 cỡ màn + giảm chuyển động: không tràn, không lỗi; scrollshot không lỗi chặn.
+- 29/12 · Ngọc chọn **quay về bản cũ**, không dựng H2. Main không đổi code.
+- 29/12 · **Chuốt bản EN (Humanizer):** soát ≈ 470 mục EN, đề xuất 22 câu → `phase-04c-en-humanizer.md`, chờ Ngọc duyệt; chưa áp vào trang.
+- 29/12 · **DE Templates + No-code:** Ngọc gửi 3 template đã duyệt; chốt gắn vào thẻ AI & No-code + Đầu ra case 1, **chờ go-live** mới đưa lên. Ảnh, section sửa sẵn và bản xem trước nằm ngoài repo (`assets/de-nocode-cho-golive/`, `wireframe/case1-de-nocode-golive.html`); spec `phase-05b` mục 22.

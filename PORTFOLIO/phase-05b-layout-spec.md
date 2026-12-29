@@ -1899,3 +1899,11 @@ Wireframe dựng bằng `gen/wf4.py` (scratchpad), ra `wireframe/case-4-a.html` 
 - **Ảnh từng bước [PROPOSED]** (ảnh dễ nhìn, không dùng ảnh bảng tính): 01 LP ebook Xây dựng (Lead gen) · 02 ICP Research (AI) · 03 bìa ebook Luật Lao động (Lead gen) · 04 demo HTML LP (Landing page 1Office) · 05 báo cáo nội dung V-Creator (Vincom).
 - **Ảnh hưởng:** trang dài thêm khoảng 2 màn (khối ghim 3,2 màn thay cho S4 cao khoảng 1 màn). Không thêm chữ mới (chip dùng tên dự án có sẵn).
 - **Trạng thái:** S-a v2, chờ Ngọc xem.
+- **Kết quả 29/12:** Ngọc chọn **quay về bản cũ** (không dựng H2 v1 / v2). Main không đổi code; file wireframe giữ ở `wireframe/` (không lên repo).
+
+## 22. Case 1 · DE Templates (Hub + Sub page) và No-code · chờ go-live (29/12)
+- Ngọc gửi 3 file HTML template đã duyệt: DE Hub (V3), DE Content Page (V2), LP No-code (V2). Lưu ở `assets/de-nocode-cho-golive/goc/` (không lên repo).
+- **Ngọc chốt:** gắn vào **thẻ tab AI & No-code** (Ba nhóm trang) + **khối Đầu ra**; vai trò như các trang khác; **trang chưa live → chờ go-live mới đưa lên portfolio**.
+- **Đã chuẩn bị (ngoài repo):** ảnh `assets/de-nocode-cho-golive/*.webp` (thẻ 640 × 400, desktop toàn trang rộng 880, điện thoại 400 × 866; ẩn nút Zalo/gọi; bản No-code bỏ 2 khoảng trống do khối cuộn ghim khi chụp); section đã sửa sẵn ở `assets/de-nocode-cho-golive/ban-va/`; bản xem trước `wireframe/case1-de-nocode-golive.html`, ảnh `qa/de-nocode-preview-*.png`.
+- **Thay đổi khi go-live:** 2 thẻ AI & No-code có ảnh màn đầu, nhãn "Live" (+ link khi có), chấm nhóm AI & No-code chuyển xanh; Đầu ra thêm nhóm "AI & No-code" (màu N5) với 3 tab "DE · Hub page" · "DE · Sub page" · "No-code" (tên tab [PROPOSED]).
+- **Cần sửa thêm khi go-live [NEED CONFIRMATION]:** số "8 trang go-live / 8 trang live" (case 1 + thẻ S3 trang chủ) → 10; link Live cho 3 trang; `qa.py` cập nhật mục đếm tab/ảnh (Đầu ra 6 tab, Ba nhóm 11 ảnh); điện thoại 375: hàng tab Đầu ra cuộn ngang.
