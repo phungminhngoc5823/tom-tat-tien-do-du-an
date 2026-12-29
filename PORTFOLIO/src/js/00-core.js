@@ -1,6 +1,6 @@
 /* =========================================================
    00-core.js · Song ngữ VI/EN (D10)
-   - Mặc định tiếng Việt. Lựa chọn lưu ở localStorage key "pf_lang"; tham số ?lang=en ghi đè.
+   - Mặc định tiếng Anh (Ngọc đổi 29/12; trước đó mặc định tiếng Việt). Lựa chọn lưu ở localStorage key "pf_lang"; tham số ?lang=vi|en ghi đè.
    - Phần tử có data-vi / data-en: chữ thường dùng textContent; thêm data-i18n-html nếu chữ có định dạng.
    - Thiếu bản EN (data-en rỗng) thì giữ bản VI, gắn lang="vi" cho phần tử đó. Không tự dịch.
    - Thuộc tính: data-i18n-attr="aria-label,href" + data-vi-{attr} / data-en-{attr}.
@@ -11,6 +11,7 @@
   'use strict';
   var KEY = 'pf_lang';
   var LANGS = ['vi', 'en'];
+  var DEF = 'en';
 
   function store(lang) { try { localStorage.setItem(KEY, lang); } catch (e) { /* chế độ riêng tư */ } }
   function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
@@ -19,7 +20,7 @@
     var q = new URLSearchParams(location.search).get('lang');
     if (q && LANGS.indexOf(q) > -1) { store(q); return q; }
     var s = stored();
-    return s && LANGS.indexOf(s) > -1 ? s : 'vi';
+    return s && LANGS.indexOf(s) > -1 ? s : DEF;
   }
 
   function apply(lang) {
@@ -56,7 +57,7 @@
     apply(lang);
     try {
       var u = new URL(location.href);
-      if (lang === 'en') { u.searchParams.set('lang', 'en'); } else { u.searchParams.delete('lang'); }
+      if (lang !== DEF) { u.searchParams.set('lang', lang); } else { u.searchParams.delete('lang'); }
       history.replaceState(null, '', u.toString());
     } catch (e) { /* file:// cũ */ }
   }

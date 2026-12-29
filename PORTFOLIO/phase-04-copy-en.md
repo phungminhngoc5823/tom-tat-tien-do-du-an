@@ -210,7 +210,7 @@ Phùng Minh Ngọc · phungminhngoc5823@gmail.com · © 2026
 - *(Chú thích)* Digital Employee character set: 4 roles × 4 styles. · Line art · Line art on dark · 2D · 3D
 
 ### K5 · Kết quả & bài học
-- **Results by page:** 1CRM: the reference page for later Product pages, internal QA 77 → 86/100 🟢 · 1SIGN: first demo on the same day as the input 🟢 · SME: Hero rewritten from 6 pain points shared by ≥ 3 ICPs 🟢 · Conversion after go-live [PENDING]
+- **Results by page:** 1CRM: the reference page for later Product pages 🟢 · 1SIGN: first demo on the same day as the input 🟢 · SME: Hero rewritten from 6 pain points shared by ≥ 3 ICPs 🟢 · Conversion after go-live [PENDING]
 - **Lessons:**
   - **Positioning first, layout second.** A page that tries to cover many problems ends up thin on all of them. Each page should answer one question for one group of readers.
   - **Standardise the framework so the time goes into messaging.** With a master layout per category, each new page only has to solve positioning, not redesign the structure.

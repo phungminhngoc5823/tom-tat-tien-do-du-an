@@ -5,7 +5,7 @@
 .s-cach-lam__head { margin-bottom: var(--sp-10); }
 .s-cach-lam__head h2 { margin: 0; }
 .s-cach-lam__sub { margin: var(--sp-4) 0 0; font-size: var(--fs-lead); color: var(--c-ink-800); text-wrap: balance; }
-@media (max-width: 767px) { .s-cach-lam__head { margin-bottom: var(--sp-8); } .s-cach-lam__sub { text-wrap: pretty; } }
+@media (max-width: 767px) { .s-cach-lam__head { margin-bottom: var(--sp-8); } .s-cach-lam__sub { text-wrap: wrap; } }
 /* 19/12 (Ngọc): tiêu đề + sub căn giữa từ 1024; mobile/tablet giữ căn trái */
 @media (min-width: 1024px) { .s-cach-lam__head { text-align: center; max-width: 760px; margin-inline: auto; } .s-cach-lam__sub { margin-inline: auto; } }
 @media (prefers-reduced-motion: reduce) { .s-cach-lam__stk { animation: none !important; } }
@@ -66,6 +66,6 @@
 @media (prefers-reduced-motion: no-preference) { .s-cach-lam .s-cach-lam__stk { animation: s4float 6s ease-in-out infinite alternate; } }
 @keyframes s4float { to { translate: 0 -8px; } }
 /* chống chữ lẻ cuối dòng trong thẻ (breaks.py) */
-.s-cach-lam__ex .out > span { text-wrap: balance; }
-.s-cach-lam .node__meta, .s-cach-lam .node__title { text-wrap: pretty; }
+.s-cach-lam__ex .out > span { text-wrap: wrap; }
+.s-cach-lam .node__meta, .s-cach-lam .node__title { text-wrap: wrap; }
 @media (max-width: 359px) { .s-cach-lam__sub { font-size: var(--fs-small); } }   /* 320: giữ sub 2 dòng (Ngọc 19/12) */

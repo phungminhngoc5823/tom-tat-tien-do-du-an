@@ -1,0 +1,75 @@
+# VI → EN cho demo (29/12). Mỗi dòng: tiếng Việt<TAB>tiếng Anh; \n = xuống dòng; {n} = số bất kỳ.
+# Khớp theo nguyên văn (gộp khoảng trắng). Dùng bởi src/demo/_i18n.js qua tools/build_*_demo.py.
+3 bước demo	3 demo steps
+Từ ngày	From
+Đến ngày	To
+Order mẫu là ảnh	The sample order is an image
+Ảnh order: FILA Back To School, tặng túi đựng giày khi mua BST Echappe, 03–17/09/2025	Order image: FILA Back To School, free shoe bag with the Echappe collection, 03–17/09/2025
+Kênh	Channel
+Dựa trên workflow thật · order mẫu	Based on the real workflow · sample order
+Order thật của khách thuê, nội dung 3 kênh là bản AI tạo lại để demo	A real tenant order; the 3-channel posts are AI-regenerated for this demo. Shown in English, the originals are Vietnamese
+Tạo yêu cầu	Create request
+Nội dung 3 kênh	3-channel content
+Đăng tải & sau đăng	Publish & after
+Tạo yêu cầu truyền thông	Create a communication request
+Order mẫu của khách thuê tại Vincom Mega Mall Times City.	A sample order from a tenant at Vincom Mega Mall Times City.
+Đối tượng gửi	Sent by
+Ban quản lý	Mall management
+Khách thuê (tenant)	Tenant
+Trung tâm thương mại	Shopping mall
+Tên tenant	Tenant name
+Nhóm nội dung	Content type
+Ưu đãi	Promotion
+Sự kiện	Event
+Tin tức	News
+Thời hạn	Period
+Hình thức	Format
+Ảnh	Image
+Nội dung order	Order content
+Top comment (nếu có)	Top comment (optional)
+Media đính kèm	Attached media
+Ảnh · BST Echappe · 03–17/09/2025	Image · Echappe collection · 03–17/09/2025
+Order mẫu đã điền sẵn.	The sample order is pre-filled.
+Tạo nội dung 3 kênh →	Create 3-channel content →
+Nội dung theo từng kênh	Content for each channel
+AI đang viết nội dung cho Facebook, TikTok, Zalo OA…	AI is writing content for Facebook, TikTok, Zalo OA…
+Khác nhau theo kênh	How the channels differ
+bài dài, có hashtag chuỗi + TTTM, câu hỏi kéo bình luận	long post, chain + mall hashtags, a question to draw comments
+caption ngắn, mở bằng câu hỏi, hashtag xu hướng	short caption, opens with a question, trending hashtags
+tách tiêu đề, mô tả ngắn, 2 phần nội dung theo khuôn broadcast	separate title, short description, 2 content parts in the broadcast template
+Nội dung tạo từ order mẫu, không phải bài đã đăng.	Generated from the sample order, not a published post. English translation of the Vietnamese output.
+Xem quy trình đăng tải →	See the publishing flow →
+Đăng tải & xử lý sau đăng	Publishing & post-publishing
+Order đi qua 3 luồng Make.com. Bấm "Xem luồng thật" để mở ảnh scenario tương ứng ở khung bên trên.	The order runs through 3 Make.com flows. Click "See the real flow" to open the matching scenario screenshot in the frame above.
+Luồng tạo nội dung	Content creation flow
+Nhận order	Receive the order
+Order ghi vào Google Sheets; workflow tìm record mới.	The order is written to Google Sheets; the workflow picks up new records.
+AI tạo nội dung theo kênh	AI writes content per channel
+Router chia nhánh → AI viết nội dung → Parse JSON → ghi lại vào record.	Router splits the branches → AI writes the content → Parse JSON → written back to the record.
+Xem luồng thật ↑	See the real flow ↑
+Luồng đăng bài cho khách thuê	Tenant posting flow
+Chia theo điểm đến	Route by destination
+Chọn nhánh theo TTTM, tenant và kênh (fanpage TTTM, TikTok, Zalo OA).	Picks a branch by mall, tenant and channel (mall fanpage, TikTok, Zalo OA).
+Đăng bài	Publish
+Đăng kèm ảnh order lên đúng kênh; phạm vi triển khai 91 fanpage.	Posts with the order image to the right channel; rollout covers 91 fanpages.
+Luồng sửa, xoá bài & thêm top comment	Edit, delete & top comment flow
+Sau đăng	After publishing
+Sửa bài, xoá bài hoặc thêm top comment khi có yêu cầu.	Edits or deletes a post, or adds a top comment, on request.
+Cập nhật trạng thái	Update status
+Ghi kết quả và trạng thái về record.	Writes the result and status back to the record.
+← Xem nội dung 3 kênh	← See the 3-channel content
+Làm lại từ đầu	Start over
+Tiêu đề	Title
+Mô tả ngắn	Short description
+Nội dung · phần 1	Content · part 1
+Nội dung · phần 2	Content · part 2
+Fanpage TTTM · bài ảnh	Mall fanpage · image post
+FILA | TỰU TRƯỜNG SÀNH ĐIỆU, ƯU ĐÃI CỰC YÊU 📚 Mùa tựu trường không chỉ là khởi đầu cho hành trình mới, mà còn là thời điểm F5 tủ giày, sẵn sàng cho từng bước đi phong cách. FILA mang đến ưu đãi đặc biệt chỉ dành riêng cho mùa Back To School năm nay: 🎁 TẶNG NGAY 01 túi đựng giày FILA khi mua sắm sản phẩm thuộc bộ sưu tập Echappe. 🗓 Thời gian: từ ngày 03 đến ngày 17.09.2025 📍 Áp dụng tại toàn bộ hệ thống cửa hàng FILA Việt Nam & Online. 👟 Bạn đã chọn cho mình đôi giày Echappe nào để tự tin “on trend” trong năm học mới chưa? *Chương trình có điều khoản & điều kiện áp dụng.	FILA | STYLISH BACK TO SCHOOL, LOVELY DEALS 📚\nBack to school is not just the start of a new journey, it is also the time to refresh your shoe rack and get ready to step out in style. FILA brings a special offer just for this year's Back To School season:\n🎁 GET 01 FREE FILA shoe bag when you buy any product from the Echappe collection.\n🗓 When: 03 to 17.09.2025\n📍 At all FILA Vietnam stores & online.\n👟 Have you picked the Echappe pair that keeps you "on trend" this school year?\n*Terms & conditions apply.
+🎁 Ưu đãi áp dụng từ 03/09–17/09/2025 cho sản phẩm thuộc BST Echappe. 📍 Ghé FILA tại Vincom Mega Mall Times City để khám phá ngay nhé!	🎁 Offer valid 03/09–17/09/2025 on Echappe collection products.\n📍 Visit FILA at Vincom Mega Mall Times City to explore now!
+FILA | BACK TO SCHOOL: TỰU TRƯỜNG SÀNH ĐIỆU, NHẬN QUÀ CỰC YÊU 🎒👟 Mùa tựu trường là lúc mở ra những hành trình mới, và cũng là dịp hoàn hảo để F5 phong cách cho từng bước đi. Nếu bạn đang tìm một đôi sneaker vừa dễ phối, vừa đủ nổi bật để đồng hành từ giảng đường đến những buổi hẹn cùng bạn bè, bộ sưu tập Echappe từ FILA đang chờ bạn khám phá tại Vincom Mega Mall Times City. ✨ Từ 03/09 đến hết 17/09/2025, khi mua sắm sản phẩm thuộc bộ sưu tập Echappe, khách hàng sẽ được TẶNG NGAY 01 túi đựng giày FILA. 🎁 Món quà nhỏ gọn, tiện dụng giúp bạn mang theo đôi giày yêu thích gọn gàng hơn trong lịch học, lịch tập hay những chuyến đi cuối tuần. Không chỉ mang tinh thần thể thao đặc trưng của FILA, Echappe còn gây ấn tượng với thiết kế hiện đại, cá tính và dễ kết hợp cùng nhiều outfit. 👟 Từ phong cách năng động đến những set đồ tối giản, đây là dịp để bạn chọn một item mới và sẵn sàng “on trend” cho mùa Back To School. 📍 Ghé FILA tại Vincom Mega Mall Times City, thử ngay các thiết kế Echappe và chọn phiên bản phù hợp với phong cách của bạn. 💬 Bạn sẽ chọn đôi Echappe nào cho năm học mới? Comment bên dưới và rủ hội bạn thân cùng ghé Vincom nhé! #Vincom #VincomMegaMallTimesCity #MuaSamTaiVincom *Chương trình có điều khoản & điều kiện áp dụng.	FILA | BACK TO SCHOOL: STYLISH START, LOVELY GIFT 🎒👟\nBack to school opens new journeys, and it is the perfect time to refresh your style with every step. If you are looking for sneakers that are easy to match yet stand out enough to go from lecture halls to hangouts with friends, FILA's Echappe collection is waiting for you at Vincom Mega Mall Times City. ✨\nFrom 03/09 to 17/09/2025, customers buying any product from the Echappe collection get 01 FREE FILA shoe bag. 🎁 A small, handy gift to carry your favourite pair neatly to classes, workouts or weekend trips.\nBeyond FILA's signature sporty spirit, Echappe stands out with a modern, bold design that pairs easily with many outfits. 👟 From sporty looks to minimalist sets, it's the moment to pick a new item and be "on trend" for Back To School.\n📍 Visit FILA at Vincom Mega Mall Times City, try the Echappe designs and pick the version that suits your style.\n💬 Which Echappe pair will you choose for the new school year? Comment below and bring your best friends to Vincom!\n#Vincom #VincomMegaMallTimesCity #MuaSamTaiVincom\n*Terms & conditions apply.
+Back To School mà tủ giày chưa được F5 thì phải làm sao? 👀👟 Từ 03–17/09/2025, mua sản phẩm thuộc BST Echappe của FILA sẽ được tặng ngay 01 túi đựng giày FILA 🎁 Ghé FILA tại Vincom Mega Mall Times City chọn ngay đôi sneaker cho outfit tựu trường thật chất. Thả tim, comment và tag hội bạn mê sneaker vào đây nhé! #Vincom #VincomMegaMallTimesCity #BackToSchool #SneakerStyle #ShoppingTime	Back To School and your shoe rack still needs a refresh? 👀👟 From 03–17/09/2025, buy any product from FILA's Echappe collection and get 01 FREE FILA shoe bag 🎁 Visit FILA at Vincom Mega Mall Times City and pick the sneakers for a sharp back-to-school outfit. Like, comment and tag your sneaker-loving friends here!\n#Vincom #VincomMegaMallTimesCity #BackToSchool #SneakerStyle #ShoppingTime
+Back To School cùng FILA: Mua BST Echappe, nhận ngay túi đựng giày	Back To School with FILA: buy from the Echappe collection, get a shoe bag
+Từ 03/09 đến 17/09/2025, mua sản phẩm thuộc bộ sưu tập Echappe của FILA và nhận 01 túi đựng giày. Ghé FILA tại Vincom Mega Mall Times City để khám phá ưu đãi mùa tựu trường.	From 03/09 to 17/09/2025, buy any product from FILA's Echappe collection and get 01 shoe bag. Visit FILA at Vincom Mega Mall Times City for the back-to-school offer.
+Mùa tựu trường là thời điểm lý tưởng để làm mới phong cách và chuẩn bị cho những hành trình mới. 📚 Từ 03/09 đến hết 17/09/2025, khi mua sắm sản phẩm thuộc bộ sưu tập Echappe, khách hàng sẽ được tặng 01 túi đựng giày FILA. Đây là món quà tiện dụng để đồng hành cùng bạn trong lịch học, lịch tập và những hoạt động thường ngày.	Back to school is the ideal time to refresh your style and get ready for new journeys. 📚 From 03/09 to 17/09/2025, customers buying any product from the Echappe collection get 01 FILA shoe bag, a handy gift for classes, workouts and everyday activities.
+👟 Với thiết kế hiện đại, cá tính và dễ phối cùng nhiều phong cách, Echappe là gợi ý phù hợp để bạn F5 tủ giày cho mùa Back To School. Mời bạn ghé FILA tại Vincom Mega Mall Times City để khám phá các thiết kế nổi bật, lựa chọn sản phẩm yêu thích và nhận quà trong thời gian chương trình diễn ra.	👟 With a modern, bold design that pairs easily with many styles, Echappe is a good pick to refresh your shoe rack for Back To School. Visit FILA at Vincom Mega Mall Times City to explore the standout designs, choose your favourite and collect your gift during the programme.
+← Xem order	← See the order

@@ -29,8 +29,8 @@
 [data-section="case4-tiep-can"] .s-case4-ths--ic { display: grid; place-items: center; width: 52px; border-radius: 8px; background: var(--n50); box-shadow: inset 0 0 0 1px var(--nl); color: var(--c-ink-800); margin-right: 16px; }
 [data-section="case4-tiep-can"] .s-case4-ths--ic .icon { width: 20px; height: 20px; }
 [data-section="case4-tiep-can"] .s-case4-mx__role,
-[data-section="case4-tiep-can"] .s-case4-mx__me { font-size: var(--fs-small); line-height: 1.5; color: var(--c-ink-800); text-wrap: pretty; }
-[data-section="case4-tiep-can"] .s-case4-mx__msg { padding-left: var(--sp-3); border-left: 3px solid var(--n); font-family: var(--font-head); font-size: 1.0625rem; line-height: 1.35; color: var(--c-ink-900); text-wrap: pretty; }
+[data-section="case4-tiep-can"] .s-case4-mx__me { font-size: var(--fs-small); line-height: 1.5; color: var(--c-ink-800); text-wrap: wrap; }
+[data-section="case4-tiep-can"] .s-case4-mx__msg { padding-left: var(--sp-3); border-left: 3px solid var(--n); font-family: var(--font-head); font-size: 1.0625rem; line-height: 1.35; color: var(--c-ink-900); text-wrap: wrap; }
 [data-section="case4-tiep-can"] .s-case4-mx__msg.is-none { border-left-color: var(--c-line); color: var(--c-ink-600); }
 [data-section="case4-tiep-can"] .s-case4-mx__lb { display: none; }
 [data-section="case4-tiep-can"] .s-case4-mx__go { justify-self: end; }
@@ -72,4 +72,4 @@
   [data-section="case4-tiep-can"] .s-case4-go--none { display: none; }
 }
 /* Ngắt dòng gọn (26/12) */
-[data-section="case4-tiep-can"] :where(.s-case4-mx__r--h span, .s-case4-mx__ch small, .s-case4-mx__me, .s-case4-mx__role, .s-case4-mx__msg) { text-wrap: balance; }
+[data-section="case4-tiep-can"] :where(.s-case4-mx__r--h span, .s-case4-mx__ch small, .s-case4-mx__me, .s-case4-mx__role, .s-case4-mx__msg) { text-wrap: wrap; }

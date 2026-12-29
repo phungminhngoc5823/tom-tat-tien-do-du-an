@@ -23,7 +23,7 @@
 .s-case1-tiep-can__tx { display: grid; gap: var(--sp-3); align-content: start; padding-inline: var(--sp-2); }
 .s-case1-tiep-can__n { display: flex; align-items: center; gap: 10px; font: 600 var(--fs-label)/1 var(--font-body); letter-spacing: .06em; color: var(--c-ink-600); }
 .s-case1-tiep-can__n i { width: 28px; height: 1px; background: currentColor; opacity: .5; }
-.s-case1-tiep-can__p { font-size: var(--fs-small); line-height: 1.65; color: var(--c-ink-800); text-wrap: pretty; }
+.s-case1-tiep-can__p { font-size: var(--fs-small); line-height: 1.65; color: var(--c-ink-800); text-wrap: wrap; }
 .s-case1-tiep-can__p b { display: block; margin-bottom: 4px; font: 500 1.2rem/1.3 var(--font-head); color: var(--c-ink-900); }
 .s-case1-tiep-can__claim { display: inline-block; padding: 1px 9px; border-radius: var(--r-pill); font-size: var(--fs-label); font-weight: 600; line-height: 1.6; }
 .s-case1-tiep-can__claim--0 { background: var(--n1-50); color: var(--n1-text); box-shadow: inset 0 0 0 1px var(--n1-line); }

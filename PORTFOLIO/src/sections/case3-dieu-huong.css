@@ -8,7 +8,7 @@
 .s-case3-dieu-huong__k { font: 600 var(--fs-label)/1 var(--font-body); letter-spacing: .06em; text-transform: uppercase; color: var(--c-ink-600); }
 .s-case3-dieu-huong__t { display: block; font: 500 clamp(2rem, 1.3rem + 2.2vw, 3.25rem)/1.1 var(--font-head); color: var(--c-ink-900); }
 .s-case3-dieu-huong__tags { margin: 0; }
-.s-case3-dieu-huong__g { max-width: 440px; text-wrap: pretty; font-size: var(--fs-small); line-height: 1.6; color: var(--c-ink-800); }
+.s-case3-dieu-huong__g { max-width: 440px; text-wrap: wrap; font-size: var(--fs-small); line-height: 1.6; color: var(--c-ink-800); }
 .s-case3-dieu-huong__go { display: grid; place-items: center; width: 52px; height: 52px; margin-top: 8px; border-radius: 50%; background: var(--c-ink-900); color: #fff; transition: transform .3s; }
 .s-case3-dieu-huong__card:hover .s-case3-dieu-huong__go { transform: translateX(6px); }
 .s-case3-dieu-huong__media { position: relative; min-height: 260px; background: radial-gradient(70% 70% at 60% 40%, #fff, transparent 70%), linear-gradient(160deg, var(--t50), var(--tl)); }

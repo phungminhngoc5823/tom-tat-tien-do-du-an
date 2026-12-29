@@ -78,8 +78,6 @@
 .s-case4-mo-dau__stat, .s-case4-mo-dau__stat--hero { padding: var(--sp-5); }
 }
 .container { position: relative; }
-h2, h3, ul, ol, figure) { margin: 0; }
-ol) { list-style: none; padding: 0; }
 .s-case4-mo-dau__w-k1a { position: relative; }
 .s-case4-mo-dau__w-band { background:
   radial-gradient(45% 60% at 10% 16%, color-mix(in oklab, var(--n4-line) 55%, transparent), transparent 70%),
@@ -110,22 +108,15 @@ ol) { list-style: none; padding: 0; }
 .s-case4-mo-dau__w-trio__app img { border-radius: 16px; }
 .s-case4-mo-dau__w-spec5 { grid-template-columns: minmax(0, 1fr) !important; }
 }
-.s-case4-mo-dau__w-band ul { display: grid; gap: var(--sp-3); margin: var(--sp-4) 0 0; padding: 0; list-style: none; }
-.s-case4-mo-dau__w-band li { display: flex; gap: 10px; align-items: baseline; font-size: var(--fs-small); line-height: 1.55; color: var(--c-ink-800); }
-.s-case4-mo-dau__w-band { margin-top: var(--sp-8); padding: var(--sp-5) var(--sp-6); border-radius: var(--r-lg); background: var(--c-alt); box-shadow: inset 0 0 0 1px var(--c-line); }
-.s-case4-mo-dau__w-band ul { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--sp-3); }
-@media (max-width: 1023px) {
-.s-case4-mo-dau__w-band ul { grid-auto-flow: row; grid-template-columns: minmax(0, 1fr); }
-}
 /* 25/12: H1 cân dòng để chữ "Vincom" không rơi lẻ ở khổ hẹp; cột chữ không bị nới bởi cụm không ngắt. */
 .s-case4-mo-dau__txt { grid-template-columns: minmax(0, 1fr); }
 .s-case4-mo-dau__w-h1 { text-wrap: balance; }
 
 /* Riêng case 3 (từ wireframe c3.css) */
 [data-section="case4-mo-dau"] { position: relative; }
-[data-section="case4-mo-dau"] :where(p, h1, h2, h3, ul, ol, figure) { margin: 0; }
+:where([data-section="case4-mo-dau"]) :where(p, h1, h2, h3, ul, ol, figure) { margin: 0; }
 [data-section="case4-mo-dau"] :where(ul, ol) { padding: 0; list-style: none; }
-[data-section="case4-mo-dau"] .s-case4-tag--plain { background: var(--c-surface) !important; box-shadow: inset 0 0 0 1px var(--c-line); }
+[data-section="case4-mo-dau"] .s-case4-tag--plain { background: transparent !important; box-shadow: none; padding-inline: 0 !important; }
 [data-section="case4-mo-dau"] .s-case4-tag--plain::before { display: none !important; }
 [data-section="case4-mo-dau"] .s-case4-trio { display: grid; grid-template-columns: .55fr 1fr 1fr; gap: var(--sp-6); align-items: end; max-width: 1080px; margin: var(--sp-12) auto 0; }
 [data-section="case4-mo-dau"] .s-case4-trio figure { display: grid; gap: var(--sp-3); }
@@ -151,10 +142,11 @@ ol) { list-style: none; padding: 0; }
 /* Riêng case 4 (từ wireframe) */
 [data-section="case4-mo-dau"] .s-case4-st { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: var(--r-pill); background: rgba(255,255,255,.7); box-shadow: inset 0 0 0 1px var(--c-line); font-size: var(--fs-label); font-weight: 600; color: var(--c-ink-800); margin: 0; }
 [data-section="case4-mo-dau"] .s-case4-st__dot { width: 7px; height: 7px; border-radius: 50%; background: var(--c-ink-600); }
-[data-section="case4-mo-dau"] .s-case4-mo-dau__top { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3) var(--sp-4); }
+[data-section="case4-mo-dau"] .s-case4-st { justify-self: end; }
+@media (max-width: 767px) { [data-section="case4-mo-dau"] .s-case4-st { justify-self: start; } }
 [data-section="case4-mo-dau"] .s-case4-num .s-case4-name__v b { font-weight: 500; }
 [data-section="case4-mo-dau"] .s-case4-num__u { font-family: var(--font-body); font-size: 1rem; font-weight: 600; color: var(--c-ink-800); }
 [data-section="case4-mo-dau"] .s-case4-ph img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 [data-section="case4-mo-dau"] .s-case4-trio .s-case4-br img { aspect-ratio: 16 / 10.5; object-fit: cover; object-position: top; width: 100%; }
-[data-section="case4-mo-dau"] .s-case4-tag--plain { background: var(--c-surface) !important; box-shadow: inset 0 0 0 1px var(--c-line); }
+[data-section="case4-mo-dau"] .s-case4-tag--plain { background: transparent !important; box-shadow: none; padding-inline: 0 !important; }
 [data-section="case4-mo-dau"] .s-case4-tag--plain::before { display: none !important; }

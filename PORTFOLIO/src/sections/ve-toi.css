@@ -44,7 +44,7 @@
 .s-ve-toi__blk { padding: 26px 0; border-bottom: 1px solid var(--c-line); }
 .s-ve-toi__blk:last-child { border-bottom: 0; }
 .s-ve-toi .s-ve-toi__blk > .s-ve-toi__lbl { margin-bottom: 16px; }
-.s-ve-toi__intro { margin: 0; font-family: var(--font-head); font-size: clamp(1.2rem, 1.08rem + .5vw, 1.45rem); line-height: 1.5; color: var(--c-ink-900); text-wrap: pretty; }
+.s-ve-toi__intro { margin: 0; font-family: var(--font-head); font-size: clamp(1.2rem, 1.08rem + .5vw, 1.45rem); line-height: 1.5; color: var(--c-ink-900); text-wrap: wrap; }
 .s-ve-toi__pr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 32px; margin: 0; padding: 0; list-style: none; }
 .s-ve-toi__pr li { display: flex; gap: 14px; }
 .s-ve-toi__pn { flex: none; width: 30px; font: 500 1.25rem/1.2 var(--font-head); color: var(--c-ink-600); }

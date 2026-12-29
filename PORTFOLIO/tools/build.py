@@ -44,8 +44,8 @@ RE_RANGE = re.compile(r'(\d)–(\d)')
 def fix_text(s, compounds):
     for c in compounds:
         for v in {c, c.replace('&', '&amp;')}:  # trong HTML, "&" nằm dưới dạng &amp;
-            if v in s:
-                s = s.replace(v, v.replace(' ', NBSP))
+            if v in s:  # chỉ khớp trọn từ (29/12: "lead gen" từng dính vào "lead generation")
+                s = re.sub(r'(?<![\w-])' + re.escape(v) + r'(?![\w-])', v.replace(' ', NBSP), s)
     # Bản EN: năm (2025, 2026…) không nối với chữ sau, tránh cụm không ngắt quá dài trong cột hẹp
     s = RE_NUM.sub(lambda m: m.group(0) if compounds is EN and re.fullmatch(r'(19|20)\d\d', m.group(1)) else m.group(1) + NBSP, s)
     s = RE_DOT.sub(NBSP + '· ', s)
@@ -58,10 +58,13 @@ RE_ATTR = re.compile(r'(data-(vi|en)(?:-[a-z-]+)?)="([^"]*)"')
 
 def no_widow(s):
     """Bản EN: nối hai từ cuối bằng U+00A0 để dòng cuối không còn một chữ lẻ (câu ≥ 3 từ).
-    Từ cuối rất ngắn (số đếm, "it"…) thì nối thêm một từ nữa. Cụm không ngắt sau khi nối ≤ 20 ký tự (tính từng đoạn giữa các dấu gạch nối)."""
+    Từ cuối rất ngắn (số đếm, "it"…) thì nối thêm một từ nữa. Cụm không ngắt sau khi nối ≤ 24 ký tự (tính từng đoạn giữa các dấu gạch nối)."""
     def strip(x):
         return re.sub(r'&lt;.*?&gt;', '', x)
     if len(strip(s).split()) < 3:
+        return s
+    t = strip(s).rstrip()
+    if t.rfind(NBSP) > t.rfind(' '):  # đã nối rồi (process_html chạy nhiều lượt) → giữ nguyên
         return s
 
     def last_space(end):
@@ -79,11 +82,13 @@ def no_widow(s):
             cuts.append(k)
     j = last_space(min(cuts))
     run = strip(s[j + 1:]).replace('&amp;', '&')
-    if max(len(x) for x in re.split(r'(?<=-)', run)) > 20:  # dấu gạch nối vẫn ngắt được
+    if max(len(x) for x in re.split(r"(?<=-)", run)) > 24:  # dấu gạch nối vẫn ngắt được (20 → 24 ký tự, 29/12)
         return s
     total = len(strip(s[s.rfind('&gt;') + 4:] if '&gt;' in s else s).split())  # chỉ đếm đoạn chữ sau thẻ cuối (bỏ nhãn đi kèm)
     if len(run.split()) > max(3, total - 2):  # không để cụm dính nuốt gần hết câu ("Content / for 3 landing pages")
         return s
+    if len(run.split()) > 2 and total < 7:  # câu ngắn (tiêu đề, tên dự án): chỉ nối 2 từ cuối, tránh "1Office / landing page system" (29/12)
+        cuts = cuts[:1]
     for c in cuts:
         s = s[:c] + NBSP + s[c + 1:]
     return s
@@ -91,7 +96,7 @@ def no_widow(s):
 
 def process_html(markup):
     """Áp fix_text cho text node (ngoài <style>/<script>/<svg>) và giá trị data-vi / data-en."""
-    out, skip = [], None
+    out, skip, widow_next = [], None, False
     for part in re.split(r'(<[^>]+>)', markup):
         if part.startswith('<'):
             tag = re.match(r'</?\s*([a-zA-Z0-9]+)', part)
@@ -103,13 +108,17 @@ def process_html(markup):
                 continue
             if name in ('style', 'script', 'svg') and not part.startswith('</') and not part.endswith('/>'):
                 skip = name
+            same = ' data-en=""' in part  # 29/12: bản EN dùng lại chữ VI (thường là chữ tiếng Anh) → cũng chống chữ lẻ cuối dòng
+            widow_next = same
             part = RE_ATTR.sub(lambda m: m.group(0) if m.group(1).endswith('-href') else
-                               f'{m.group(1)}="{fix_text(m.group(3), VN)}"' if m.group(2) == 'vi' else
+                               f'{m.group(1)}="{no_widow(fix_text(fix_text(m.group(3), VN), EN)) if same and m.group(1) == "data-vi" else no_widow(fix_text(m.group(3), VN)) if m.group(1) == "data-vi" else fix_text(m.group(3), VN)}"' if m.group(2) == 'vi' else
                                f'{m.group(1)}="{no_widow(fix_text(m.group(3), EN)) if m.group(1) == "data-en" else fix_text(m.group(3), EN)}"',
                                part)
             out.append(part)
         else:
-            out.append(part if skip else fix_text(part, VN))
+            out.append(part if skip else (no_widow(fix_text(fix_text(part, VN), EN)) if widow_next and part.strip() else no_widow(fix_text(part, VN))))  # 29/12: VI cũng chống chữ lẻ, thay cho text-wrap: pretty
+            if part.strip():
+                widow_next = False
     return ''.join(out)
 
 

@@ -1,5 +1,5 @@
 /* Case 4 · Điều hướng (chép từ case2-dieu-huong.css) */
-.s-case4-dieu-huong :where(h1, h2, h3, p, li, span, b, a) { text-wrap: pretty; }
+.s-case4-dieu-huong :where(h1, h2, h3, p, li, span, b, a) { text-wrap: wrap; }
 .s-case4-dieu-huong { padding-block: var(--section-y); }
 .s-case4-dieu-huong :where(p, h1, h2, h3, ul, ol, figure) { margin: 0; }
 .s-case4-dieu-huong :where(ul, ol) { list-style: none; padding: 0; }

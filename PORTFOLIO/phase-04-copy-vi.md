@@ -228,7 +228,7 @@ Phùng Minh Ngọc · phungminhngoc5823@gmail.com · © 2026
 - [ẢNH] Hệ nhân vật Nhân sự số: 4 vai trò (Marketing, Nhân sự, Sales, Phòng ban khác) × 4 phong cách (line art, line art nền tối, 2D, 3D). *(Ghi chú dev, không hiển thị: phần hình ảnh, không phải PIC trang.)*
 
 ### K5 · Kết quả & bài học
-- **Kết quả theo trang:** 1CRM: trang làm chuẩn cho các trang Product sau, QA nội bộ 77 → 86/100 🟢 · 1SIGN: demo đầu tiên trong ngày nhận input 🟢 · SME: Hero viết lại từ 6 pain point chung của ≥ 3 ICP 🟢 · Conversion sau go-live [CHỜ]. *(Không nhắc lại 3 số ở K1.)*
+- **Kết quả theo trang:** 1CRM: trang làm chuẩn cho các trang Product sau 🟢 · 1SIGN: demo đầu tiên trong ngày nhận input 🟢 · SME: Hero viết lại từ 6 pain point chung của ≥ 3 ICP 🟢 · Conversion sau go-live [CHỜ]. *(Không nhắc lại 3 số ở K1.)*
 - **Bài học:**
   - **Positioning chốt trước, layout theo sau.** Trang nào ôm nhiều bài toán thì phần giữa trang tự loãng. Mỗi trang chỉ nên trả lời một câu hỏi của một nhóm người đọc.
   - **Chuẩn hoá phần khung để dồn thời gian cho messaging.** Có master layout theo category, mỗi trang mới chỉ còn phải giải bài toán positioning, không phải thiết kế lại cấu trúc.

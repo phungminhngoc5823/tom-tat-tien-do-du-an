@@ -22,4 +22,4 @@
   [data-section="case4-ket-qua"] .s-case4-ed { grid-template-columns: minmax(0, 1fr); gap: var(--sp-8); }
 }
 /* Ngắt dòng gọn (26/12) */
-[data-section="case4-ket-qua"] :where(.s-case4-ed__b, .s-case4-ed__res li span) { text-wrap: balance; }
+[data-section="case4-ket-qua"] :where(.s-case4-ed__b, .s-case4-ed__res li span) { text-wrap: wrap; }

@@ -78,8 +78,6 @@
 .s-case3-mo-dau__stat, .s-case3-mo-dau__stat--hero { padding: var(--sp-5); }
 }
 .container { position: relative; }
-h2, h3, ul, ol, figure) { margin: 0; }
-ol) { list-style: none; padding: 0; }
 .s-case3-mo-dau__w-k1a { position: relative; }
 .s-case3-mo-dau__w-band { background:
   radial-gradient(45% 60% at 10% 16%, color-mix(in oklab, var(--n4-line) 55%, transparent), transparent 70%),
@@ -110,22 +108,15 @@ ol) { list-style: none; padding: 0; }
 .s-case3-mo-dau__w-trio__app img { border-radius: 16px; }
 .s-case3-mo-dau__w-spec5 { grid-template-columns: minmax(0, 1fr) !important; }
 }
-.s-case3-mo-dau__w-band ul { display: grid; gap: var(--sp-3); margin: var(--sp-4) 0 0; padding: 0; list-style: none; }
-.s-case3-mo-dau__w-band li { display: flex; gap: 10px; align-items: baseline; font-size: var(--fs-small); line-height: 1.55; color: var(--c-ink-800); }
-.s-case3-mo-dau__w-band { margin-top: var(--sp-8); padding: var(--sp-5) var(--sp-6); border-radius: var(--r-lg); background: var(--c-alt); box-shadow: inset 0 0 0 1px var(--c-line); }
-.s-case3-mo-dau__w-band ul { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--sp-3); }
-@media (max-width: 1023px) {
-.s-case3-mo-dau__w-band ul { grid-auto-flow: row; grid-template-columns: minmax(0, 1fr); }
-}
 /* 25/12: H1 cân dòng để chữ "Vincom" không rơi lẻ ở khổ hẹp; cột chữ không bị nới bởi cụm không ngắt. */
 .s-case3-mo-dau__txt { grid-template-columns: minmax(0, 1fr); }
 .s-case3-mo-dau__w-h1 { text-wrap: balance; }
 
 /* Riêng case 3 (từ wireframe c3.css) */
 [data-section="case3-mo-dau"] { position: relative; }
-[data-section="case3-mo-dau"] :where(p, h1, h2, h3, ul, ol, figure) { margin: 0; }
+:where([data-section="case3-mo-dau"]) :where(p, h1, h2, h3, ul, ol, figure) { margin: 0; }
 [data-section="case3-mo-dau"] :where(ul, ol) { padding: 0; list-style: none; }
-[data-section="case3-mo-dau"] .s-case3-tag--plain { background: var(--c-surface) !important; box-shadow: inset 0 0 0 1px var(--c-line); }
+[data-section="case3-mo-dau"] .s-case3-tag--plain { background: transparent !important; box-shadow: none; padding-inline: 0 !important; }
 [data-section="case3-mo-dau"] .s-case3-tag--plain::before { display: none !important; }
 [data-section="case3-mo-dau"] .s-case3-trio { display: grid; grid-template-columns: .55fr 1fr 1fr; gap: var(--sp-6); align-items: end; max-width: 1080px; margin: var(--sp-12) auto 0; }
 [data-section="case3-mo-dau"] .s-case3-trio figure { display: grid; gap: var(--sp-3); }

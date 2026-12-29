@@ -21,7 +21,20 @@ def lab_doc():
     s = s.replace('__CSS__', (H / 'lab.css').read_text(encoding='utf-8'))
     s = s.replace('__JS__', (H / 'lab.js').read_text(encoding='utf-8'))
     s = s.replace('__DATA__', json.dumps(d, ensure_ascii=False).replace('</', '<\\/'))
-    return s.replace('__LOGO__', b64(H / 'logo.png', 'image/png')).replace('__MARK__', b64(H / 'ai-mark.png', 'image/png'))
+    s = s.replace('__LOGO__', b64(H / 'logo.png', 'image/png')).replace('__MARK__', b64(H / 'ai-mark.png', 'image/png'))
+    return i18n(s, H)
+
+
+def i18n(s, folder):
+    """Chèn lớp dịch EN (29/12): từ điển folder/en.tsv + src/demo/_i18n.js, ngay trước </body>."""
+    pairs = []
+    for l in (folder / 'en.tsv').read_text(encoding='utf-8').splitlines():
+        if l.strip() and not l.startswith('#') and '\t' in l:
+            pairs.append(l.split('\t', 1))
+    js = (folder.parent / '_i18n.js').read_text(encoding='utf-8')
+    tag = '<script>window.I18N=' + json.dumps(pairs, ensure_ascii=False).replace('</', '<\\/') + ';</script><script>' + js + '</script>'
+    assert s.count('</body>') == 1
+    return s.replace('</body>', tag + '</body>')
 
 
 def main():

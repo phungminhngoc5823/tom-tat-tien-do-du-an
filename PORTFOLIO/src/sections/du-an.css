@@ -21,21 +21,21 @@
 
 /* ---- chữ ---- */
 .s-du-an__body { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: var(--sp-4); flex: 1; padding: var(--sp-6) var(--sp-8) var(--sp-5); }
-.s-du-an__title { margin: calc(-1 * var(--sp-2)) 0 0; font-size: var(--fs-h3); text-wrap: balance; }
+.s-du-an__title { margin: calc(-1 * var(--sp-2)) 0 0; font-size: var(--fs-h3); text-wrap: wrap; }
 .s-du-an__card--feat .s-du-an__title { font-size: var(--fs-h3-lg); }
 .s-du-an__pl { color: var(--c-ink-800); }  /* B2B / B2C: chữ thường, không chấm màu */
-.s-du-an__txt { margin: 0; font-size: var(--fs-small); line-height: 1.6; color: var(--c-ink-800); text-wrap: pretty; }
+.s-du-an__txt { margin: 0; font-size: var(--fs-small); line-height: 1.6; color: var(--c-ink-800); text-wrap: wrap; }
 .s-du-an__f--kq { padding-top: var(--sp-4); border-top: 1px solid var(--c-line); }
 .s-du-an__card--feat .s-du-an__f--kq { border-top-color: #FDDCCB; }
 .s-du-an__list { margin: 0; padding: 0; display: grid; gap: var(--sp-2); font-size: var(--fs-small); line-height: 1.55; color: var(--c-ink-800); }
-.s-du-an__list li { position: relative; padding-left: 16px; text-wrap: pretty; }
+.s-du-an__list li { position: relative; padding-left: 16px; text-wrap: wrap; }
 .s-du-an__list li::before { content: ""; position: absolute; left: 2px; top: .68em; width: 5px; height: 5px; border-radius: 50%; background: var(--c-ink-600); }
 .s-du-an__list b { font-weight: 600; color: var(--c-ink-900); }
 .s-du-an__stats { margin-top: var(--sp-1); }  /* C-STAT (02-components) */
 .s-du-an__stats .stat__num { font-size: clamp(2rem, 1.6rem + 1.4vw, 2.75rem); }
 /* Điểm nhấn: ô nền nhạt + sao 4 cánh (CSS) + gạch gradient chữ ký --sig bên trái */
 .s-du-an__dn { position: relative; display: flex; gap: 10px; align-items: flex-start; margin: 0; padding: 12px 14px 12px 16px; overflow: hidden;
-  border-radius: var(--r-md); font-size: var(--fs-small); line-height: 1.55; color: var(--c-ink-900); background: var(--c-alt); text-wrap: pretty; }
+  border-radius: var(--r-md); font-size: var(--fs-small); line-height: 1.55; color: var(--c-ink-900); background: var(--c-alt); text-wrap: wrap; }
 .s-du-an__dn::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--sig); }
 .s-du-an__card--feat .s-du-an__dn { background: rgba(255, 255, 255, .75); }
 .s-du-an__star { flex: none; width: 14px; height: 14px; margin-top: 3px; background: var(--c-ink-900);
@@ -89,7 +89,7 @@
 /* ---- < 768 ---- */
 @media (max-width: 767px) {
   .s-du-an__head { margin-bottom: var(--sp-8); }
-  .s-du-an__sub { text-wrap: pretty; }
+  .s-du-an__sub { text-wrap: wrap; }
   .s-du-an__grid { gap: var(--sp-5); }
   .s-du-an__card { border-radius: var(--r-lg); }
   .s-du-an__body { padding: var(--sp-5) var(--sp-5) var(--sp-4); row-gap: var(--sp-3); }

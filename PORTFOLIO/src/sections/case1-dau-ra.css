@@ -2,6 +2,7 @@
 .s-case1-dau-ra { padding-block: var(--section-y); }
 .s-case1-dau-ra :where(p, h2, h3, ul, figure) { margin: 0; }
 .s-case1-dau-ra img { display: block; max-width: 100%; height: auto; }
+.s-case1-dau-ra [data-n="n5"] { --a: var(--n5-50); --b: var(--n5-line); --m: var(--n5-mid); --t: var(--n5-text); }
 .s-case1-dau-ra [data-n="n1"] { --a: var(--n1-50); --b: var(--n1-line); --m: var(--n1-mid); --t: var(--n1-text); }
 .s-case1-dau-ra [data-n="n2"] { --a: var(--n2-50); --b: var(--n2-line); --m: var(--n2-mid); --t: var(--n2-text); }
 .s-case1-dau-ra__h2 { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-h2); line-height: var(--lh-head); color: var(--c-ink-900); }

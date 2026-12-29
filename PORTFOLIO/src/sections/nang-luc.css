@@ -23,7 +23,7 @@
 .s-nang-luc__name { width: 34%; text-align: left; font-weight: 400; padding-left: 12px !important; }
 .s-nang-luc__code { margin-bottom: 8px; }
 .s-nang-luc__name h3 { margin: 0; font-size: var(--fs-h3); line-height: 1.2; }
-.s-nang-luc__desc { margin: 6px 0 0; font-size: var(--fs-small); color: var(--c-ink-600); max-width: 36ch; text-wrap: pretty; }
+.s-nang-luc__desc { margin: 6px 0 0; font-size: var(--fs-small); color: var(--c-ink-600); max-width: 36ch; text-wrap: wrap; }
 .s-nang-luc__mproj, .s-nang-luc__mlbl { display: none; }
 .s-nang-luc__ex ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 7px; }
 .s-nang-luc__ex li { position: relative; padding-left: 18px; font-size: var(--fs-small); color: var(--c-ink-800); }

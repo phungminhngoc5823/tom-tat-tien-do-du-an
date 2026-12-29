@@ -122,7 +122,7 @@ async function breaksPage(page, w) {
       const page = await ctx.newPage();
       page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') out.console.push(`${lang}@${w}: [${m.type()}] ${m.text()}`); });
       page.on('pageerror', e => out.console.push(`${lang}@${w}: [pageerror] ${e.message}`));
-      await page.goto(url + (lang === 'en' ? '?lang=en' : ''), { waitUntil: 'load' });
+      await page.goto(url + '?lang=' + lang, { waitUntil: 'load' });  // 29/12: mặc định EN, nên ghi rõ ngôn ngữ
       await page.evaluate(() => document.fonts.ready);
       // Section có hiệu ứng vào trang gắn data-anim="run"; chờ chạy xong rồi mới đo/chụp
       await page.waitForFunction(() => !document.querySelector('[data-anim="run"]'), null, { timeout: 5000 }).catch(() => {});
@@ -141,13 +141,15 @@ async function breaksPage(page, w) {
     const p = await ctx.newPage();
     await p.goto(url, { waitUntil: 'load' });
     const t = [];
-    await p.click('[data-lang-btn="en"]');
-    t.push({ test: 'Bấm EN → <html lang="en">, lưu pf_lang=en, URL có ?lang=en', ok: await p.evaluate(() => document.documentElement.lang === 'en' && localStorage.getItem('pf_lang') === 'en' && location.search.includes('lang=en')) });
-    t.push({ test: 'Thiếu bản EN → giữ chữ VI, gắn lang="vi" cho phần tử', ok: await p.evaluate(() => { const a = document.querySelector('.s-header__brand'); return a.textContent.includes('Ngọc') && a.getAttribute('lang') === 'vi'; }) });
-    await p.goto(url, { waitUntil: 'load' });
-    t.push({ test: 'Tải lại không tham số → nhớ EN từ localStorage', ok: await p.evaluate(() => document.documentElement.lang === 'en') });
+    // 29/12: mặc định tiếng Anh; ?lang=vi ghi đè
+    t.push({ test: 'Mở không tham số → mặc định <html lang="en">', ok: await p.evaluate(() => document.documentElement.lang === 'en') });
     await p.click('[data-lang-btn="vi"]');
-    t.push({ test: 'Bấm VI → <html lang="vi">, URL bỏ ?lang', ok: await p.evaluate(() => document.documentElement.lang === 'vi' && !location.search.includes('lang=')) });
+    t.push({ test: 'Bấm VI → <html lang="vi">, lưu pf_lang=vi, URL có ?lang=vi', ok: await p.evaluate(() => document.documentElement.lang === 'vi' && localStorage.getItem('pf_lang') === 'vi' && location.search.includes('lang=vi')) });
+    await p.goto(url, { waitUntil: 'load' });
+    t.push({ test: 'Tải lại không tham số → nhớ VI từ localStorage', ok: await p.evaluate(() => document.documentElement.lang === 'vi') });
+    await p.click('[data-lang-btn="en"]');
+    t.push({ test: 'Bấm EN → <html lang="en">, URL bỏ ?lang', ok: await p.evaluate(() => document.documentElement.lang === 'en' && localStorage.getItem('pf_lang') === 'en' && !location.search.includes('lang=')) });
+    t.push({ test: 'Thiếu bản EN → giữ chữ VI, gắn lang="vi" cho phần tử', ok: await p.evaluate(() => { const a = document.querySelector('.s-header__brand'); return a.textContent.includes('Ngọc') && a.getAttribute('lang') === 'vi'; }) });
     if (await p.evaluate(() => !!document.getElementById('nang-luc'))) {
       await p.click('.s-header__links a[href="#nang-luc"]');
       await p.waitForTimeout(900);
@@ -282,7 +284,7 @@ async function breaksPage(page, w) {
     await rm.close();
     const da = await browser.newContext({ viewport: { width: 1440, height: 900 } });
     const dp = await da.newPage();
-    await dp.goto(url, { waitUntil: 'load' });
+    await dp.goto(url + '?lang=vi', { waitUntil: 'load' });  // các kiểm tra riêng viết theo chữ VI
     if (await dp.evaluate(() => !!document.querySelector('[data-section="case1-mo-dau"]'))) {
       t.push({ test: 'Case 1 C1 · 1 H1 đúng copy; 2 tag N2 + N1; sub; 1 nút viền "Xem 1CRM ↗"; link "Dự án" về trang chủ #du-an; 2 ảnh có alt, ảnh nhúng sẵn (data:)', ok: await dp.evaluate(() => { const r = document.querySelector('[data-section="case1-mo-dau"]'); const h = document.querySelectorAll('h1'); const tg = [...r.querySelectorAll('.tag')].map(x => x.dataset.n).join(''); const b = r.querySelectorAll('.btn'); const im = [...r.querySelectorAll('img')]; return h.length === 1 && h[0].id === 's-case1-mo-dau-title' && h[0].textContent.replace(/\u00a0/g, ' ').trim() === 'Hệ thống landing page cho một nền tảng nhiều sản phẩm' && tg === '21' && !!r.querySelector('.s-case1-mo-dau__sub') && b.length === 1 && b[0].classList.contains('btn--secondary') && b[0].textContent.replace(/\u00a0/g, ' ').trim() === 'Xem 1CRM ↗' && r.querySelector('.s-case1-mo-dau__back').getAttribute('href') === '../../index.html#du-an' && im.length === 2 && im.every(i => i.alt && i.src.startsWith('data:image/webp') && i.complete && i.naturalWidth > 0); }) });
       t.push({ test: 'Case 1 K1 · lưới thông số 4 ô (bỏ Phối hợp, 25/12), mỗi ô 1 icon sprite; 1440: nằm trên 1 hàng; "Công cụ" là nhãn nhỏ', ok: await dp.evaluate(() => { const r = document.querySelector('[data-section="case1-mo-dau"]'); const li = [...r.querySelectorAll('.s-case1-mo-dau__spec > li')]; const ids = li.map(x => x.querySelector('use') && x.querySelector('use').getAttribute('href')); const tops = new Set(li.map(x => Math.round(x.getBoundingClientRect().top))); const ks = [...r.querySelectorAll('.s-case1-mo-dau__k')].map(x => x.textContent.trim()).join('|'); return li.length === 4 && ids.join() === '#i-building-2,#i-briefcase,#i-calendar,#i-wrench' && ids.every(id => !!document.querySelector('symbol' + id.replace('#', '#'))) && tops.size === 1 && ks === 'Công cụ'; }) });

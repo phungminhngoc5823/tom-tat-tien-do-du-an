@@ -1,5 +1,5 @@
 /* Case 4 · Đầu ra (chép từ case2-dau-ra.css) */
-.s-case4-dau-ra :where(h1, h2, h3, p, li, span, b, a) { text-wrap: pretty; }
+.s-case4-dau-ra :where(h1, h2, h3, p, li, span, b, a) { text-wrap: wrap; }
 .s-case4-dau-ra { padding-block: var(--section-y); }
 .s-case4-dau-ra :where(p, h1, h2, h3, ul, ol, figure) { margin: 0; }
 .s-case4-dau-ra :where(ul, ol) { list-style: none; padding: 0; }
@@ -77,3 +77,6 @@
 
 /* Riêng case 4 (từ wireframe) */
 
+/* 29/12: thẻ quảng cáo lớn không còn dải xám trên/dưới. Ảnh là bài đăng nền trắng, nên khoảng dư lấy nền trắng và ảnh nằm sát mép trên. */
+.s-case4-dau-ra__i.is-big .s-case4-dau-ra__img:has(.s-case4-dau-ra__pic--ad) { background: #fff; }
+.s-case4-dau-ra__i.is-big .s-case4-dau-ra__pic--ad { background: #fff; object-position: center top; }

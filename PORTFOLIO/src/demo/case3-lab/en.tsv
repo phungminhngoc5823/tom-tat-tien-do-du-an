@@ -1,0 +1,430 @@
+# VI → EN cho demo (29/12). Mỗi dòng: tiếng Việt<TAB>tiếng Anh; \n = xuống dòng; {n} = số bất kỳ.
+# Khớp theo nguyên văn (gộp khoảng trắng). Dùng bởi src/demo/_i18n.js qua tools/build_*_demo.py.
+Chọn demo	Choose a demo
+Viết tin nhắn...	Type a message...
+Gửi	Send
+Công ty TNHH...	Company Ltd...
+Nguyễn Văn A	John Nguyen
+Chatbot → hệ thống AI phía sau	Chatbot → the AI system behind it
+Assessment → báo cáo tổng quan	Assessment → overview report
+ICP L1 → ICP L2 → phân luồng	ICP L1 → ICP L2 → routing
+Dựa trên project thật · dữ liệu mẫu	Based on a real project · sample data
+Giao diện theo widget 1AI đang chạy trên 1office.vn	Interface modelled on the 1AI widget live on 1office.vn · translated from Vietnamese
+1AI · Trợ lý ảo 1Office	1AI · 1Office virtual assistant
+Chào mừng bạn đến với 1Office.	Welcome to 1Office.
+Tôi là trợ lý 1AI - sẵn sàng giải đáp câu hỏi của bạn về:	I'm the 1AI assistant, ready to answer your questions about:
+• Tính năng & giải pháp phù hợp	• Features & the right solutions
+• Tư vấn bảng giá & demo	• Pricing & demo advice
+Hỏi tôi bất cứ điều gì, hoặc chọn chủ đề bên dưới nhé!	Ask me anything, or pick a topic below!
+Đặt lịch demo miễn phí	Book a free demo
+Tư vấn giải pháp	Solution advice
+Bảng giá	Pricing
+HDSD phần mềm	Software user guide
+Viết tin nhắn	Type a message
+1AI hoạt động như thế nào	How 1AI works
+Hội thoại phía trước. Hệ thống AI vận hành phía sau.	The conversation in front. The AI system running behind.
+Luồng xử lý theo tình huống	Flow by scenario
+Chọn một tình huống bên trái để xem 1AI xử lý yêu cầu như thế nào.	Pick a scenario on the left to see how 1AI handles the request.
+Ý định · Intent	Intent
+Chưa xác định	Not identified
+Nguồn kiến thức	Knowledge source
+Chờ lựa chọn	Waiting for a choice
+Quy tắc áp dụng	Rules applied
+Bước tiếp theo	Next step
+Vai trò, nguyên tắc hội thoại, instruction theo intent, validation và guardrails.	Role, conversation principles, instructions by intent, validation and guardrails.
+AI chọn phần thông tin liên quan từ knowledge base để đưa vào context trả lời.	The AI picks the relevant information from the knowledge base and puts it into the answer context.
+Qualification, xử lý context và phân luồng demo / pricing / support.	Qualification, context handling and routing to demo / pricing / support.
+Thu thập dữ liệu cần thiết và chuyển sang bước xử lý phù hợp.	Collects the data needed and passes it to the right next step.
+Bản demo mô phỏng với tình huống tiêu biểu, không kết nối với chatbot đang chạy thật.	A simulated demo with typical scenarios, not connected to the live chatbot.
+Câu hỏi lấy nguyên văn bản khảo sát thật, rút gọn còn 4 bước · đã chọn sẵn câu trả lời mẫu	Questions taken verbatim from the real survey (translated from Vietnamese), cut to 4 steps · sample answers pre-selected
+Bài đánh giá giúp Anh/Chị định vị vị thế doanh nghiệp trên bản đồ AI & Tự động hóa, đồng thời nhận diện cơ hội tối ưu chi phí và tạo đà tăng trưởng vượt trội.	This assessment helps you place your business on the AI & Automation map and spot opportunities to cut costs and build growth momentum.
+Bắt đầu ngay để nhận báo cáo đánh giá và gợi ý cải thiện phù hợp với doanh nghiệp của Anh/Chị.	Start now to get an assessment report and improvement suggestions for your business.
+Bắt đầu đánh giá ngay →	Start the assessment →
+Xem báo cáo mẫu	See a sample report
+3–5 phút	3–5 min
+hoàn thành	to complete
+Bảo mật	Secure
+dữ liệu	data
+Cảm ơn Anh/Chị đã hoàn thành đánh giá	Thank you for completing the assessment
+Bản báo cáo chi tiết về Mức độ sẵn sàng ứng dụng AI của doanh nghiệp sẽ được gửi về email của Anh/Chị. Vui lòng cung cấp thông tin liên hệ để nhận báo cáo.	A detailed report on your business's AI readiness will be sent to your email. Please share your contact details to receive it.
+Số điện thoại	Phone number
+Bản demo bỏ qua bước để lại thông tin liên hệ.	The demo skips the contact details step.
+Xem báo cáo →	See the report →
+Công thức chấm điểm gốc không được đưa vào bản demo.	The original scoring formula is not included in the demo.
+Form đăng ký + chấm điểm trực tiếp, như bản đề xuất gửi Sales	Sign-up form + live scoring, as in the proposal sent to Sales
+Đăng ký nhận tư vấn 1Office	Sign up for 1Office advice
+Nhận đề xuất giải pháp phù hợp cho doanh nghiệp trên 50 nhân sự — dựa trên quy mô, ngành hoạt động và bài toán vận hành thực tế.	Get a solution proposal for businesses with over 50 staff, based on size, industry and real operating problems.
+Tên công ty	Company name
+Họ và tên	Full name
+Chức vụ	Job title
+Chọn chức vụ...	Choose a job title...
+Lãnh đạo	Executive
+Quản lý nhân sự	HR manager
+Quản lý cấp trung / Ops	Middle manager / Ops
+Quản lý CNTT	IT manager
+Nhân viên	Staff
+Khác	Other
+Khu vực	Region
+Chọn khu vực...	Choose a region...
+Hà Nội	Hanoi
+Hồ Chí Minh	Ho Chi Minh City
+Miền Bắc	North
+Miền Trung	Central
+Miền Nam	South
+Quy mô nhân sự	Company size
+Chọn quy mô...	Choose a size...
+100 - 300 nhân viên	100 - 300 employees
+300 - 500 nhân viên	300 - 500 employees
+500 - 1000 nhân viên	500 - 1000 employees
+Trên 1000 nhân viên	Over 1000 employees
+50 - 100 nhân viên	50 - 100 employees
+20 - 50 nhân viên	20 - 50 employees
+Dưới 20 nhân viên	Under 20 employees
+Ngành hoạt động	Industry
+Chọn ngành...	Choose an industry...
+Thương mại / Dịch vụ B2B	Trade / B2B services
+Thiết kế / Thi công	Design / Construction
+Chuỗi (F&B / Bán lẻ)	Chains (F&B / Retail)
+Sản xuất / Nhà máy	Manufacturing / Factory
+Bài toán đang gặp phải	Current problems
+Tìm giải pháp phù hợp	Find the right solution
+Thông tin được bảo mật	Your information is kept private
+Phản hồi trong 2 giờ làm việc	Reply within 2 working hours
+Không gửi spam quảng cáo	No promotional spam
+Điểm ICP tự động	Automatic ICP score
+Các trường dưới đây mô phỏng field có thể lấy thêm từ CRM/Sales để tính ICP L2.	The fields below simulate data that could come from CRM/Sales to calculate ICP L2.
+Trạng thái Sales	Sales status
+Đã ký hợp đồng	Contract signed
+Dùng thử	Trial
+Hẹn demo	Demo booked
+Đang tư vấn	In consultation
+Các trạng thái khác	Other statuses
+Quy mô L1 / L2	Size L1 / L2
+Chức vụ L1 / L2	Job title L1 / L2
+Ngành L1 / L2	Industry L1 / L2
+Pain theo ngành	Industry pain
+Chưa đủ ICP: mass route hoặc nurture	Not ICP yet: mass route or nurture
+L1 lấy từ form. L2 = form + pain + sales status. Khi triển khai thật, trạng thái Sales sẽ được lấy từ CRM thay vì chọn tay tại đây.	L1 comes from the form. L2 = form + pain + sales status. In a real rollout, the Sales status comes from the CRM instead of being picked by hand here.
+Bản demo không dùng trọng số chấm điểm thật và không chứa dữ liệu ICP nội bộ.	The demo does not use the real scoring weights and contains no internal ICP data.
+Luồng xử lý được cập nhật theo tình huống bạn vừa chọn.	The flow updates to match the scenario you just picked.
+1AI đang trả lời	1AI is replying
+Tôi có thể hỗ trợ đặt lịch demo. Bạn cho tôi biết quy mô doanh nghiệp và nhu cầu chính để điều phối đúng tư vấn viên nhé.	I can help you book a demo. Tell me your company size and main need so I can match you with the right consultant.
+Đặt lịch demo	Book a demo
+Thông tin sản phẩm · Demo context	Product information · Demo context
+Xác định quy mô → nhu cầu → chuyển demo	Identify size → need → hand over to demo
+Để tư vấn phù hợp, doanh nghiệp của bạn hiện có khoảng bao nhiêu nhân sự và đang ưu tiên bài toán nào: nhân sự, công việc hay CRM?	To advise you well: roughly how many staff does your business have, and which problem comes first: HR, work management or CRM?
+Thông tin giải pháp · ICP context	Solution information · ICP context
+Xác định quy mô → làm rõ nhu cầu → gợi ý giải pháp	Identify size → clarify the need → suggest a solution
+Bảng giá phụ thuộc phạm vi sử dụng và quy mô. Bạn cho tôi biết số lượng nhân sự dự kiến và nhóm giải pháp quan tâm nhé.	Pricing depends on the scope of use and company size. Tell me your expected number of users and the solution group you're interested in.
+Pricing · Thông tin sản phẩm	Pricing · Product information
+Thu thập quy mô → phạm vi → hướng tư vấn phù hợp	Collect size → scope → the right advice track
+HDSD / Hỗ trợ kỹ thuật	User guide / Technical support
+Bạn muốn trải nghiệm luồng nào?	Which flow would you like to try?
+Tra cứu hướng dẫn	Look up a guide
+Tạo Ticket hỗ trợ	Create a support ticket
+Knowledge Base · Tài liệu HDSD	Knowledge Base · User guides
+Chọn tra cứu hướng dẫn hoặc tạo Ticket	Choose a guide lookup or ticket creation
+Tra cứu hướng dẫn sử dụng	Look up the user guide
+1AI xác định chức năng bạn đang hỏi, tìm phần tài liệu liên quan trong knowledge base và trả về hướng dẫn ngắn gọn. Nếu vấn đề cần xử lý trực tiếp, hệ thống chuyển sang luồng Ticket.	1AI identifies the feature you're asking about, finds the relevant part of the knowledge base and returns a short guide. If the issue needs direct handling, the system moves to the Ticket flow.
+Tiếp tục: xem cách tạo Ticket →	Next: see how to create a ticket →
+Tra cứu HDSD	User guide lookup
+Knowledge Retrieval / RAG · Tài liệu HDSD	Knowledge Retrieval / RAG · User guides
+Trả hướng dẫn phù hợp → nếu cần xử lý: tạo Ticket	Return the right guide → if handling is needed: create a ticket
+Luồng tạo Ticket hỗ trợ	Support ticket flow
+Mở phân hệ Hỗ trợ:	Open the Support module:
+trong menu chính, vào nhóm ADVANCE và chọn Hỗ trợ.	in the main menu, go to the ADVANCE group and choose Support.
+Tạo mới → Ticket:	New → Ticket:
+chọn biểu tượng Tạo mới ở góc trên bên trái, sau đó chọn Ticket.	click the New icon in the top-left corner, then choose Ticket.
+Điền thông tin yêu cầu:	Fill in the request:
+chọn loại yêu cầu, mô tả nội dung và đính kèm tài liệu liên quan nếu cần.	choose the request type, describe it and attach related files if needed.
+Nhấn Cập nhật:	Click Update:
+gửi Ticket để bộ phận hỗ trợ tiếp nhận và xử lý.	submit the ticket so the support team can pick it up and handle it.
+Tài liệu HDSD hệ thống	System user guides
+Support routing · Không hứa thời gian xử lý	Support routing · No promised handling time
+Hỗ trợ → Tạo mới → Ticket → Điền thông tin → Cập nhật	Support → New → Ticket → Fill in details → Update
+giá	price
+chi phí	cost
+lịch	schedule
+hướng dẫn	guide
+sử dụng	use
+hỗ trợ	support
+tư vấn	advice
+giải pháp	solution
+nhân sự	HR
+quy trình	process
+Bản demo portfolio hiện mô phỏng 4 nhóm tình huống chính: đặt lịch demo, tư vấn giải pháp, bảng giá và HDSD phần mềm. Bạn có thể chọn một quick action bên dưới để xem luồng đại diện.	This portfolio demo simulates 4 main scenario groups: booking a demo, solution advice, pricing and the software user guide. Pick a quick action below to see a representative flow.
+Thông tin doanh nghiệp	Company information
+Nền tảng & Năng lực số	Platform & Digital capability
+Đặc thù vận hành theo quy mô	Operations by company size
+Rào cản & Ưu tiên	Barriers & Priorities
+Đặc thù theo quy mô	By company size
+Doanh nghiệp demo	Demo company
+Câu	Question
+Đã chọn	Selected
+Đã chọn sẵn câu trả lời mẫu, bạn có thể đổi.	Sample answers are pre-selected; you can change them.
+← Quay lại	← Back
+Hoàn tất khảo sát	Finish the survey
+Tiếp theo →	Next →
+Vận hành & Tích hợp	Operations & Integration
+Vận hành	Operations
+Năng suất & Quy trình	Productivity & Process
+Năng suất	Productivity
+Quản trị nội bộ	Internal management
+Quản trị	Management
+Dữ liệu & Ra quyết định	Data & Decision-making
+Dữ liệu	Data
+AI & Tự động hóa	AI & Automation
+Bán hàng & CRM	Sales & CRM
+Số hóa & tự động hóa quy trình CRM, Bán hàng	Digitise & automate CRM and Sales processes
+Định nghĩa lại CRM: từ "kho dữ liệu khách hàng" thành "công cụ vận hành bán hàng theo hành trình" — mỗi giai đoạn có hành động chuẩn, có người chịu trách nhiệm, có thời hạn.	Redefine the CRM: from a "customer data store" to a "journey-based sales operating tool", where each stage has a standard action, an owner and a deadline.
+Đặt AI vào vai trò trợ lý cho sale thay vì để sale tự nhớ: gợi ý hành động tiếp theo, chấm độ ưu tiên cơ hội, phát hiện khách hàng nguội.	Make AI the sales rep's assistant instead of relying on memory: suggest the next action, score deal priority, flag customers going cold.
+Lộ trình 8 tuần — tuần 1–2 chuẩn hóa dữ liệu, tuần 3–4 thiết lập automation, tuần 5–8 đào tạo và vận hành thử.	An 8-week roadmap: weeks 1–2 clean the data, weeks 3–4 set up automation, weeks 5–8 train and run a pilot.
+Xây dựng văn hóa AI & chuẩn hóa sử dụng AI nội bộ	Build an AI culture & standardise internal AI use
+Đặt AI ở tầng tổ chức thay vì cá nhân: có người chịu trách nhiệm điều phối, có bộ hướng dẫn dùng AI cho từng phòng ban (tình huống, mẫu câu lệnh, quy định bảo mật).	Put AI at the organisation level, not the individual: someone owns the coordination, with an AI playbook for each department (scenarios, prompt templates, security rules).
+Coi AI là năng lực cốt lõi của nhân sự, không phải kỹ năng cộng thêm: tổ chức đào tạo 4 tuần kết hợp thực hành theo tình huống thực tế.	Treat AI as a core staff capability, not an extra skill: run a 4-week training with hands-on practice on real scenarios.
+Đo lường AI như đo lường KPI: có một nơi tập trung theo dõi tần suất, kết quả và tác động đến năng suất theo từng phòng ban.	Measure AI like a KPI: one central place to track frequency, results and productivity impact by department.
+Tích hợp dữ liệu, ra quyết định trên dữ liệu cập nhật ngay	Integrate data, decide on up-to-date data
+Chuyển từ "báo cáo định kỳ" sang "dashboard real-time": dữ liệu vận hành tự chảy về một nơi duy nhất, không qua bước tổng hợp tay.	Move from "periodic reports" to a "real-time dashboard": operating data flows into one place, with no manual consolidation.
+Tập trung vào 5 chỉ số quan trọng nhất — doanh thu/đơn hàng, năng suất sản xuất, tồn kho, công nợ, hiệu suất nhân sự — có cảnh báo tự động khi vượt ngưỡng.	Focus on the 5 most important metrics (revenue/orders, production output, inventory, receivables, staff performance) with automatic alerts when thresholds are crossed.
+Xây văn hóa "dữ liệu trước, ý kiến sau" trong các buổi giao ban — biến dashboard thành công cụ ra quyết định, không chỉ là báo cáo.	Build a "data first, opinions second" culture in briefings, turning the dashboard into a decision tool, not just a report.
+Xây dựng cách dùng AI có kiểm soát	Build controlled AI use
+Xác định use case theo phòng ban.	Define use cases by department.
+Thiết lập hướng dẫn và nguyên tắc bảo mật.	Set up guidelines and security principles.
+Theo dõi tác động lên năng suất.	Track the impact on productivity.
+Chuẩn hóa & tự động hóa vùng ưu tiên	Standardise & automate the priority areas
+Chuẩn hóa dữ liệu / quy trình đầu vào.	Standardise input data / processes.
+Chọn 1–2 use case có thể đo lường.	Pick 1–2 measurable use cases.
+Thiết lập owner và mốc review.	Set an owner and review milestones.
+Khởi đầu (Reactive)	Getting started (Reactive)
+Xây dựng Nền tảng (Structured)	Building the foundation (Structured)
+Tích hợp & Tự động hóa (Integrated)	Integration & Automation (Integrated)
+Dẫn dắt bởi Dữ liệu (AI-Driven)	Data-led (AI-Driven)
+Tốt	Good
+Khá	Fair
+Trên trung bình	Above average
+Trung bình	Average
+Cần cải thiện	Needs improvement
+Cần ưu tiên	Priority
+Chia sẻ	Share
+Tải PDF	Download PDF
+Báo cáo đánh giá mức độ sẵn sàng AI & Automation	AI & Automation readiness assessment report
+Bản demo quy đổi điểm giản lược từ câu trả lời; không dùng công thức chấm điểm gốc.	The demo converts answers into a simplified score; it does not use the original scoring formula.
+Vị trí hiện tại	Current position
+Bức tranh	The big
+tổng quan	picture
+Vị trí của doanh nghiệp bạn trên hành trình AI và những điểm cần ưu tiên	Where your business stands on the AI journey and what to prioritise
+ĐIỂM MẠNH	STRENGTH
+đạt	scores
+ĐIỂM YẾU	WEAKNESSES
+) và	) and
+Điểm số 6 nhóm năng lực	Scores for 6 capability groups
+Biểu đồ năng lực tổng thể	Overall capability chart
+Điểm thực tế của doanh nghiệp	Your business's actual score
+Mục tiêu lý tưởng (100%)	Ideal target (100%)
+Đánh giá từng nhóm	Assessment by
+năng lực	capability group
+Ưu điểm và điểm cần cải thiện theo từng lĩnh vực.	Strengths and areas to improve in each area.
+Kế hoạch hành động	Priority
+ưu tiên	action plan
+Những hạng mục cần ưu tiên triển khai nhằm tháo gỡ những “nút thắt” trong vận hành doanh nghiệp.	The items to roll out first to clear the bottlenecks in your business operations.
+Hiện trạng (	Current state (
+KHUYẾN NGHỊ	RECOMMENDATIONS
+Đã đến lúc doanh nghiệp cần	It's time for your business to take
+một bước tiến mới	a new step
+Mỗi chỉ số trong bản đánh giá đều mở ra cơ hội để doanh nghiệp bứt phá mạnh mẽ hơn. Thấu hiểu những rào cản hiện tại, 1Office mang đến giải pháp quản trị doanh nghiệp tổng thể tích hợp AI, giúp bạn chuyển hóa mọi thách thức thành lợi thế cạnh tranh. Khám phá ngay các đề xuất tối ưu dành riêng cho	Every metric in the assessment opens a chance for your business to break through. Knowing the current barriers, 1Office offers an all-in-one business management solution with built-in AI that helps you turn challenges into competitive advantages. Explore the recommendations for
+dưới đây.	below.
+CRM thông minh tự động phân nhóm khách hàng, nhắc việc theo từng bước bán hàng và AI gợi ý hành động cho từng giai đoạn.	A smart CRM that segments customers automatically, sends reminders at each sales step and uses AI to suggest actions for each stage.
+Nền tảng workflow trung tâm chuẩn hóa quy trình AI nội bộ, tự động hóa và đo lường hiệu quả theo từng phòng ban.	A central workflow platform that standardises internal AI processes, automates them and measures results by department.
+Nền tảng quản trị doanh nghiệp tổng thể: hợp nhất nhân sự – vận hành – bán hàng vào một hệ thống và dashboard real-time cho lãnh đạo.	An all-in-one business management platform: HR, operations and sales in one system, with a real-time dashboard for leaders.
+← Chỉnh câu trả lời	← Edit answers
+Làm lại từ đầu	Start over
+Chấm công, phân ca sản xuất xử lý thủ công	Timekeeping and production shifts handled manually
+Phê duyệt nghỉ phép, tăng ca qua giấy tờ hoặc Zalo	Leave and overtime approvals on paper or via Zalo
+Tính lương tăng ca, phụ cấp sản xuất phức tạp dễ sai sót	Complex overtime pay and production allowances, error-prone
+Quy trình nội bộ (đề xuất mua hàng, báo cáo sản xuất) chưa số hóa	Internal processes (purchase requests, production reports) not yet digitised
+Phân ca, chấm công nhiều chi nhánh mất kiểm soát	Shift planning and timekeeping across branches out of control
+Nhân sự thời vụ biến động cao, hồ sơ quản lý rời rạc	High seasonal staff turnover, scattered records
+Tính lương theo ca, thời vụ, phụ cấp phức tạp, dễ nhầm	Complex pay by shift, seasonal work and allowances, easy to get wrong
+Phê duyệt nghỉ phép, OT qua Zalo rời rạc, thiếu lưu vết	Leave and OT approvals scattered across Zalo, no audit trail
+Giao việc phân tán, khó theo dõi tiến độ & đo hiệu quả	Scattered task assignment, hard to track progress & measure results
+Quy trình nội bộ (báo giá, hợp đồng, đề xuất, v.v.) thủ công, chưa được số hóa	Internal processes (quotes, contracts, requests, etc.) manual, not yet digitised
+Quản lý khách hàng, pipeline bán hàng rời rạc, dễ mất cơ hội	Customer management and sales pipeline scattered, opportunities get lost
+Tính lương theo công trình, phụ cấp phức tạp, dễ sai sót	Complex pay by project site and allowances, error-prone
+Giao việc theo dự án/công trình phân tán, khó đo hiệu quả nhân lực	Task assignment scattered across projects/sites, hard to measure workforce output
+Quy trình nội bộ (nghiệm thu, đề xuất, báo cáo) chưa được số hóa	Internal processes (acceptance, requests, reports) not yet digitised
+Thiếu công cụ nhắc việc & theo dõi tiến độ dự án theo thời gian thực	No tool for reminders & real-time project progress tracking
+Quản lý nhân sự, chấm công, đơn từ, tính lương	HR management, timekeeping, requests, payroll
+Quản lý công việc, dự án, tiến độ và phối hợp nội bộ	Work, project and progress management, internal coordination
+Số hóa quy trình, phê duyệt và báo cáo nội bộ	Digitised processes, approvals and internal reports
+Quản lý khách hàng, bán hàng và chăm sóc sau bán	Customer management, sales and after-sales care
+Ưu tiên xử lý ngay: High ICP L2	Handle now: High ICP L2
+Đạt ICP L2: tiếp tục Sales pipeline	ICP L2 met: continue the Sales pipeline
+Pass L1 nhưng L2 chưa đủ mạnh: cần khai thác/nurture	Passes L1 but L2 not strong enough: explore/nurture
+Tên doanh nghiệp của Anh/Chị là?	What is your company name?
+Ví dụ: Công ty Cổ phần ABC	For example: ABC Joint Stock Company
+Doanh nghiệp của Anh/Chị thuộc khu vực nào?	Which region is your business in?
+Khu vực miền Bắc (tính đến Huế)	North (up to Hue)
+Khu vực miền Nam (tính từ Đà Nẵng)	South (from Da Nang)
+Quy mô hiện tại của doanh nghiệp là?	What is your company's current size?
+Dưới 50 người	Under 50 people
+50–100 người	50–100 people
+101–300 người	101–300 people
+301–500 người	301–500 people
+500–1000 người	500–1000 people
+Trên 1000 người	Over 1000 people
+Mối liên hệ của doanh nghiệp với hệ sinh thái 1Office?	How is your business connected with the 1Office ecosystem?
+Đang sử dụng 1Office	Currently using 1Office
+Đã từng dùng, hiện không sử dụng	Used it before, not using it now
+Chưa sử dụng, đang tìm hiểu	Not using it, exploring
+Chưa biết đến 1Office	Haven't heard of 1Office
+Dữ liệu vận hành của doanh nghiệp Anh/Chị hiện đang được lưu trữ và quản lý như thế nào?	How is your business's operating data currently stored and managed?
+Chủ yếu trong file Excel, email và ghi chú cá nhân; dữ liệu rời rạc, không tập trung.	Mostly in Excel files, email and personal notes; data is scattered, not centralised.
+Có phần mềm nhưng mỗi bộ phận dùng hệ thống riêng, chưa liên thông với nhau.	There is software, but each department uses its own system and they are not connected.
+Tập trung một phần, có thể truy xuất nhưng cần thực hiện thủ công.	Partly centralised; can be retrieved but only manually.
+Dữ liệu tập trung, có cấu trúc, truy xuất được theo thời gian thực trên một hệ thống duy nhất.	Centralised, structured data, retrievable in real time on a single system.
+Quy trình nội bộ (phê duyệt, báo cáo, phân công) hiện đang được thực hiện như thế nào?	How are internal processes (approvals, reports, assignments) currently carried out?
+Làm theo cách riêng của từng người, chưa có quy trình rõ ràng.	Everyone does it their own way; no clear process.
+Có quy trình chung nhưng chưa dùng phần mềm; chủ yếu trao đổi qua email/Zalo.	There is a shared process but no software; mostly via email/Zalo.
+Một phần quy trình đã đưa lên phần mềm, có theo dõi nhưng chưa đồng bộ toàn bộ.	Part of the process is in software and tracked, but not everything is in sync.
+Quy trình rõ ràng, thực hiện trên một hệ thống duy nhất; có theo dõi thời gian và hiệu quả xử lý.	Clear processes on a single system, with tracking of handling time and results.
+CEO/lãnh đạo thường nhìn vào những yếu tố nào để nắm bắt hiệu suất doanh nghiệp theo tuần/tháng?	What does the CEO/leadership look at to understand business performance each week/month?
+Họp để hỏi, chưa có dashboard hay báo cáo cố định.	Meetings to ask around; no dashboard or fixed report.
+Có báo cáo nhưng phải tổng hợp thủ công, tốn 1–2 ngày mới xong.	There are reports, but they are compiled by hand and take 1–2 days.
+Có dashboard nhưng dữ liệu chưa real-time hoặc còn sai sót.	There is a dashboard, but the data is not real-time or still has errors.
+Dashboard tự động, dữ liệu real-time, có KPI theo dõi liên tục và cảnh báo khi lệch ngưỡng.	Automated dashboard with real-time data, KPIs tracked continuously and alerts when thresholds are crossed.
+Khi cần đưa ra quyết định (định giá, tuyển dụng, mở rộng, điều chỉnh vận hành…), doanh nghiệp Anh/Chị thường dựa vào đâu?	When you need to make a decision (pricing, hiring, expansion, operational changes…), what does your business usually rely on?
+Chủ yếu dựa vào kinh nghiệm chuyên môn; có số liệu nhưng chưa được tổng hợp hoặc phân tích.	Mostly professional experience; there are figures but they are not compiled or analysed.
+Có báo cáo từ nhiều bộ phận nhưng nằm ở các hệ thống khác nhau; cần tổng hợp thủ công trước khi ra quyết định.	There are reports from several departments, but in different systems; they must be compiled by hand before deciding.
+Có hệ thống dữ liệu tập trung; có thể tra cứu và phân tích khi cần, kết hợp với kinh nghiệm chuyên môn.	A centralised data system; can be queried and analysed when needed, combined with professional experience.
+Dữ liệu tập trung, được chuẩn hóa; AI hỗ trợ phân tích và gợi ý, giúp ra quyết định dựa trên cả dữ liệu và kinh nghiệm.	Centralised, standardised data; AI helps analyse and suggest, so decisions draw on both data and experience.
+Doanh nghiệp Anh/Chị đang quản lý khách hàng và bán hàng như thế nào?	How does your business manage customers and sales?
+Dùng Excel/Google Sheet; dữ liệu rời rạc theo từng cá nhân; cập nhật và theo dõi hoàn toàn thủ công.	Excel/Google Sheets; data scattered by person; updated and tracked entirely by hand.
+Có CRM để lưu trữ thông tin và lịch sử khách hàng; dữ liệu tập trung nhưng chủ yếu để tra cứu; chăm sóc vẫn thủ công.	A CRM stores customer information and history; data is centralised but mostly for lookup; follow-up is still manual.
+CRM kết nối dữ liệu từ nhiều nguồn về một hệ thống; có phân loại khách hàng và nhắc việc cơ bản.	The CRM connects data from several sources into one system, with customer segmentation and basic reminders.
+CRM đồng bộ dữ liệu từ nhiều nền tảng; tự động phân loại, nhắc việc; AI gợi ý hành động và có báo cáo doanh số tự động.	The CRM syncs data from several platforms; segments and reminds automatically; AI suggests actions and sales reports are automated.
+Năng lực tổ chức trong việc ứng dụng công nghệ mới hiện ở mức nào? (Chính sách, lãnh đạo, nguồn lực)	How capable is the organisation of adopting new technology? (Policy, leadership, resources)
+Chưa có chính sách hay ngân sách dành cho chuyển đổi số; lãnh đạo chưa có định hướng rõ.	No policy or budget for digital transformation; leadership has no clear direction yet.
+Lãnh đạo đã quan tâm, có ngân sách bước đầu; nhưng chưa có roadmap hoặc người phụ trách cụ thể.	Leadership is interested, with an initial budget, but no roadmap or clear owner yet.
+Có kế hoạch chuyển đổi số rõ ràng, ngân sách phân bổ và người phụ trách; đang triển khai từng bước.	A clear digital transformation plan, an allocated budget and an owner; rolling out step by step.
+Lãnh đạo chủ động thúc đẩy; có đội chuyên trách, roadmap cụ thể và đo lường KPI chuyển đổi số định kỳ.	Leadership drives it actively; a dedicated team, a concrete roadmap and regular digital transformation KPIs.
+Đội ngũ trong doanh nghiệp Anh/Chị đang sử dụng AI trong công việc hàng ngày ở mức nào?	How much does your team use AI in daily work?
+Nhân viên có dùng AI nhưng chủ yếu riêng lẻ, chưa gắn vào công việc cụ thể; không có hướng dẫn.	Staff use AI, but mostly individually and not tied to specific tasks; no guidelines.
+Một số nhân viên đã dùng AI cho công việc cụ thể (viết nội dung, tìm thông tin…); chưa có quy chuẩn chung.	Some staff use AI for specific tasks (writing content, finding information…); no shared standard yet.
+AI được dùng thường xuyên trong công việc; công ty đã có hướng dẫn hoặc đào tạo cơ bản.	AI is used regularly at work; the company has guidelines or basic training.
+AI được áp dụng rộng rãi; có quy chuẩn rõ ràng, đào tạo liên tục và người phụ trách thúc đẩy trong nội bộ.	AI is widely used, with clear standards, ongoing training and someone driving it internally.
+Doanh nghiệp Anh/Chị đã có kế hoạch rõ ràng cho ứng dụng AI vào doanh nghiệp chưa?	Does your business have a clear plan for applying AI?
+Chưa có kế hoạch cụ thể; mới dừng ở mức tìm hiểu hoặc trao đổi nội bộ.	No concrete plan; still at the exploring or internal discussion stage.
+Đã xác định sẽ ứng dụng AI, nhưng chưa có kế hoạch rõ ràng (chưa xác định ngân sách, thời gian hoặc người phụ trách).	Decided to apply AI, but no clear plan yet (no budget, timeline or owner).
+Đã có kế hoạch cụ thể; đang thử nghiệm AI ở một vài bộ phận hoặc công việc.	A concrete plan; piloting AI in a few departments or tasks.
+Đã triển khai AI trong thực tế; có theo dõi hiệu quả và mở rộng dần trong doanh nghiệp.	AI is deployed in practice, with results tracked and a gradual rollout across the business.
+Doanh nghiệp quản lý bảo mật dữ liệu và tuân thủ quy định (nội bộ/pháp lý) như thế nào?	How does your business manage data security and compliance (internal/legal)?
+Chưa có chính sách bảo mật dữ liệu rõ ràng; nhân viên tự xử lý theo kinh nghiệm.	No clear data security policy; staff handle it from experience.
+Có chính sách cơ bản (phân quyền, mật khẩu); nhưng chưa kiểm tra tuân thủ định kỳ.	Basic policies (permissions, passwords), but no regular compliance checks.
+Có chính sách bảo mật được áp dụng; audit định kỳ; nhân viên được đào tạo về bảo mật dữ liệu.	A security policy in force, regular audits, staff trained in data security.
+Hệ thống bảo mật toàn diện: phân quyền chi tiết, mã hóa, audit log tự động, tuân thủ các tiêu chuẩn liên quan (ISO 27001, PDPD…).	Comprehensive security: detailed permissions, encryption, automatic audit logs, compliance with relevant standards (ISO 27001, PDPD…).
+Rào cản lớn nhất hiện nay khiến doanh nghiệp Anh/Chị chưa thể triển khai AI là gì?	What is the biggest barrier stopping your business from deploying AI today?
+Chọn tối đa 3 yếu tố	Choose up to 3 factors
+Dữ liệu chưa đủ tốt (thiếu, sai, hoặc nằm rải rác nhiều nơi)	Data not good enough (missing, wrong or scattered across many places)
+Thiếu nhân sự có kỹ năng về AI	Lack of staff with AI skills
+Lãnh đạo chưa rõ định hướng hoặc chưa sẵn sàng đầu tư	Leadership lacks direction or isn't ready to invest
+Chưa biết nên bắt đầu từ đâu, áp dụng AI vào việc gì	Not sure where to start or what to apply AI to
+Lo ngại về bảo mật dữ liệu và rủi ro pháp lý	Concerns about data security and legal risk
+Nhân viên chưa quen dùng AI, ngại thay đổi cách làm việc	Staff not used to AI, reluctant to change how they work
+Đã thử AI nhưng chưa thấy hiệu quả rõ ràng	Tried AI but saw no clear results
+Hệ thống hiện tại chưa sẵn sàng để tích hợp AI	Current systems aren't ready for AI integration
+Thiếu ngân sách hoặc nguồn lực triển khai	Lack of budget or resources to deploy
+Trong 12 tháng tới, doanh nghiệp Anh/Chị ưu tiên muốn đạt được điều gì khi ứng dụng AI?	In the next 12 months, what does your business most want to achieve with AI?
+Tự động hóa các công việc lặp lại để giảm phụ thuộc vào làm thủ công	Automate repetitive work to rely less on manual tasks
+Tối ưu quy trình vận hành (giảm thời gian xử lý, hạn chế sai sót)	Optimise operating processes (less handling time, fewer errors)
+Cải thiện chăm sóc và phản hồi khách hàng nhanh hơn	Faster customer care and responses
+Hỗ trợ phân tích dữ liệu để ra quyết định chính xác hơn	Data analysis support for more accurate decisions
+Tăng năng suất làm việc của nhân sự hiện tại	Higher productivity from current staff
+Giảm chi phí vận hành	Lower operating costs
+Ứng dụng AI vào sản phẩm/dịch vụ để tăng giá trị cho khách hàng	Apply AI to products/services to add value for customers
+Chuẩn hóa và khai thác dữ liệu hiệu quả hơn	Standardise and make better use of data
+Chưa có mục tiêu cụ thể	No specific goal yet
+Anh/Chị có muốn chia sẻ thêm kinh nghiệm, mong muốn hoặc khó khăn cụ thể trong hành trình tự động hóa và ứng dụng AI không?	Would you like to share more about your experience, goals or specific difficulties on your automation and AI journey?
+Chia sẻ của Anh/Chị...	Your thoughts...
+Nhóm A: Doanh nghiệp < 50 nhân sự	Group A: Businesses with < 50 staff
+Khi chủ doanh nghiệp hoặc người quản lý vắng mặt (công tác, ốm, nghỉ phép), hoạt động vận hành diễn ra như thế nào?	When the owner or manager is away (business trip, sick, on leave), how do operations run?
+Công việc đình trệ; mọi quyết định đều phải chờ chủ DN quay lại.	Work stalls; every decision waits for the owner to return.
+Nhân viên chủ chốt xử lý được việc thường nhật; tình huống phát sinh vẫn phải gọi điện hỏi.	Key staff handle routine work; anything unexpected still needs a phone call.
+Workflow và ngưỡng phê duyệt thiết lập sẵn; nhân viên tự xử lý theo quy trình mà không cần liên hệ chủ DN.	Workflows and approval thresholds are set up; staff follow the process without contacting the owner.
+Hệ thống tự động hóa hoàn toàn vận hành tiêu chuẩn; AI xử lý tác vụ routine và gửi báo cáo/cảnh báo tự động khi có tình huống bất thường.	Standard operations are fully automated; AI handles routine tasks and sends reports/alerts automatically when something unusual happens.
+Khi tuyển hoặc thay thế một nhân viên mới, thời gian để người đó làm việc độc lập được thường mất bao lâu, và ai chịu trách nhiệm đào tạo?	When you hire or replace an employee, how long until they can work independently, and who is responsible for training?
+Nhiều tuần đến nhiều tháng; phụ thuộc hoàn toàn vào người hướng dẫn trực tiếp; không có tài liệu nào.	Weeks to months; fully dependent on a direct mentor; no documentation.
+Có checklist hoặc tài liệu cơ bản; nhưng quy trình onboard chưa chuẩn hóa, thời gian vẫn dài.	A checklist or basic documents exist, but onboarding is not standardised and still takes long.
+Có tài liệu số hóa và quy trình onboarding rõ ràng; nhân viên mới tự học được phần lớn trong 1–2 tuần.	Digital documents and a clear onboarding process; new staff learn most of it on their own in 1–2 weeks.
+Onboarding số hóa hoàn toàn với tài liệu, checklist và quiz tự động; AI theo dõi tiến độ và cá nhân hóa lộ trình học theo vai trò.	Fully digital onboarding with documents, checklists and automated quizzes; AI tracks progress and personalises the learning path by role.
+Mức độ ứng dụng AI trong vận hành doanh nghiệp hiện tại?	How much is AI used in your current operations?
+Chưa dùng AI trong công việc; chưa biết bắt đầu từ đâu hoặc áp dụng vào việc gì.	No AI at work; not sure where to start or what to apply it to.
+Chủ DN hoặc 1–2 người thử dùng AI cá nhân (ChatGPT, Gemini…); chưa gắn vào quy trình cụ thể.	The owner or 1–2 people try AI personally (ChatGPT, Gemini…); not tied to a specific process.
+Đã thử nghiệm AI cho 1–2 tác vụ cụ thể (soạn email, tóm tắt, tra thông tin); thấy hiệu quả và đang mở rộng.	AI piloted for 1–2 specific tasks (drafting emails, summarising, looking up information); seeing results and expanding.
+AI được tích hợp vào ít nhất một quy trình vận hành cốt lõi; có kết quả đo lường được (tiết kiệm thời gian, giảm sai sót…).	AI is built into at least one core operating process, with measurable results (time saved, fewer errors…).
+Nhóm B: Doanh nghiệp 50–100 nhân sự	Group B: Businesses with 50–100 staff
+Doanh nghiệp Anh/Chị theo dõi năng suất và hiệu quả làm việc thực tế của từng nhân viên như thế nào?	How does your business track the actual productivity and performance of each employee?
+Không có hệ thống; đánh giá dựa trên quan sát và cảm nhận của quản lý.	No system; assessment is based on the manager's observation and impressions.
+Có KPI theo tháng/quý; nhưng thu thập thủ công, chậm, không phản ánh thực tế hàng ngày.	Monthly/quarterly KPIs, but collected by hand, slowly, not reflecting daily reality.
+Hệ thống ghi nhận output theo tuần; quản lý có thể tra cứu hiệu suất từng người khi cần.	A system records output weekly; managers can look up each person's performance when needed.
+Hệ thống ghi nhận output real-time; AI cảnh báo khi năng suất cá nhân hoặc nhóm giảm bất thường và gợi ý nguyên nhân.	A system records output in real time; AI alerts when individual or team productivity drops unusually and suggests causes.
+Quy trình tuyển dụng từ đăng tin → sàng lọc hồ sơ → phỏng vấn → offer trong doanh nghiệp Anh/Chị được thực hiện như thế nào?	How is your recruitment process (posting → screening → interviews → offer) carried out?
+Phân công qua miệng hoặc chat; không có hệ thống theo dõi tiến độ tập trung.	Assigned verbally or via chat; no central progress tracking.
+Dùng bảng phân công (Excel/sheet); cập nhật thủ công; quản lý không biết real-time ai đang làm gì, tiến độ đến đâu.	An assignment sheet (Excel/sheet) updated by hand; managers can't see in real time who is doing what or how far along.
+Dùng phần mềm quản lý task; nhân viên tự cập nhật tiến độ; quản lý có thể xem theo team và dự án.	Task management software; staff update their own progress; managers can view by team and project.
+Hệ thống tự động phân công dựa trên năng lực và workload; AI cảnh báo bottleneck và đề xuất điều phối nguồn lực.	The system assigns work automatically by skills and workload; AI flags bottlenecks and suggests how to reallocate resources.
+Nhân viên chưa dùng hoặc dùng lẻ tẻ AI cá nhân; chưa có hướng dẫn hay quy chuẩn từ công ty.	Staff don't use AI, or only occasionally on their own; no company guidelines or standards.
+Một số phòng ban đã thử dùng AI cho công việc cụ thể; kết quả chưa được đánh giá hay chia sẻ rộng.	Some departments have tried AI for specific tasks; results not yet assessed or shared widely.
+AI được áp dụng trong ít nhất 2–3 quy trình; có hướng dẫn sử dụng nội bộ cơ bản và chia sẻ best practice.	AI is applied in at least 2–3 processes, with basic internal guidelines and shared best practices.
+AI được tích hợp vào nhiều quy trình; có đào tạo định kỳ, quy chuẩn rõ ràng và người phụ trách thúc đẩy ứng dụng.	AI is built into many processes, with regular training, clear standards and someone driving adoption.
+Nhóm C: Doanh nghiệp 101–300 nhân sự	Group C: Businesses with 101–300 staff
+Kiến thức nội bộ (quy trình, cách xử lý tình huống, kinh nghiệm dự án) trong doanh nghiệp Anh/Chị được lưu trữ và chia sẻ như thế nào?	How is internal knowledge (processes, how to handle situations, project experience) stored and shared in your business?
+Kiến thức nằm trong đầu từng người; nhân sự chủ chốt nghỉ là mất theo.	Knowledge lives in people's heads; when key staff leave, it leaves with them.
+Có tài liệu hoặc wiki nội bộ; nhưng không được cập nhật thường xuyên và khó tìm kiếm.	There are documents or an internal wiki, but they are rarely updated and hard to search.
+Kho tri thức cập nhật định kỳ; nhân viên có thể tự tra cứu được phần lớn quy trình và xử lý tình huống.	A knowledge base updated regularly; staff can look up most processes and how to handle situations.
+Kho tri thức cập nhật liên tục; AI trả lời câu hỏi nội bộ và gợi ý quy trình xử lý phù hợp theo lịch sử tổ chức.	A continuously updated knowledge base; AI answers internal questions and suggests the right process based on the organisation's history.
+Doanh nghiệp phát hiện và xử lý các rủi ro vận hành (trễ deadline, lỗi quy trình, vi phạm chính sách) như thế nào?	How does your business detect and handle operational risks (missed deadlines, process errors, policy breaches)?
+Phát hiện sau khi sự cố xảy ra; thông tin đến lãnh đạo thường chậm và không đầy đủ.	Found after the incident; information reaches leadership late and incomplete.
+Có báo cáo định kỳ về vấn đề vận hành; thường tuần sau mới biết tuần trước có vấn đề gì.	Periodic reports on operational issues; problems from last week usually surface the week after.
+Hệ thống cảnh báo khi chỉ số vượt ngưỡng; xử lý nhanh hơn nhưng vẫn mang tính phản ứng sau sự kiện.	The system alerts when metrics cross thresholds; faster response, but still reactive.
+AI giám sát liên tục, cảnh báo tức thì khi phát hiện bất thường và gợi ý hành động khắc phục sớm trước khi ảnh hưởng đến kết quả kinh doanh.	AI monitors continuously, alerts instantly when it spots anomalies and suggests early fixes before they affect business results.
+Mức độ triển khai AI trong tổ chức và kế hoạch nhân rộng?	How far is AI deployed in the organisation, and what is the plan to scale it?
+Các phòng ban dùng AI riêng lẻ, chưa có chiến lược hay quy chuẩn chung từ tổ chức.	Departments use AI separately, with no organisation-wide strategy or standard.
+Có một vài dự án thử nghiệm AI tập trung; kết quả chưa được đo lường chính thức hoặc nhân rộng.	A few focused AI pilots; results not yet formally measured or scaled.
+AI đã được triển khai trong ít nhất một bộ phận; có đánh giá hiệu quả và kế hoạch mở rộng sang bộ phận khác.	AI is deployed in at least one department, with an assessment of results and a plan to expand to others.
+AI được áp dụng xuyên suốt nhiều phòng ban; có đơn vị phụ trách AI tập trung và roadmap rõ ràng theo từng giai đoạn.	AI is used across many departments, with a central AI owner and a clear phased roadmap.
+Nhóm D: Doanh nghiệp 301–500 nhân sự	Group D: Businesses with 301–500 staff
+Doanh nghiệp Anh/Chị phân bổ và điều chuyển nguồn lực (nhân sự, ngân sách, thiết bị) giữa các bộ phận và dự án như thế nào?	How does your business allocate and move resources (people, budget, equipment) between departments and projects?
+Phân bổ cố định đầu năm; điều chỉnh giữa kỳ phải họp phê duyệt, thường mất nhiều ngày đến nhiều tuần.	Fixed allocation at the start of the year; mid-year changes need approval meetings, often taking days to weeks.
+Có quy trình điều chuyển số hóa một phần; nhưng thiếu dữ liệu năng lực thực tế để tối ưu việc phân bổ.	A partly digitised transfer process, but no real capability data to optimise allocation.
+Hệ thống theo dõi workload theo tuần; quản lý cấp cao có thể điều phối nguồn lực khi có yêu cầu trong 1–2 ngày.	A system tracks weekly workload; senior managers can reallocate resources on request within 1–2 days.
+AI tổng hợp khối lượng công việc theo thời gian thực, đề xuất phân bổ tối ưu và cảnh báo khi quá tải hoặc thiếu nguồn lực.	AI compiles workload in real time, suggests the best allocation and alerts on overload or resource gaps.
+Doanh nghiệp kiểm soát tuân thủ nội bộ và phát hiện hành vi không tuân thủ (ngân sách, phê duyệt, chính sách) như thế nào?	How does your business control internal compliance and detect non-compliance (budget, approvals, policy)?
+Dựa vào ý thức cá nhân và kiểm tra thủ công định kỳ; vi phạm thường phát hiện muộn qua audit.	Relies on individual responsibility and periodic manual checks; breaches are usually found late in audits.
+Có hệ thống phê duyệt số hóa; nhưng chưa tự động phát hiện giao dịch hoặc hành vi không tuân thủ.	A digitised approval system, but no automatic detection of non-compliant transactions or behaviour.
+Hệ thống có cảnh báo khi phát hiện giao dịch bất thường; cần người xem xét và xác nhận trước khi xử lý.	The system alerts on unusual transactions; someone must review and confirm before action.
+Hệ thống tự động chặn giao dịch vượt giới hạn, gửi cảnh báo compliance ngay lập tức và tạo audit trail đầy đủ.	The system blocks transactions over the limit automatically, sends compliance alerts instantly and keeps a full audit trail.
+Mức độ quản trị AI và tích hợp AI vào vận hành tổ chức?	How mature is AI governance and AI integration in the organisation's operations?
+AI chưa được tích hợp vào quy trình vận hành chính thức; mới ở mức thử nghiệm cá nhân.	AI is not built into formal operating processes; only personal experiments so far.
+Một số quy trình đã ứng dụng AI nhưng chưa có khung quản trị và tiêu chuẩn đánh giá hiệu quả rõ ràng.	Some processes use AI, but there is no governance framework or clear standard for assessing results.
+AI được triển khai trong ít nhất 3 bộ phận; có cơ chế theo dõi kết quả và báo cáo định kỳ lên lãnh đạo.	AI is deployed in at least 3 departments, with result tracking and regular reports to leadership.
+AI được triển khai rộng rãi, có người phụ trách rõ ràng, cùng quy trình đánh giá và chính sách sử dụng.	AI is widely deployed, with a clear owner, an assessment process and a usage policy.
+Nhóm E: Doanh nghiệp 500–1000 nhân sự	Group E: Businesses with 500–1000 staff
+Các mô hình AI và hệ thống automation đang vận hành được giám sát hiệu suất và cập nhật như thế nào?	How are the AI models and automation systems in operation monitored and updated?
+Không có quy trình giám sát; vấn đề chỉ phát hiện khi ảnh hưởng đến kết quả kinh doanh thực tế.	No monitoring process; problems are only found when they affect real business results.
+Đội kỹ thuật định kỳ kiểm tra hiệu suất; cập nhật và tái huấn luyện thực hiện thủ công theo yêu cầu phát sinh.	The technical team checks performance periodically; updates and retraining are done by hand as needed.
+Có dashboard theo dõi hiệu suất mô hình; cảnh báo tự động khi độ chính xác giảm dưới ngưỡng cho phép.	A dashboard tracks model performance, with automatic alerts when accuracy drops below the threshold.
+Nền tảng MLOps tự động giám sát độ chính xác, phát hiện sai lệch mô hình và tự động tái huấn luyện mà không cần can thiệp thủ công.	An MLOps platform monitors accuracy, detects model drift and retrains automatically without manual work.
+Khi một quy trình vận hành cần được nhân rộng hoặc điều chỉnh để áp dụng cho toàn tổ chức, doanh nghiệp thực hiện điều đó như thế nào?	When an operating process needs to be scaled or adjusted for the whole organisation, how does your business do it?
+Triển khai thủ công theo từng đơn vị; mỗi chi nhánh tự hướng dẫn, mất nhiều tháng để đồng bộ toàn tổ chức.	Rolled out by hand unit by unit; each branch trains itself, taking months to align the organisation.
+Có công cụ quản lý tập trung một phần; thay đổi lớn vẫn cần dự án IT riêng, thời gian triển khai dài.	Partly centralised management tools; big changes still need a separate IT project and a long rollout.
+Có nền tảng triển khai tập trung; thay đổi quy trình có thể áp dụng toàn tổ chức trong vài ngày và có thể hoàn tác.	A central deployment platform; process changes can apply organisation-wide within days and be rolled back.
+Nền tảng cho phép điều chỉnh quy trình và cấu hình AI trong vài giờ, áp dụng toàn tổ chức; có thể hoàn tác ngay và lưu vết đầy đủ.	The platform lets you adjust processes and AI configuration within hours, organisation-wide, with instant rollback and a full audit trail.
+Doanh nghiệp quản trị vòng đời AI (mô hình, đạo đức, rủi ro) của doanh nghiệp Anh/Chị như thế nào?	How does your business govern the AI lifecycle (models, ethics, risk)?
+Không có chính sách AI; việc sử dụng do cá nhân tự quyết định.	No AI policy; use is left to individuals.
+Có hướng dẫn cơ bản, nhưng chưa có khung đánh giá rủi ro hay quy trình thẩm định trước triển khai.	Basic guidelines, but no risk assessment framework or review process before deployment.
+Có chính sách AI rõ ràng, danh sách công cụ được phê duyệt và quy trình đánh giá rủi ro bắt buộc.	A clear AI policy, a list of approved tools and a mandatory risk assessment process.
+Có khung quản trị AI toàn diện: phân tầng rủi ro, thẩm định đạo đức, quản lý mô hình, giám sát thiên lệch và báo cáo định kỳ cho lãnh đạo.	A comprehensive AI governance framework: risk tiers, ethics review, model management, bias monitoring and regular reports to leadership.
+Nhóm E: Doanh nghiệp trên 1000 nhân sự	Group E: Businesses with over 1000 staff
+Câu {n}:	Question {n}:
+({n}%) và	({n}%) and
+Biểu đồ năng lực {n} nhóm	Capability chart for {n} groups

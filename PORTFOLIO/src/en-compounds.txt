@@ -25,7 +25,6 @@ MOS Excel
 TOEIC 905
 Times City
 # Nhãn nghề nghiệp, thuật ngữ
-Product Marketing Executive
 Product Marketing
 Marketing Ops
 B2B SaaS

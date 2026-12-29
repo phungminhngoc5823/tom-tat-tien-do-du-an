@@ -17,7 +17,20 @@ def doc():
     s = s.replace('__CSS__', (H / 'auto.css').read_text(encoding='utf-8'))
     s = s.replace('__JS__', (H / 'auto.js').read_text(encoding='utf-8'))
     s = s.replace('__DATA__', json.dumps(d, ensure_ascii=False).replace('</', '<\\/'))
-    return s.replace('__IMG__', 'data:image/webp;base64,' + base64.b64encode((H / 'fila.webp').read_bytes()).decode())
+    s = s.replace('__IMG__', 'data:image/webp;base64,' + base64.b64encode((H / 'fila.webp').read_bytes()).decode())
+    return i18n(s, H)
+
+
+def i18n(s, folder):
+    """Chèn lớp dịch EN (29/12): từ điển folder/en.tsv + src/demo/_i18n.js, ngay trước </body>."""
+    pairs = []
+    for l in (folder / 'en.tsv').read_text(encoding='utf-8').splitlines():
+        if l.strip() and not l.startswith('#') and '\t' in l:
+            pairs.append(l.split('\t', 1))
+    js = (folder.parent / '_i18n.js').read_text(encoding='utf-8')
+    tag = '<script>window.I18N=' + json.dumps(pairs, ensure_ascii=False).replace('</', '<\\/') + ';</script><script>' + js + '</script>'
+    assert s.count('</body>') == 1
+    return s.replace('</body>', tag + '</body>')
 
 
 def main():
