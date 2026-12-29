@@ -494,3 +494,4 @@ PORTFOLIO/
 
 ### 29/12 · Wireframe H2
 - `wireframe/h2-v1.html` (gitignored) + spec `phase-05b` mục 21: sân khấu ghim 5 bước (gộp S4 + S5) → 4 dự án ảnh lớn → Về tôi bỏ khung → dải kết tên lớn. Không đổi `src/`. Kiểm: scrollshot 11 mốc không lỗi chặn; 1440 / 1440 giảm chuyển động / 390 không tràn ngang, không lỗi console, panel mở được. Chữ trang chủ 1.087 → 812. Chờ Ngọc xem.
+- 29/12 · Ngọc thấy H2 v1 xấu hơn bản cũ → **H2 v2** (`wireframe/h2-v2.html`, `phase-05b` mục 21b): giữ nguyên trang, chỉ S4 canvas thành khối ghim (thẻ sáng + nét tự vẽ theo cuộn, ô thứ 6 hiện ảnh bước). Kiểm 8 cỡ màn + giảm chuyển động: không tràn, không lỗi; scrollshot không lỗi chặn.

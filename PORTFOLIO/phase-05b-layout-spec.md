@@ -1888,3 +1888,14 @@ Wireframe dựng bằng `gen/wf4.py` (scratchpad), ra `wireframe/case-4-a.html` 
 - **[NEED CONFIRMATION]:** "29 feedback trong một vòng" thuộc dự án nào (wireframe tạm gắn Landing page 1Office, ảnh `tab-duyet`); ảnh B1 dùng LP ebook Xây dựng làm bằng chứng cho "KPI lead đúng ICP" (ảnh không chứa KPI).
 - **Chưa làm:** bản EN; Hero chưa đổi theo nền giấy (chỉ giảm aura); thứ tự nav vẫn Dự án → Cách làm dù khối Cách làm nay đứng trước; Q-F2, Q-F4, Q-F5 (copy HU), Q-F6 chưa có câu trả lời, wireframe dùng mặc định.
 - **Trạng thái:** S-a v1, chờ Ngọc xem.
+
+### 21b. H2 v2 · giữ bản cũ, chỉ S4 thành khối cuộn (29/12)
+- **Lý do:** Ngọc xem v1 thấy "xấu hơn bản cũ". Nguyên nhân: v1 áp house style Scrolltide (nền giấy, ít màu, bỏ khung) và gỡ những thứ đã duyệt (nền trắng + pastel, thẻ S3, canvas S4, khung S7, lá thư S8). Ngọc chọn làm v2.
+- **File:** `wireframe/h2-v2.html` (= `dist/wf-h2v2.html`), bộ sinh `wireframe/gen_h2v2.py` + `h2v2.css` + `h2v2.js`. Ảnh: `qa/h2v2-truoc-sau.png` (trước/sau + ngữ cảnh S3 → S4 → S5), `qa/h2v2-5-buoc.png`, `qa/h2v2-scrollshot.png`. Không lên repo.
+- **Giữ nguyên 100%:** Hero, S3, S5, S7, S8, footer, token, chữ. S4 giữ canvas A4 (thẻ màu, icon, đường nối, con trỏ "Minh Ngọc", quầng, sticker sách).
+- **Thay đổi duy nhất (S4):** ≥ 1024 px và màn cao ≥ 680 px → khối ghim 320svh. Cuộn tới đâu thẻ sáng tới đó (thẻ đã qua giữ màu icon, thẻ chưa tới mờ), đường nối tự vẽ theo cuộn (nét tím), chấm chạy ở đầu nét, con trỏ nhảy sang thẻ đang mở; hết bước 05 thì vẽ vòng lặp về 01. Ô trống thứ 6 của lưới hiện **ảnh minh hoạ của bước đang mở** + chip tên dự án. Màn cao 680–860 px: thu nhỏ cả khối cho vừa (1366 × 768 ≈ 0,88).
+- **Ref:** R19 Scrolltide engine (ghim, 1 vòng rAF, beats) + `drawn.md` (nét tự vẽ `pathLength=1`, chấm theo `getPointAtLength`). Mượn cơ chế; bỏ house style (nền giấy, 1 accent). Điểm màu: ô thứ 6 đổi ảnh + nền pastel theo bước.
+- **Bản tĩnh:** < 1024, màn thấp < 680, giảm chuyển động, `?fx=0` → S4 chạy y như bản đã duyệt (IO, chạy một lần; giảm chuyển động thì tĩnh), không hiện ô ảnh. Đã thử 390 / 768 / 1024 × 768 / 1280 × 720 / 1366 × 768 / 1440 × 900 / 1920 × 1080 / 1440 giảm chuyển động: không tràn ngang, không lỗi console; scrollshot "nothing blocking".
+- **Ảnh từng bước [PROPOSED]** (ảnh dễ nhìn, không dùng ảnh bảng tính): 01 LP ebook Xây dựng (Lead gen) · 02 ICP Research (AI) · 03 bìa ebook Luật Lao động (Lead gen) · 04 demo HTML LP (Landing page 1Office) · 05 báo cáo nội dung V-Creator (Vincom).
+- **Ảnh hưởng:** trang dài thêm khoảng 2 màn (khối ghim 3,2 màn thay cho S4 cao khoảng 1 màn). Không thêm chữ mới (chip dùng tên dự án có sẵn).
+- **Trạng thái:** S-a v2, chờ Ngọc xem.
