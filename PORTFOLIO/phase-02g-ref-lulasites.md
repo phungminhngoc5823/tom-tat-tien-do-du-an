@@ -62,3 +62,17 @@ Mỗi section vẫn **tối đa 1 hiệu ứng chính**, có bản tĩnh khi b�
 - **Q-LS3 (④):** Dải tên chạy dùng tên VI "Phùng Minh Ngọc" cho cả 2 ngôn ngữ, hay EN dùng "Minh Ngoc Phung"?
 - **Lưu ý đã chốt:** dải **số liệu** chạy ngang (kiểu R19-1 với số) **không** đề xuất vì trùng "Proof strip" đã bỏ (CLAUDE.md, cấu trúc trang chủ).
 - ① cần ảnh chụp **toàn trang** của các LP (đã có cho LP 1Office, case 3, case 4; Vincom dùng ảnh tài liệu, sẽ cuộn ảnh dài nếu có).
+
+## 6. Dựng thử Gói A (29/12, nhánh `thu-goi-a-lulasites`, chưa vào main)
+
+Ngọc: "Dựng thử Gói A". Main giữ nguyên; chờ Ngọc xem rồi mới gộp.
+
+| # | Đã dựng | File |
+|---|---|---|
+| ① | 4 thẻ S3: rê chuột (hoặc focus nút "Xem chi tiết") → ảnh trong khung tự cuộn hết trang (6–9 s), bỏ chuột → về đầu. Điện thoại: mỗi thẻ cuộn 1 lần khi vào giữa màn rồi về đầu. Lúc đứng yên ảnh giống bản cũ. Số 8 · 10 · 4 hiện sẵn (bỏ đếm). Ảnh: LP = toàn trang 1office.vn/1crm (chụp 29/12, desktop + mobile, bỏ FAQ + chân trang) · AI = báo cáo AI Readiness mẫu (công ty giả định, bỏ khối CTA có hotline) · Lead gen = LP ebook Xây dựng + 4 email nurture xếp dọc · Vincom = dải ngang 6 ấn phẩm (ảnh bìa → social → MyVincom → web), cuộn ngang | `du-an.html/css/js`, `tools/make_roll_images.py` → `src/img/home/roll-*.webp` (5 ảnh, ~0.9 MB) |
+| ② | Câu dẫn S4 sáng dần từng từ theo cuộn (xám nhạt → mực), cả hai chiều; đổi ngôn ngữ thì tách lại. Chấm chạy + thẻ mờ tắt (đường nối vẽ sẵn, thẻ 05 giữ viền chữ ký) | `cach-lam.html/css/js` |
+| ④ | Dải tên lớn "Phùng Minh Ngọc" chạy ngang dưới lá thư (chữ viền mảnh, mỗi 4 tên có 1 tên đặc màu mực, chấm gradient chữ ký), 60 s/vòng, rê chuột thì dừng, aria-hidden | `lien-he.html/css` |
+
+Giảm chuyển động / `?fx=0`: ảnh đứng yên, câu dẫn đủ màu, dải tên đứng yên. `browser-check.js`: 3 bài kiểm tra số đếm / chấm chạy đổi thành bài kiểm tra hiệu ứng mới. QA trang chủ 0 lỗi, xuống dòng 5 (như trước); 4 trang case 0 lỗi.
+
+**Giả định chờ Ngọc xác nhận:** Q-LS2 = bỏ số đếm + chấm chạy (giữ 1 hiệu ứng chính); Q-LS3 = tên VI cho cả 2 ngôn ngữ.

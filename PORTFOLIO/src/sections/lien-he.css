@@ -38,3 +38,16 @@
   .s-lien-he__dot { width: 11px; height: 11px; }
   .s-lien-he__cta .btn { width: 100%; }
 }
+
+/* 29/12 · Gói A ③ (ref Lula Sites R19-1): dải tên lớn chạy ngang dưới lá thư. Chữ viền mảnh màu mực mờ, chấm tròn gradient chữ ký N1→N5.
+   Chạy 60 s/vòng (nửa dải = 4 tên, lặp liền mạch). Rê chuột → dừng. Giảm chuyển động → đứng yên. */
+.s-lien-he__mq { margin-top: var(--sp-12); overflow: hidden; user-select: none; pointer-events: auto; }
+.s-lien-he__track { display: flex; align-items: center; width: max-content; animation: s-lien-he-mq 60s linear infinite; }
+.s-lien-he__mq:hover .s-lien-he__track { animation-play-state: paused; }
+.s-lien-he__nm { flex: none; padding-inline: .35em; font: 400 clamp(64px, 10.5vw, 168px)/1.1 var(--font-head); letter-spacing: -.02em; white-space: nowrap;
+  color: transparent; -webkit-text-stroke: 1.2px rgba(18, 21, 43, .3); }
+.s-lien-he__nm:nth-of-type(4n+2) { color: var(--c-ink-900); -webkit-text-stroke: 0; }
+.s-lien-he__dot { flex: none; width: clamp(14px, 1.6vw, 24px); aspect-ratio: 1; border-radius: 50%; background: var(--sig); }
+@keyframes s-lien-he-mq { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
+@media (max-width: 767px) { .s-lien-he__mq { margin-top: var(--sp-8); } .s-lien-he__nm { -webkit-text-stroke-width: 1px; } }
+@media (prefers-reduced-motion: reduce) { .s-lien-he__track { animation: none; } }

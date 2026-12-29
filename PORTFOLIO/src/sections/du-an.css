@@ -151,3 +151,19 @@
 @media (prefers-reduced-motion: reduce) { .s-du-an__card.is-in { animation: none; } .s-du-an__chip { transition: none; } }
 .s-du-an__head:has(+ .s-du-an__filter) { margin-bottom: var(--sp-8); }
 @media (max-width: 1023px) { .s-du-an__head:has(+ .s-du-an__filter) { margin-bottom: var(--sp-6); } }
+
+/* 29/12 · Gói A ① (ref Lula Sites R19-8): ảnh trong khung tự cuộn hết trang khi rê thẻ / focus bàn phím;
+   điện thoại (không rê được): du-an.js thêm .is-roll một lần khi thẻ vào giữa màn. Lúc đứng yên ảnh ở đầu trang = giống bản cũ.
+   Cuộn bằng transform (container query: 100cqh / 100cqw = chiều cao / rộng khung). Giảm chuyển động: ảnh đứng yên. */
+.s-du-an__roll { container-type: size; }
+.s-du-an .s-du-an__roll > img { height: auto; object-fit: fill; transform: translate3d(0, 0, 0); transition: transform .9s var(--ease); will-change: transform; }
+.s-du-an .s-du-an__roll--x > img { width: auto; height: 100%; max-width: none; }
+@media (hover: hover) {
+  .s-du-an__card:hover .s-du-an__roll > img { transform: translate3d(0, calc(-100% + 100cqh), 0); transition: transform var(--roll, 8s) cubic-bezier(.45, 0, .55, 1) .25s; }
+  .s-du-an__card:hover .s-du-an__roll--x > img { transform: translate3d(calc(-100% + 100cqw), 0, 0); }
+}
+.s-du-an__card:has(.s-du-an__go:focus-visible) .s-du-an__roll > img,
+.s-du-an__card.is-roll .s-du-an__roll > img { transform: translate3d(0, calc(-100% + 100cqh), 0); transition: transform var(--roll, 8s) cubic-bezier(.45, 0, .55, 1) .25s; }
+.s-du-an__card:has(.s-du-an__go:focus-visible) .s-du-an__roll--x > img,
+.s-du-an__card.is-roll .s-du-an__roll--x > img { transform: translate3d(calc(-100% + 100cqw), 0, 0); }
+@media (prefers-reduced-motion: reduce) { .s-du-an .s-du-an__roll > img { transform: none !important; transition: none !important; } }

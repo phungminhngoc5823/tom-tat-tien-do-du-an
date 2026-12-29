@@ -46,6 +46,7 @@ var S4W = (function(){
   function pillTo(i){ var r = S4W.box(nodes[i], body); pill.style.left = Math.max(8, r.r - pill.offsetWidth + 10) + 'px'; pill.style.top = (r.t - 15) + 'px'; }
   draw(); pillTo(4); addEventListener('resize', function(){ draw(); pillTo(cur); });
   var cur = 4;
+  return;  // 29/12 · Gói A ② (ref Lula Sites R19-3): tắt hiệu ứng chấm chạy; đường nối vẽ sẵn, 5 thẻ hiện sẵn. Hiệu ứng chính mới: câu dẫn sáng dần theo cuộn (cuối file).
   if (!S4W.fx()) return;
   root.classList.add('is-fx'); nodes.forEach(function(n){ n.classList.add('is-dim'); }); pill.style.opacity = 0;
   var io = new IntersectionObserver(async function(e){ if (!e[0].isIntersecting) return; io.disconnect(); root.setAttribute('data-anim', 'run');
@@ -57,4 +58,32 @@ var S4W = (function(){
   io.observe(body);
 })();
 
+})();
+
+/* 29/12 · Gói A ② (ref Lula Sites R19-3): câu dẫn S4 sáng dần từng từ theo tiến độ cuộn (xám nhạt → mực), chạy cả hai chiều cuộn.
+   Tách từ theo dấu cách thường (cụm nối NBSP giữ nguyên một khối). Tách lại khi đổi ngôn ngữ (00-core.js thay chữ rồi phát "pf:lang").
+   Không chạy khi bật giảm chuyển động, ?fx=0: câu hiện đủ màu như cũ. */
+(function () {
+  var root = document.querySelector('[data-section="cach-lam"]'); if (!root) { return; }
+  var el = root.querySelector('.s-cach-lam__sub'); if (!el) { return; }
+  if (/[?&]fx=0(&|$)/.test(location.search) || matchMedia('(prefers-reduced-motion: reduce)').matches) { return; }
+  var words = [], lit = -1, ticking = false;
+  function esc(t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function split() {
+    var t = el.textContent.replace(/[ \t\n]+/g, ' ').trim();
+    el.innerHTML = t.split(' ').map(function (w) { return '<span class="s-cach-lam__w">' + esc(w) + '</span>'; }).join(' ');
+    words = [].slice.call(el.querySelectorAll('.s-cach-lam__w')); lit = -1; el.classList.add('is-split'); paint();
+  }
+  function paint() {
+    ticking = false;
+    var r = el.getBoundingClientRect(), vh = window.innerHeight || 800;
+    var p = (vh * 0.9 - r.top) / (vh * 0.34);  // sáng từ khi câu chạm 90% màn, sáng đủ khi lên tới ~56% (trước giữa màn) p = p < 0 ? 0 : p > 1 ? 1 : p;
+    var n = Math.round(p * words.length); if (n === lit) { return; } lit = n;
+    words.forEach(function (w, i) { w.classList.toggle('is-on', i < n); });
+  }
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }
+  split();
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  document.addEventListener('pf:lang', function () { setTimeout(split, 0); });
 })();

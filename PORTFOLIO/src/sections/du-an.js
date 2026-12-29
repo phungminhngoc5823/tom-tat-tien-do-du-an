@@ -1,33 +1,22 @@
 /* S3 · Dự án. Chỉ chạy trong [data-section="du-an"].
-   - Hiệu ứng chính duy nhất: số Kết quả (8 · 10 · 4) đếm lên một lần khi cuộn tới.
-     Không chạy khi bật giảm chuyển động, ?fx=0 hoặc thiếu IntersectionObserver: số hiện sẵn.
-     Trình đọc màn hình đọc số cuối (aria-label), không đọc số đang đếm. */
+   29/12 · Gói A ① (ref Lula Sites R19-8): bỏ hiệu ứng số đếm (số 8 · 10 · 4 hiện sẵn). Hiệu ứng chính mới: ảnh trong khung
+   tự cuộn khi rê thẻ (CSS). Máy không rê được (điện thoại, máy tính bảng): mỗi thẻ cuộn 1 lần khi vào giữa màn rồi trở về đầu.
+   Không chạy khi bật giảm chuyển động, ?fx=0 hoặc thiếu IntersectionObserver. */
 (function () {
   var root = document.querySelector('[data-section="du-an"]');
-  if (!root) { return; }
-
-  var nums = [].slice.call(root.querySelectorAll('[data-count]'));
-  if (!nums.length || /[?&]fx=0(&|$)/.test(location.search) || !('IntersectionObserver' in window) ||
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches) { return; }
-
-  nums.forEach(function (el) { el.setAttribute('aria-label', el.getAttribute('data-count')); });
+  if (!root || matchMedia('(hover: hover)').matches || /[?&]fx=0(&|$)/.test(location.search) ||
+      !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) { return; }
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (en) {
       if (!en.isIntersecting) { return; }
       io.unobserve(en.target);
-      var el = en.target, to = Number(el.getAttribute('data-count')), t0 = performance.now(), dur = 1100;
-      el.setAttribute('data-run', '');
-      root.setAttribute('data-anim', 'run');
-      (function tick(t) {
-        var p = Math.min(1, (t - t0) / dur);
-        el.textContent = String(Math.round((1 - Math.pow(1 - p, 3)) * to));
-        if (p < 1) { requestAnimationFrame(tick); return; }
-        el.removeAttribute('data-run');
-        if (!root.querySelector('[data-run]')) { root.setAttribute('data-anim', 'done'); }
-      })(t0);
+      var card = en.target, img = card.querySelector('.s-du-an__roll'), ms = 8000;
+      if (img) { ms = parseFloat(getComputedStyle(img).getPropertyValue('--roll')) * 1000 || ms; }
+      card.classList.add('is-roll');
+      setTimeout(function () { card.classList.remove('is-roll'); }, ms + 1600);
     });
-  }, { threshold: 0.6 });
-  nums.forEach(function (el) { io.observe(el); });
+  }, { threshold: 0.55 });
+  [].forEach.call(root.querySelectorAll('.s-du-an__card'), function (c) { if (c.querySelector('.s-du-an__roll')) { io.observe(c); } });
 })();
 
 /* 29/12 · bộ lọc theo nhóm năng lực: thẻ có tag data-n trùng nhóm thì hiện; "Tất cả" hiện cả 4.

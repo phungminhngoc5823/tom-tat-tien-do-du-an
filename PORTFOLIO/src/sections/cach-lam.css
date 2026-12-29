@@ -69,3 +69,8 @@
 .s-cach-lam__ex .out > span { text-wrap: wrap; }
 .s-cach-lam .node__meta, .s-cach-lam .node__title { text-wrap: wrap; }
 @media (max-width: 359px) { .s-cach-lam__sub { font-size: var(--fs-small); } }   /* 320: giữ sub 2 dòng (Ngọc 19/12) */
+
+/* 29/12 · Gói A ② (ref Lula Sites R19-3): từ chưa tới lượt hiện xám nhạt, tới lượt chuyển màu mực. */
+.s-cach-lam__sub.is-split .s-cach-lam__w { color: rgba(18, 21, 43, .2); transition: color .35s var(--ease); }
+.s-cach-lam__sub.is-split .s-cach-lam__w.is-on { color: var(--c-ink-900); }
+@media (prefers-reduced-motion: reduce) { .s-cach-lam__sub.is-split .s-cach-lam__w { color: inherit; transition: none; } }
