@@ -1913,3 +1913,15 @@ Wireframe dựng bằng `gen/wf4.py` (scratchpad), ra `wireframe/case-4-a.html` 
 ## 23. Ref Lula Sites · Gói A · đã thử, giữ bản cũ (29/12)
 
 Gói A (① ảnh tự cuộn thẻ S3 · ② câu dẫn S4 sáng theo cuộn · ④ dải tên S8) dựng thử ở nhánh `thu-goi-a-lulasites`. **Ngọc chọn giữ bản cũ 29/12**: main không đổi, S3 / S4 / S8 giữ như đã duyệt (số đếm và chấm chạy giữ nguyên). Xem `phase-02g-ref-lulasites.md` mục 6.
+
+## 24. H3 · Hướng tổng thể mới vibe poster chrome · S-a (30/12)
+
+Ngọc gửi 7 poster (R20) + 7 trang ref (R21), muốn trang nhiều tương tác và motion, vibe cá tính. Đề xuất 3 hướng ở `phase-02h-huong-moi-vibe.md`:
+
+| Hướng | Ref chính | Khoảnh khắc cuộn | Điểm màu |
+|---|---|---|---|
+| **A Ice Release ⭐** | R20-3/4/5/6/7 · R21-3 · R21-7 | Tracklist "phát" 4 dự án (ghim 420vh) | Nền băng lavender + 1 xanh điện |
+| B Night Orbit | R20-2/3 · R21-5 | Quỹ đạo xoay 4 dự án (ghim 480vh) | Mực đêm + ánh tím bạc |
+| C Frame Set (đổi hình thức) | R20-1 · Scrolltide SELENE reel | Tường khung treo đi ngang, đung đưa theo tốc độ | Graphite + bạc + xanh băng |
+
+Concept: `wireframe/h3-vibe/*.html` · video `qa/h3-vibe-3-huong.mp4` · ảnh đặt cạnh ref `qa/h3-vibe-concept-vs-ref.jpg`. Chờ Ngọc chọn.
