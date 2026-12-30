@@ -2,7 +2,7 @@
 
 - **Ngày:** 30/12/2026
 - **Phiên bản:** 1.0
-- **Trạng thái:** Đề xuất, chờ Ngọc chọn hướng. Chưa dựng vào `src/`; main và GitHub Pages không đổi.
+- **Trạng thái:** ❌ Ngọc thấy cả 3 hướng đều xấu (30/12). Thay bằng `phase-02i-concept-ds-v2.md`. Chưa dựng vào `src/`; main và GitHub Pages không đổi.
 - **Yêu cầu của Ngọc (30/12):** dùng skill Open Design, Scrolltide, Antialgorithm và 7 trang ref để đề xuất ý tưởng trình bày mới cho cả trang. Chốt hướng xong mới đi sâu từng phần. Gu: website tương tác, chuyển động, nhiều motion. Vibe cá tính như 7 poster gửi kèm.
 - **Skill đã dùng:**
   - **Antialgorithm:** gọi tên lựa chọn mặc định rồi tránh nó; mỗi lựa chọn có lý do lấy từ chính dự án.
