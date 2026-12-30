@@ -182,3 +182,33 @@ Mỗi trang vẫn có **1 khoảnh khắc cuộn chính** (theo Scrolltide), ch�
 | Q-C4 | 5 màu N1–N5: thu nhỏ thành ánh hoặc chấm nhãn (không tô mảng nữa)? | Thu nhỏ |
 | Q-C5 | Họ khung: F1 khía góc gọn / F2 hoa văn baroque? | F1 |
 | Q-C6 | Trong 7 poster, poster nào Ngọc thích **chữ** nhất, poster nào thích **element** nhất? | Ngọc chọn, để em lấy làm chuẩn cho specimen. |
+
+## 8. Quyết định của Ngọc (30/12)
+
+| Mã | Quyết định |
+|---|---|
+| D-C1 | **Concept "Bộ phát hành bạc": OK** (Q-C1 đóng). |
+| D-C2 | Font, vật thể, element, GIF **được lấy từ Pinterest**, miễn hợp concept (Q-C3). Ghi chú của em: Pinterest chỉ là nơi tìm. Mỗi tài sản phải lần về nguồn gốc và có giấy phép dùng được, vì site công khai trên GitHub Pages. Ghi vào sổ tài sản. Không chép nguyên lettering của các poster ref. |
+| D-C3 | **Khung kiểu Moon Club** (F1: khung khía góc, ray, pha trăng). Q-C5 đóng. |
+| D-C4 | Chữ chuẩn: **T1 Tracklist + T1 NXU** (ưu tiên), sau đó **EYE:ON**. |
+| D-C5 | Element chuẩn: **EYE:ON, Moon Club, NXU**. |
+| — | Còn mở: **Q-C2** (nền sáng / tối / sáng + 1 đoạn tối) và **Q-C4** (5 màu N1–N5 thu nhỏ). Ngọc dặn: chưa làm bước tiếp theo, chỉ báo kế hoạch. |
+
+## 9. Kế hoạch bước tiếp theo (chưa làm, chờ Ngọc cho bắt đầu)
+
+1. **Thu thập tài sản:** tìm trên Pinterest, lần về nguồn, kiểm tra giấy phép và chữ tiếng Việt.
+   - Cần làm: tạo sổ tài sản `phase-02j-asset-register.md` (nguồn, giấy phép, dùng ở đâu).
+   - Ra: moodboard v2 một tấm để Ngọc duyệt.
+2. **Chốt chữ:**
+   - 1 serif nét tương phản cao + 1 script có đuôi (gốc cho lettering kiểu Tracklist/NXU);
+   - 1 chữ hoa rộng (kiểu EYE:ON);
+   - 1 mono.
+3. **Tờ specimen tĩnh**, một tờ 1440px gồm:
+   - lettering "Minh Ngọc" có sao ở dấu nặng;
+   - lettering 2 tên dự án kiểu Tracklist;
+   - bảng cỡ chữ có câu tiếng Việt;
+   - bộ element: sao (NXU/EYE:ON), vòng elip xuyên chữ, khung Moon Club, thanh tải, bong bóng;
+   - thử 2 cách làm chrome;
+   - 1 bố cục hero;
+   - 1 ô nền tối để chốt Q-C2.
+4. **Sau khi Ngọc duyệt tờ tĩnh:** thêm chuyển động cho chính tờ đó (bước 3), rồi mới ráp trang ở nhánh thử (bước 4).
